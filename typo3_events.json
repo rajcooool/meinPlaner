@@ -1,30 +1,6 @@
 {
     "events": [
         {
-            "title": "Streicherweihnacht",
-            "description": "<p>Freuen Sie sich auf eine Einstimmung in die Weihnachtszeit durch unseren Fachbereich Streicher! Es spielen unterschiedliche Besetzungen an Sch\u00fclerinnen und Sch\u00fclern ein breit gef\u00e4chertes Programm.</p>",
-            "organizer": "",
-            "location": "Konzertsaal / St\u00e4dtische Musikschule Chemnitz",
-            "room": "",
-            "images": [
-                {
-                    "url": "https://www.musikschule-chemnitz.de/fileadmin/mediamanager_musikschule/Homepage/Veranstaltungen/Unsplashed_Jack_Sharp_Streicherweihnacht.jpg",
-                    "copyright": "Foto: Jack Sharp (Unsplashed)"
-                }
-            ],
-            "dates": [
-                {
-                    "date_from": "2026-12-02",
-                    "date_to": "",
-                    "time_from": "18:00",
-                    "time_to": "19:30"
-                }
-            ],
-            "ticket_url": "",
-            "ticket_phone": "",
-            "event_url": "https://www.musikschule-chemnitz.de/veranstaltungen/event/streicherweihnacht"
-        },
-        {
             "title": "Workshop Einf\u00fchrung BorrowBox",
             "description": "<div class=\"cc_content\"><p>Sie m\u00f6chten den Umgang mit unserer neuen Online-Bibliothek BorrowBox erlernen? Hier erfahren Sie, was die Plattform zu bieten hat und welche \u00c4nderungen es im Vergleich zur Onleihe gibt. Wir geben eine allgemeine Einf\u00fchrung und kl\u00e4ren individuelle Fragen.&nbsp;</p> <p>Bitte hier kostenlos <strong>anmelden:&nbsp;</strong> <a class=\"cc_intern\" href=\"t3://page?uid=325\">https://www.stadtbibliothek-chemnitz.de/bibliothek-digital/ebook-sprechstunde</a></p> <p>oder melden Sie sich telefonisch unter 4884222 an.</p> <p><i>Eintritt: frei</i></p></div>",
             "organizer": "Stadtbibliothek Chemnitz",
