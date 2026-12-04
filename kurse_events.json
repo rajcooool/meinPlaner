@@ -852,52 +852,6 @@
                        "ticket_phone":  ""
                    },
                    {
-                       "title":  "Origami: Weihnachtsdekoration und Neujahrssymbole",
-                       "description":  "Mit Papier, Falttechnik und etwas Fantasie entstehen in diesem kreativen Workshop besondere Dekorationen und kleine Glücksbringer. Gefaltet werden klassischer Origami-Baumschmuck und kreative Dekorationen, ergänzt durch traditionelle Neujahrssymbole. Passend zum chinesischen Kalender, in dem 2027 im Zeichen der Ziege bzw. des Schafes steht, entstehen Origami-Schafe oder -Ziegen als Glücksbringer. Ob für den eigenen Weihnachtsbaum, als Tischdekoration oder zum Verschenken, die selbst gefalteten Papierobjekte verleihen der festlichen Zeit eine persönliche Note.",
-                       "location":  "TIETZ",
-                       "room":  "",
-                       "organizer":  "",
-                       "images":  [
-                                      {
-                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
-                                          "copyright":  ""
-                                      }
-                                  ],
-                       "dates":  [
-                                     {
-                                         "date_from":  "2026-12-03",
-                                         "date_to":  "2026-12-03",
-                                         "time_to":  "19:15",
-                                         "time_from":  "17:00"
-                                     }
-                                 ],
-                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2626107",
-                       "ticket_phone":  ""
-                   },
-                   {
-                       "title":  "Winterpflege für Haut und Lippen -NEU-",
-                       "description":  "In diesem wohltuenden Workshop stellen die Teilnehmenden drei pflegende Winterprodukte her: Lippenbalsam, Handbalsam und eine reichhaltige Körperbutter. Mit natürlichen Ölen und warmen Düften entstehen kleine Pflegehighlights, die trockene Winterhaut verwöhnen. Ein entspannter Kurs für alle, die selbstgemachte Self-Care lieben.",
-                       "location":  "TIETZ",
-                       "room":  "Kursraum 4.12",
-                       "organizer":  "",
-                       "images":  [
-                                      {
-                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
-                                          "copyright":  ""
-                                      }
-                                  ],
-                       "dates":  [
-                                     {
-                                         "date_from":  "2026-12-03",
-                                         "date_to":  "2026-12-03",
-                                         "time_to":  "20:15",
-                                         "time_from":  "17:00"
-                                     }
-                                 ],
-                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2626111",
-                       "ticket_phone":  ""
-                   },
-                   {
                        "title":  "Süße Kerzen – Kuchen, Waffeln und Muffins -NEU-",
                        "description":  "In diesem gemütlichen Kurs gestalten die Teilnehmerinnen und Teilnehmer zwei süße Kerzen in Form von Kuchenstücken, Waffeln, Muffins oder anderen Leckereien. Sie wählen Farben, Düfte und „Toppings“ selbst aus und kreieren täuschend echte kleine Kunstwerke. Ein kreativer Wohlfühlkurs für die kältere Jahreszeit.",
                        "location":  "TIETZ",
@@ -1148,29 +1102,6 @@
                                      }
                                  ],
                        "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W265B214",
-                       "ticket_phone":  ""
-                   },
-                   {
-                       "title":  "Kommunikation in Veränderungsprozessen: Sicher und wirksam agieren",
-                       "description":  "Veränderungen gehören zum beruflichen Alltag und dennoch lösen sie oft Unsicherheit, Skepsis oder Widerstand aus. In diesem Kurs lernen Sie, wie Menschen typischerweise auf Wandel reagieren und wie Kommunikation dazu beitragen kann, Orientierung und Motivation zu schaffen. Sie erhalten praxisnahe Werkzeuge, um in Veränderungsprozessen klar und vertrauensvoll zu kommunizieren, schwierige Situationen\r\nsouverän zu meistern sowie Ihre Rolle bewusst wahrzunehmen.",
-                       "location":  "online",
-                       "room":  "",
-                       "organizer":  "",
-                       "images":  [
-                                      {
-                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
-                                          "copyright":  ""
-                                      }
-                                  ],
-                       "dates":  [
-                                     {
-                                         "date_from":  "2026-12-03",
-                                         "date_to":  "2026-12-03",
-                                         "time_to":  "20:00",
-                                         "time_from":  "17:00"
-                                     }
-                                 ],
-                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W265B215",
                        "ticket_phone":  ""
                    },
                    {
