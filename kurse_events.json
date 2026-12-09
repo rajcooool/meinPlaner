@@ -635,8 +635,8 @@
                                   ],
                        "dates":  [
                                      {
-                                         "date_from":  "2027-03-08",
-                                         "date_to":  "1899-12-30",
+                                         "date_from":  "2027-03-06",
+                                         "date_to":  "2027-03-06",
                                          "time_to":  "14:30",
                                          "time_from":  "09:30"
                                      }
@@ -783,8 +783,8 @@
                        "ticket_phone":  ""
                    },
                    {
-                       "title":  "Das Elsass entdecken: Geschichte, Genuss und besondere Lebensart -NEU-",
-                       "description":  "Warum wurde Straßburg zum Sitz des Europäischen Parlaments? Die Antwort liegt auch in der bewegten Geschichte des Elsass, einer Region, die seit Jahrhunderten von französischen und deutschen Einflüssen geprägt ist. Mit seiner besonderen Kultur und weltoffenen Lebensart steht das Elsass bis heute für ein einzigartiges Miteinander in Europa.\r\n\r\nErleben Sie wundervolle Fachwerkstädte, auch abseits touristischer Routen. Erfreuen sie sich an mit Blumen geschmückten Fassaden, Fußwegen und Straßen. Wandern sie durch eine einzigartige Weinregion und genießen sie während des Vortrags von den hervorragenden Weinen, deren Anbau ein wichtiger Teil des wirtschaftlichen Erfolges des Elsasses darstellt. \r\nKaum bekannt ist, dass das Elsass neben dem Flammkuchen für weiteren kulinarischen Genuss steht. Das Sauerkraut wurde hier erfunden, der Gugelhupf streitet sich mit den Macarons um den besten Platz in den Schaufenstern der Konditoreien. \r\nUnd natürlich gibt es auch einen Blick in das weltberühmte Straßburger Münster. \r\n\r\nDiese Veranstaltung ist Teil von Bonjour Chemnitz! Tage der deutsch-französischen Freundschaft",
+                       "title":  "Elsass entdecken – Ein Vortrag mit Weinverkostung -NEU-",
+                       "description":  "Entdecken Sie das Elsass mit seiner bewegten deutsch-französischen Geschichte, den malerischen Fachwerkstädten und seiner besonderen Kultur.  \r\nBei diesem Vortrag kommen Sie auch auf den Geschmack: Probieren Sie ausgewählte elsässische Weine und erfahren Sie mehr über den Weinbau und die kulinarischen Besonderheiten der Region. \r\nEine genussvolle Reise zwischen Geschichte, Kultur und Wein.\r\n\r\nDiese Veranstaltung ist Teil von Bonjour Chemnitz! Tage der deutsch-französischen Freundschaft.",
                        "location":  "TIETZ",
                        "room":  "Kochstudio 5.23.0",
                        "organizer":  "",
@@ -826,29 +826,6 @@
                                      }
                                  ],
                        "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2622500",
-                       "ticket_phone":  ""
-                   },
-                   {
-                       "title":  "Die Kunst des Faltens – Origami entdecken",
-                       "description":  "Origami verbindet Kreativität, Ruhe und Konzentration. In diesem Kurs werden die Geschichte und die Grundlagen des Origami vermittelt. Durch die meditative Tätigkeit werden Aufmerksamkeit, Feinmotorik und Geduld gefördert. Das Falten wirkt entspannend, stärkt die Konzentration und hilft dabei, Stress abzubauen. Am Ende können die Teilnehmenden einfache Modelle wie Tiere oder modulare Formen eigenständig gestalten.",
-                       "location":  "TIETZ",
-                       "room":  "",
-                       "organizer":  "",
-                       "images":  [
-                                      {
-                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
-                                          "copyright":  ""
-                                      }
-                                  ],
-                       "dates":  [
-                                     {
-                                         "date_from":  "2026-11-24",
-                                         "date_to":  "2026-12-08",
-                                         "time_to":  "18:30",
-                                         "time_from":  "17:00"
-                                     }
-                                 ],
-                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2626106",
                        "ticket_phone":  ""
                    },
                    {
@@ -1332,29 +1309,6 @@
                                      }
                                  ],
                        "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W265B401",
-                       "ticket_phone":  ""
-                   },
-                   {
-                       "title":  "Richtig Feedback geben - klar und wertschätzend mit Eltern kommunizieren -NEU-",
-                       "description":  "Gespräche mit Eltern gehören zum Alltag von pädagogischem Personal in Kitas und Horten. Sie sind entscheidend für eine vertrauensvolle Zusammenarbeit und können gleichzeitig herausfordernd sein, insbesondere wenn sensible Themen angesprochen werden. \r\nIn diesem Kurs lernen Sie, Feedback professionell, empathisch und zugleich klar zu formulieren. Sie setzen sich mit der Wirkung von Sprache auseinander und reflektieren, wie Gespräche konstruktiv gestaltet werden können. Mithilfe von typischen Beispielen aus dem Kita-Alltag entwickeln die Sie konkrete Gesprächsstrategien für eine respektvolle und vertrauensvolle Kommunikation mit Eltern. Sie erlernen, wie Sie Beobachtungen verständlich ansprechen und Kritik sensibel formulieren. Der Kurs bietet Raum für Austausch, Reflexion und praktische Übungen, die direkt im pädagogischen Alltag angewendet werden können.",
-                       "location":  "TIETZ",
-                       "room":  "Kursraum 4.62",
-                       "organizer":  "",
-                       "images":  [
-                                      {
-                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
-                                          "copyright":  ""
-                                      }
-                                  ],
-                       "dates":  [
-                                     {
-                                         "date_from":  "2026-12-08",
-                                         "date_to":  "2026-12-08",
-                                         "time_to":  "16:45",
-                                         "time_from":  "10:00"
-                                     }
-                                 ],
-                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W265B403",
                        "ticket_phone":  ""
                    },
                    {
