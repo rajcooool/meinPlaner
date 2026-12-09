@@ -1,150 +1,6 @@
 {
     "events": [
         {
-            "title": "Tastenzauber im Advent",
-            "description": "<p>Gerade im Winter l\u00e4sst das Klavier mit sanften Harmonien und leisen L\u00e4ufen den Zauber der winterlichen Jahreszeit widerspiegeln. Deshalb laden wir Sie zum Innehalten und Tr\u00e4umen in der gem\u00fctlichen Vorweihnachtszeit ein.</p>",
-            "organizer": "",
-            "location": "Konzertsaal / St\u00e4dtische Musikschule Chemnitz",
-            "room": "",
-            "images": [
-                {
-                    "url": "https://www.musikschule-chemnitz.de/fileadmin/mediamanager_musikschule/Homepage/Veranstaltungen/Unsplashed_Daria_Glakteeva_Klavierweihnachten.jpg",
-                    "copyright": "Foto: Daria Glakteeva (Unsplashed)"
-                }
-            ],
-            "dates": [
-                {
-                    "date_from": "2026-12-08",
-                    "date_to": "",
-                    "time_from": "18:00",
-                    "time_to": "19:30"
-                }
-            ],
-            "ticket_url": "",
-            "ticket_phone": "",
-            "event_url": "https://www.musikschule-chemnitz.de/veranstaltungen/event/tastenzauber-im-advent"
-        },
-        {
-            "title": "BibLab: Einf\u00fchrung AudioStudio",
-            "description": "<p>Sie wollten schon immer mal einen Podcast oder ein H\u00f6rspiel produzieren? Sie suchen nach einem Raum, um Ihre Texte digital aufzunehmen und zu bearbeiten? Dann nutzen Sie die Technik im BibLab! Heute zeigen wir Ihnen, wie es geht, morgen schon werden Sie selbst aktiv.</p> <p>Zielgruppe: Einf\u00fchrungsveranstaltung f\u00fcr Interessierte</p> <p>Die Termine:<br />Dienstag | 08.12. | 10 bis 11 Uhr, 11.30 bis 12.30 Uhr, 14 bis 15 Uhr, 15.30 bis 16.30 Uhr |</p> <p>Ort: TIETZ, Zentralbibliothek, BibliotheksLabor, MakerBereich<br /><br /><i>kostenfrei</i></p>",
-            "organizer": "Stadtbibliothek Chemnitz",
-            "location": "Tietz, Zentralbibliothek, BibLab-C",
-            "room": "",
-            "images": [
-                {
-                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/Audiostudio.jpg",
-                    "copyright": ""
-                }
-            ],
-            "dates": [
-                {
-                    "date_from": "2026-12-08",
-                    "date_to": "",
-                    "time_from": "10:00",
-                    "time_to": "16:30"
-                }
-            ],
-            "ticket_url": "",
-            "ticket_phone": "0371 488 4222",
-            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/biblab-c-einfuehrung-audiostudio-2-3-4-5"
-        },
-        {
-            "title": "Welcome to the library - Lerntisch f\u00fcr Deutschlernende",
-            "description": "<p>Ehrenamtliche Lernpaten helfen Deutschlernenden bei Hausaufgaben aus den DaF-Kursen, helfen bei der Pr\u00fcfungsvorbereitung und \u00fcben die Kommunikation in deutscher Sprache.</p> <p><i>kostenfrei</i></p>",
-            "organizer": "Stadtbibliothek Chemnitz",
-            "location": "TIETZ, Zentralbibliothek, Bereich Kultur & L\u00e4nder",
-            "room": "",
-            "images": [
-                {
-                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2021/Refugees.jpg",
-                    "copyright": ""
-                }
-            ],
-            "dates": [
-                {
-                    "date_from": "2026-12-08",
-                    "date_to": "",
-                    "time_from": "13:00",
-                    "time_to": "15:00"
-                }
-            ],
-            "ticket_url": "",
-            "ticket_phone": "0371 488 4222",
-            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/refugees-welcome-in-the-library-1-2-1-6-1"
-        },
-        {
-            "title": "Auf leisen Sohlen... im Yorck",
-            "description": "<p><strong>Geschichten zum Zuh\u00f6ren vorgetragen f\u00fcr alle mit gespitzten Ohren</strong></p> <p>Unsere Vorlesepaten lesen neueste Kinderb\u00fccher, Klassiker, \u201eBestseller\u201c der eigenen Kinderzeit oder auch selbst geschriebene Texte.</p> <p>Der Eintritt ist frei.</p>",
-            "organizer": "F\u00f6rderer der Stadtbibliothek Chemnitz e. V.",
-            "location": "Stadtteilbibliothek im Yorckgebiet",
-            "room": "",
-            "images": [
-                {
-                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2021/Vorlesen-Yorck.jpg",
-                    "copyright": ""
-                }
-            ],
-            "dates": [
-                {
-                    "date_from": "2026-12-08",
-                    "date_to": "",
-                    "time_from": "16:30",
-                    "time_to": "17:30"
-                }
-            ],
-            "ticket_url": "",
-            "ticket_phone": "",
-            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/auf-leisen-sohlen-im-yorck-5"
-        },
-        {
-            "title": "BibLab: Einf\u00fchrung MedienLabor",
-            "description": "<p>Sie haben Schallplatten, Dias und Audio/VHS-Kassetten daheim, die Sie endlich in Ihrer digitalen Playlist haben wollen? Dann nutzen Sie die Technik im BibLab!</p> <p>&nbsp;Heute zeigen wir Ihnen, wie es geht, morgen schon digitalisieren Sie eigenh\u00e4ndig Ihre Sammlungen.</p> <p>Zielgruppe: Einf\u00fchrungsveranstaltung f\u00fcr Interessierte</p> <p><i>kostenfrei</i></p>  <p>Die Termine:<br />Dienstag | 08.12. | 10 bis 11 Uhr, 11.30 bis 12.30 Uhr, 14 bis 15 Uhr, 15.30 bis 16.30 Uhr |<br /><br />Ort: TIETZ, Zentralbibliothek, BibliotheksLabor, MakerBereich</p>",
-            "organizer": "Stadtbibliothek Chemnitz",
-            "location": "Tietz, Zentralbibliothek, BibLab-C",
-            "room": "",
-            "images": [
-                {
-                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/Medienlabor.jpg",
-                    "copyright": ""
-                }
-            ],
-            "dates": [
-                {
-                    "date_from": "2026-12-08",
-                    "date_to": "2026-12-08",
-                    "time_from": "10:00",
-                    "time_to": "16:30"
-                }
-            ],
-            "ticket_url": "",
-            "ticket_phone": "0371 488 4222",
-            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/biblab-c-einfuehrung-medienlabor-2-2-1-1"
-        },
-        {
-            "title": "Facharbeits-Sprechstunde f\u00fcr Sch\u00fcler:innen",
-            "description": "<p>Wir helfen beim Recherchieren in Bibliothekskatalogen sowie Online-Datenbanken und bieten kostenlos Hilfe zur Selbsthilfe f\u00fcr eine effektive Recherche.</p> <p>Die Anmeldung mit Angabe des Themas der Facharbeit ist erforderlich. Nutzen Sie unser <a class=\"cc_intern\" href=\"t3://page?uid=129\">Online-Buchungssystem</a> oder senden Sie eine <a class=\"cc_mail\" href=\"mailto:facharbeit@stadtbibliothek-chemnitz.de\">E-Mail</a>.</p> <p><i>kostenfrei (mit g\u00fcltigem Bibliotheksausweis)</i></p>",
-            "organizer": "Stadtbibliothek Chemnitz",
-            "location": "TIETZ, Zentralbibliothek, Beratungstheke Wissenschaft & Technik",
-            "room": "",
-            "images": [
-                {
-                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2025/Facharbeitssprechstunde-Julia.jpg",
-                    "copyright": ""
-                }
-            ],
-            "dates": [
-                {
-                    "date_from": "2026-12-08",
-                    "date_to": "",
-                    "time_from": "15:00",
-                    "time_to": "18:00"
-                }
-            ],
-            "ticket_url": "",
-            "ticket_phone": "0371 488 4222",
-            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/facharbeits-sprechstunde-fuer-schuelerinnen-5-1"
-        },
-        {
             "title": "Weihnachtliche Mix-Collage",
             "description": "<p>Wir laden Sie ganz herzlich zu unserer weihnachtlichen Mix-Collage ein, bei welcher Sch\u00fclerinnen und Sch\u00fcler mit unterschiedlichsten Instrumenten und Besetzungen ein abwechslungreichen Programm vorstellen und auf die besinnlichste Zeit des Jahres einstimmen.</p>",
             "organizer": "",
@@ -869,6 +725,30 @@
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/realitaetscheck-influencerinnen-was-bedeutet-es-eigentlich-eine-influencerin-zu-sein"
         },
         {
+            "title": "Gaming Arena: Let's play \u2013 Zocken in der Bibo",
+            "description": "<p class=\"MsoNoSpacing\">Wir spielen gemeinsam neue Spiele an der PlayStation5, Nintendo Switch 2 und anderen Konsolen.</p> <p class=\"MsoNoSpacing\">Empfohlen ab 12 Jahren. Eine Anmeldung ist nicht erforderlich.</p> <p class=\"MsoNoSpacing\"><i>kostenfrei</i></p> <p class=\"MsoNoSpacing\">&nbsp;</p> <p class=\"MsoNoSpacing\">&nbsp;</p>",
+            "organizer": "Stadtbibliothek Chemnitz",
+            "location": "Tietz, Zentralbibliothek, BibLab-C",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2023/Gaming_let_s_play.jpg",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-01-21",
+                    "date_to": "",
+                    "time_from": "15:00",
+                    "time_to": "18:00"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "0371 488 4222",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/biblab-c-lets-play-zocken-in-der-bibo-1-3"
+        },
+        {
             "title": "Bonjour Chemnitz! Pascale Hugues liest aus \"So voller Leben\"",
             "description": "<p><strong>Termin:</strong> Donnerstag, 28. Januar 2027</p> <p><strong>Beginn:</strong> 18 Uhr</p> <p><strong>Ort:</strong> Zentralbibliothek im TIETZ, Veranstaltungssaal</p> <p><strong>Eintritt:</strong> frei</p> <p><strong>Lesung und Gespr\u00e4ch in deutscher Sprache</strong></p> <p>Was pr\u00e4gt unsere Identit\u00e4t: Herkunft, Sprache oder pers\u00f6nliche Erinnerungen? In ihrem bewegenden Buch \u201eSo voller Leben\u201c begibt sich die franz\u00f6sische Journalistin und Autorin Pascale Hugues auf die Spuren ihrer Mutter und erz\u00e4hlt von einem Leben zwischen Deutschland und Frankreich, famili\u00e4ren Geheimnissen und psychischen Erkrankungen. Eine pers\u00f6nliche und zugleich zeitgeschichtliche Spurensuche \u00fcber Liebe, Erinnerung und die deutsch-franz\u00f6sische Geschichte. <a href=\"https://www.rowohlt.de/buch/pascale-hugues-so-voller-leben-9783498008451\">https://www.rowohlt.de/buch/pascale-hugues-so-voller-leben-9783498008451</a></p> <p>Moderation: Violaine Varin<br /><br /><i>In Kooperation mit der Stadt Chemnitz und dem Institut francais Sachsen anl\u00e4sslich der Tage der deutsch-franz\u00f6sischen Freundschaft \u201eBonjour Chemnitz!\"</i></p>",
             "organizer": "Stadtbibliothek Chemnitz",
@@ -993,6 +873,54 @@
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/biblab-c-einfuehrung-audiostudio-2-3-2"
         },
         {
+            "title": "Gaming Arena: Let's play \u2013 Zocken in der Bibo",
+            "description": "<p class=\"MsoNoSpacing\">Wir spielen gemeinsam neue Spiele an der PlayStation5, Nintendo Switch 2 und anderen Konsolen.</p> <p class=\"MsoNoSpacing\">Empfohlen ab 12 Jahren. Eine Anmeldung ist nicht erforderlich.</p> <p class=\"MsoNoSpacing\"><i>kostenfrei</i></p> <p class=\"MsoNoSpacing\">&nbsp;</p> <p class=\"MsoNoSpacing\">&nbsp;</p>",
+            "organizer": "Stadtbibliothek Chemnitz",
+            "location": "Tietz, Zentralbibliothek, BibLab-C",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2023/Gaming_let_s_play.jpg",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-02-04",
+                    "date_to": "",
+                    "time_from": "15:00",
+                    "time_to": "18:00"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "0371 488 4222",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/biblab-c-lets-play-zocken-in-der-bibo-1-2"
+        },
+        {
+            "title": "Ferienangebot: Let's Play - Kids' Edition: Retro-Spezial",
+            "description": "<p><strong>Was?</strong></p> <p>Was haben eure Eltern gezockt, als sie so alt waren wie ihr?<br />Neben modernen Konsolen haben wir bei diesem Gaming auch Retro-Konsolen und Retro-Spiele dabei.<br />Geht gemeinsam auf Zeitreise!</p> <p><strong>Wo?</strong></p> <p>Zentralbibliothek im Tietz, Kinderbibliothek</p> <p><strong>Wer?</strong></p> <p>empfohlen ab 6 Jahren</p> <p><strong>Wann?</strong></p> <p>18.02.2027, 14 bis 17 Uhr</p> <p>kostenfrei, Anmeldung nicht erforderlich</p>",
+            "organizer": "Stadtbibliothek Chemnitz",
+            "location": "TIETZ, Zentralbibliothek, Kinderwelt",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2027/Gaming_Retro-Spezial.jpg",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-02-18",
+                    "date_to": "",
+                    "time_from": "14:00",
+                    "time_to": "17:00"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "0371 488 4222",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/ferienangebot-lets-play-kids-edition-retro-spezial"
+        },
+        {
             "title": "Einf\u00fchrung/ F\u00fchrerschein 3D-Drucker",
             "description": "<p>Wie funktioniert ein 3D-Drucker? Wo finde ich nutzbare Modelle? Was muss ich einstellen?<br />Wir zeigen Ihnen, wie sie den 3D-Drucker und die Software PursaSlicer bedienen. Die Einf\u00fchrung dauert circa 2 Stunden und ist kostenfrei.</p> <p>Danach erhalten Sie einen F\u00fchrerschein und k\u00f6nnen die Technik selbstst\u00e4ndig nutzen.</p> <p>M\u00f6chten Sie sich schon vorab mit 3D-Drucken besch\u00e4ftigen? Dann st\u00f6bern Sie doch mal in unseren Medien zu 3D-Druck oder besuchen Sie den Kurs \u201e3D-Druck \u2013Grundlagen\u201c auf unserem E-Learning-Portal.</p>  <p>Zielgruppe: <strong>Einf\u00fchrungsveranstaltung f\u00fcr Erwachsene und Kinder ab 12 Jahren in Begleitung eines Erwachsenen</strong></p> <p><i>kostenfrei, mit Anmeldung</i></p>  <p>Der Termin:<br />&nbsp;| 25.02.27 | 15 bis 17 Uhr<br /><br />Ort: TIETZ, Zentralbibliothek, BibLab-C, MakerBereich</p>",
             "organizer": "Stadtbibliothek Chemnitz",
@@ -1089,6 +1017,34 @@
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/biblab-c-einfuehrung-audiostudio-2-3-5"
         },
         {
+            "title": "Gaming Arena: Let's play \u2013 Zocken in der Bibo",
+            "description": "<p class=\"MsoNoSpacing\">Wir spielen gemeinsam neue Spiele an der PlayStation5, Nintendo Switch 2 und anderen Konsolen.</p> <p class=\"MsoNoSpacing\">Empfohlen ab 12 Jahren. Eine Anmeldung ist nicht erforderlich.</p> <p class=\"MsoNoSpacing\"><i>kostenfrei</i></p> <p class=\"MsoNoSpacing\">&nbsp;</p> <p class=\"MsoNoSpacing\">&nbsp;</p>",
+            "organizer": "Stadtbibliothek Chemnitz",
+            "location": "Tietz, Zentralbibliothek, BibLab-C",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2021/biblabgaming.jpg",
+                    "copyright": ""
+                },
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2023/Gaming_let_s_play.jpg",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-03-04",
+                    "date_to": "",
+                    "time_from": "15:00",
+                    "time_to": "18:00"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "0371 488 4222",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/biblab-c-lets-play-zocken-in-der-bibo-1-1"
+        },
+        {
             "title": "Smartphone Sprechstunde f\u00fcr Senioren",
             "description": "<p>Sie haben Fragen zu Einstellungen, Apps und Diensten rund um das Smartphone? Dann melden Sie sich zu unserer Sprechstunde an.</p> <p><strong>Wo?</strong></p> <p>Stadtbibliothek im TIETZ/ Lernraum</p> <p><strong>Wann?</strong></p> <p>Di, 16.03. (10-13 Uhr)</p> <p><strong>Wie?</strong></p> <p>Anmeldung erbeten, es gibt zwei Zeitfenster - ab 10 Uhr oder ab 11.30 Uhr, um auf alle Fragen und Probleme einzugehen ist die Teilnehmerzahl begrenzt</p>",
             "organizer": "BibLab-C Projektnetzwerk",
@@ -1111,6 +1067,30 @@
             "ticket_url": "",
             "ticket_phone": "",
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/smartphone-sprechstunde-fuer-senioren"
+        },
+        {
+            "title": "GamingArena: Let's play \u2013 Zocken in der Bibo",
+            "description": "<p class=\"MsoNoSpacing\">Wir spielen gemeinsam neue Spiele an der PlayStation5, Nintendo Switch 2 und anderen Konsolen.</p> <p class=\"MsoNoSpacing\">Empfohlen ab 12 Jahren. Eine Anmeldung ist nicht erforderlich.</p> <p class=\"MsoNoSpacing\"><i>kostenfrei</i></p>",
+            "organizer": "Stadtbibliothek Chemnitz",
+            "location": "Tietz, Zentralbibliothek, GamingArena/OpenSpace, 3. Etage",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2025/csm_Gaming_let_s_play_bba756537a.jpg",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-03-18",
+                    "date_to": "",
+                    "time_from": "15:00",
+                    "time_to": "18:00"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "0371 488 4222",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/lets-play-zocken-in-der-bibo"
         },
         {
             "title": "Einf\u00fchrung/ F\u00fchrerschein 3D-Drucker",
