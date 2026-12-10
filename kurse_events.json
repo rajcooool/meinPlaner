@@ -71,7 +71,7 @@
                    },
                    {
                        "title":  "Down Under: Von Tasmanien zum Great Barrier Reef",
-                       "description":  "Der Ayers Rock und das Opernhaus in Sydney fehlen in kaum einem Australienvortrag. Der rote Sand im Outback, Kängurus und Koalas gehören zu den typischen Bildern, die viele Australienreisende begeistern. Doch nur wenige waren auf der Insel Tasmanien mit ihren besonderen Nationalparks und schneebedeckten Bergen. Bei klarer Nacht lässt sich hier sogar das Südpolarlicht beobachten.\r\nNatürlich führt die Reise auch durch das Outback und zum Ayers Rock. Mit einem Segelboot geht es durch das Great Barrier Reef, bevor Sydney den Abschluss bildet. Und was wäre eine Reise durch Australien ohne die passende Verpflegung? Testen sie passend zum Vortrag einige der besten australischen Weine. Ein kleiner Imbiss ist eingeschlossen.",
+                       "description":  "Der Ayers Rock und das Opernhaus in Sydney fehlen in kaum einem Australienvortrag. Der rote Sand im Outback, Kängurus und Koalas gehören zu den typischen Bildern, die viele Australienreisende begeistern. Doch nur wenige waren auf der Insel Tasmanien mit ihren besonderen Nationalparks und schneebedeckten Bergen. Bei klarer Nacht lässt sich dort sogar das Südpolarlicht beobachten.\r\n\r\nNatürlich führt die Reise auch durch das Outback und zum Ayers Rock. Mit einem Segelboot geht es durch das Great Barrier Reef, bevor Sydney den Abschluss bildet. Und was wäre eine Reise durch Australien ohne die passende Verpflegung? Testen sie passend zum Vortrag einige der besten australischen Weine. Ein kleiner Imbiss ist eingeschlossen.",
                        "location":  "TIETZ",
                        "room":  "Kochstudio 5.23.0",
                        "organizer":  "",
@@ -140,7 +140,7 @@
                    },
                    {
                        "title":  "Gianni Versace und die Kunst -NEU-",
-                       "description":  "Das Kunstmuseum Moritzburg widmet sich 2027, nach der vielbeachteten Ausstellung zu Karl Lagerfeld vor einigen Jahren, nun erneut einem Modeschöpfer.\r\nDer geschätzte Museumschef Thomas Bauer-Friedrich verspricht eine außergewöhnlich konzipierte Inszenierung.\r\nVersace war nicht nur ein begnadeter Modemacher, sondern ein Mensch, der Kunst liebte, sich mit ihr umgab und sich von ihr inspirieren ließ.\r\nErstmals werden Bilder seiner Sammlung sowie Skulpturen, Möbel und Objekte aus seinem Besitz, bisher in alle Welt verstreut, in einem Kunstmuseum gezeigt.\r\nIm Kursentgelt sind die Kosten für Eintritt und Führung bereits enthalten. Die Kosten für das Zugticket sind nicht inbegriffen.\r\n\r\nLetzter kostenfreier Stornotermin: 30.04.2027",
+                       "description":  "Das Kunstmuseum Moritzburg widmet sich 2027, nach der vielbeachteten Ausstellung zu Karl Lagerfeld vor einigen Jahren, nun erneut einem Modeschöpfer.\r\nDer geschätzte Museumschef Thomas Bauer-Friedrich verspricht eine außergewöhnlich konzipierte Inszenierung.\r\n\r\nVersace war nicht nur ein begnadeter Modemacher, sondern ein Mensch, der Kunst liebte, sich mit ihr umgab und sich von ihr inspirieren ließ.\r\nErstmals werden Bilder seiner Sammlung sowie Skulpturen, Möbel und Objekte aus seinem Besitz, bisher in alle Welt verstreut, in einem Kunstmuseum gezeigt.\r\nIm Kursentgelt sind die Kosten für Eintritt und Führung bereits enthalten. Die Kosten für das Zugticket sind nicht inbegriffen.\r\n\r\nLetzter kostenfreier Stornotermin: 30.04.2027",
                        "location":  "Treffpunkt: Hauptbahnhof Chemnitz",
                        "room":  "Buchhandlung",
                        "organizer":  "",
@@ -162,8 +162,8 @@
                        "ticket_phone":  ""
                    },
                    {
-                       "title":  "Rubens: ein Weltstar in Dresden!",
-                       "description":  "Anlässlich des 450. Geburtstages von Peter Paul Rubens findet in der Gemäldegalerie „Alte Meister“ in Dresden eine große Sonderausstellung statt.\r\nHauptwerke des Meisters werden in neuem Glanz erstrahlen, denn seit Langem wird aufwendig restauriert.\r\nLernen Sie den Künstler, Diplomaten, Weltbürger und Verehrer der Frauen näher kennen und freuen Sie sich auf eine spannende Begegnung mit seinen Werken.\r\nIm Kursentgelt sind die Kosten für Eintritt und Führung bereits enthalten. Die Kosten für das Zugticket sind nicht inbegriffen.\r\n\r\nLetzter kostenfreier Stornotermin: 08.06.2027",
+                       "title":  "Rubens: Ein Weltstar in Dresden!",
+                       "description":  "Anlässlich des 450. Geburtstages von Peter Paul Rubens findet in der Gemäldegalerie „Alte Meister“ in Dresden eine große Sonderausstellung statt.\r\nHauptwerke des Meisters werden in neuem Glanz erstrahlen, denn seit Langem wird aufwendig restauriert.\r\n\r\nLernen Sie den Künstler, Diplomaten, Weltbürger und Verehrer der Frauen näher kennen und freuen Sie sich auf eine spannende Begegnung mit seinen Werken.\r\nIm Kursentgelt sind die Kosten für Eintritt und Führung bereits enthalten. Die Kosten für das Zugticket sind nicht inbegriffen.\r\n\r\nLetzter kostenfreier Stornotermin: 08.06.2027",
                        "location":  "Treffpunkt: Hauptbahnhof Chemnitz Buchhandlung",
                        "room":  "",
                        "organizer":  "",
@@ -1102,29 +1102,6 @@
                                      }
                                  ],
                        "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2634110",
-                       "ticket_phone":  ""
-                   },
-                   {
-                       "title":  "Leben mit Demenz",
-                       "description":  "In Kooperation mit dem DemenzNetz_C(hemnitz) und dem Sozialamt der Stadt Chemnitz vermittelt ein Vortrag wesentliche Informationen zum Krankheitsbild Demenz, zum Zusammenleben mit einem Betroffenen sowie zu Möglichkeiten der Unterstützung für pflegende Angehörige. \r\nIn Ergänzung dessen werden anschauliche Demonstrationsobjekte aufgebaut. Diese bieten Ihnen die Möglichkeit, den Alltag und die Lebenswelt eines Menschen mit Demenz selbst interaktiv zu erleben.        \r\n\r\nDie Referentinnen, Cora Behrend und Stefanie Thormann, sind Pflegekoordinatorinnen der Stadt Chemnitz im Sozialamt, Örtliche Betreuungsbehörde, Sozialer Dienst für Erwachsene.\r\n\r\nDiese Veranstaltung ist eine Kooperation der Pro Seniore Residenz Chemnitz und der Volkshochschule Chemnitz.",
-                       "location":  "Speisesaal der Pro Seniore Residenz Chemnitz",
-                       "room":  "Salzstraße 40",
-                       "organizer":  "",
-                       "images":  [
-                                      {
-                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
-                                          "copyright":  ""
-                                      }
-                                  ],
-                       "dates":  [
-                                     {
-                                         "date_from":  "2026-12-09",
-                                         "date_to":  "2026-12-09",
-                                         "time_to":  "16:00",
-                                         "time_from":  "14:30"
-                                     }
-                                 ],
-                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2636103",
                        "ticket_phone":  ""
                    },
                    {
