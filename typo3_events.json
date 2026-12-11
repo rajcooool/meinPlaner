@@ -1,54 +1,6 @@
 {
     "events": [
         {
-            "title": "19. Chemnitzer Leseadvent \u2013 Lesungen, Gespr\u00e4che und Musik",
-            "description": "<p>Die Reihe Leseadvent bietet in der oftmals hektischen Vorweihnachtszeit den Menschen einen Moment des Innehaltens und des Nachdenkens. Chemnitzer Pers\u00f6nlichkeiten lesen Texte zum Thema Ankunft bzw. Advent vor und werden zu ihrer Person und ihren aktuellen Projekten befragt. Sch\u00fclerinnen und Sch\u00fclern der St\u00e4dtischen Musikschule umrahmen die Veranstaltungen musikalisch.</p> <p>heute zu Gast: Christoph Magirius, Superintendent i.R., Mitorganisator des \"Runden Tisches\" in Karl-Marx-Stadt zur Wendezeit und Ehrenb\u00fcrger der Stadt Chemnitz</p> <p>Moderation: Carsten Friedrich, Evangelisches Forum</p>",
-            "organizer": "Stadtbibliothek Chemnitz",
-            "location": "TIETZ, Zentralbibliothek, Bereich Kultur & L\u00e4nder",
-            "room": "",
-            "images": [
-                {
-                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2026/Leseadvent_zum_Nachh\u00f6ren.png",
-                    "copyright": ""
-                }
-            ],
-            "dates": [
-                {
-                    "date_from": "2026-12-10",
-                    "date_to": "",
-                    "time_from": "17:00",
-                    "time_to": "18:00"
-                }
-            ],
-            "ticket_url": "",
-            "ticket_phone": "0371 488 4222",
-            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/19-chemnitzer-leseadvent-lesungen-gespraeche-und-musik-2"
-        },
-        {
-            "title": "Sprechstunde digitale Angebote und E-Books",
-            "description": "<p>Sie wissen nicht, warum Zeitungen bei <strong>PressReader</strong> nicht laden, wie Sie <strong>filmfriend</strong> auf dem Fernseher starten, wo Sie <strong>LinkedIn</strong>-Kurse absolvieren k\u00f6nnen oder wie Sie Ihr Onleihe-E-Book auf dem <strong>E-Book-Reader</strong> lesen k\u00f6nnen?</p> <p>In unserer individuellen Beratung kl\u00e4ren wir allgemeine Fragen, helfen bei der Bedienung und l\u00f6sen Hardware-Probleme rund um all unsere digitalen Angebote.</p> <p>Anmeldung erbeten unter <a class=\"cc_extern\" href=\"https://www.supersaas.de/schedule/Stadtbibliothek-Chemnitz/Sprechstunde_digitales_Angebot\" target=\"_blank\">https://www.supersaas.de/schedule/Stadtbibliothek-Chemnitz/Sprechstunde_digitales_Angebot</a></p> <p>oder melden Sie sich telefonisch unter 4884222 an.</p> <p><i>Eintritt: frei</i></p>",
-            "organizer": "Stadtbibliothek Chemnitz",
-            "location": "TIETZ, Zentralbibliothek, Beratungstheke Wissenschaft & Technik",
-            "room": "",
-            "images": [
-                {
-                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2026/Sprechstunde4.png",
-                    "copyright": ""
-                }
-            ],
-            "dates": [
-                {
-                    "date_from": "2026-12-10",
-                    "date_to": "",
-                    "time_from": "16:00",
-                    "time_to": "17:00"
-                }
-            ],
-            "ticket_url": "",
-            "ticket_phone": "0371 488 4222",
-            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/e-book-sprechstunde-2"
-        },
-        {
             "title": "Weihnachtskonzert der Musikalischen Fr\u00fcherziehung",
             "description": "<p>Das erste diesj\u00e4hrige Weihnachtskonzert der Musikalischen Fr\u00fcherziehung. Es wird ein weihnachtliches Programm von unseren Kleinsten vorgef\u00fchrt, von welchem Sie sich verzaubern lassen k\u00f6nnen!</p>",
             "organizer": "",
