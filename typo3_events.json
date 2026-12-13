@@ -1,54 +1,6 @@
 {
     "events": [
         {
-            "title": "Weihnachtskonzert der Musikalischen Fr\u00fcherziehung",
-            "description": "<p>Das erste diesj\u00e4hrige Weihnachtskonzert der Musikalischen Fr\u00fcherziehung. Es wird ein weihnachtliches Programm von unseren Kleinsten vorgef\u00fchrt, von welchem Sie sich verzaubern lassen k\u00f6nnen!</p>",
-            "organizer": "",
-            "location": "Konzertsaal / St\u00e4dtische Musikschule Chemnitz",
-            "room": "",
-            "images": [
-                {
-                    "url": "https://www.musikschule-chemnitz.de/fileadmin/mediamanager_musikschule/Homepage/Veranstaltungen/Unsplashed_Greg_Rosenke_Weihnachtskind.jpg",
-                    "copyright": "Foto: Greg Rosenke (Unsplashed)"
-                }
-            ],
-            "dates": [
-                {
-                    "date_from": "2026-12-12",
-                    "date_to": "",
-                    "time_from": "10:30",
-                    "time_to": "11:30"
-                }
-            ],
-            "ticket_url": "",
-            "ticket_phone": "",
-            "event_url": "https://www.musikschule-chemnitz.de/veranstaltungen/event/weihnachtskonzert-der-musikalischen-frueherziehung-1"
-        },
-        {
-            "title": "kleine Weihnachts-Werkstatt im BibliotheksLabor",
-            "description": "<p>Am<strong> 12.12.2026</strong> laden wir euch zum gem\u00fctlichen Weihnachtsbasteln zu uns in die<strong> Bibliothek im TIETZ, ins BibliotheksLabor</strong> ein! Von <strong>14 bis 17.30 Uhr</strong> erwartet alle kleinen und gro\u00dfen K\u00fcnstler ein kreatives Beisammensein, Bastelspa\u00df und weihnachtliche Vorfreude. Die Veranstaltung wird vom F\u00f6rderverein der Stadtbibliothek Chemnitz unterst\u00fctzt.</p> <p><strong>Was erwartet euch?</strong></p> <p>- Weihnachtskarten bedrucken und gestalten</p> <p>- LED-Karten bauen</p> <p>- Anh\u00e4nger f\u00fcr den Weihnachtsbaum basteln</p> <p>- warme Getr\u00e4nke</p> <p>Kostenfrei und ohne Anmeldung</p>",
-            "organizer": "BibLab-C Projektnetzwerk",
-            "location": "Tietz, Zentralbibliothek, BibLab-C",
-            "room": "",
-            "images": [
-                {
-                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/Weihnachtswerkstatt.jpg",
-                    "copyright": ""
-                }
-            ],
-            "dates": [
-                {
-                    "date_from": "2026-12-12",
-                    "date_to": "",
-                    "time_from": "14:00",
-                    "time_to": "17:30"
-                }
-            ],
-            "ticket_url": "",
-            "ticket_phone": "",
-            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/weihnachts-werkstatt-im-bibliothekslabor"
-        },
-        {
             "title": "Spielvereinigung Sued - \u201eNutcracker Suite\u201c",
             "description": "<p>Die Spielvereinigung Sued und der OSCAR e.V. laden ein in die St\u00e4dtische Musikschule Chemnitz und fragen: Wie klingt Weihnachten im Jazz eigentlich?</p> <p>Die Leipziger Big Band und Produktionsplattform Spielvereinigung Sued l\u00e4dt Familien zur ber\u00fchmten \u201eNutcracker Suite\u201c von Duke Ellington und Billy Strayhorn ein \u2013 die Big-Band-Interpretation von Tschaikowskys weltbekanntem \u201eNussknacker\u201c wird dabei nicht einfach adaptiert, sondern auf Augenh\u00f6he in die Klangsprache des Blues und Swing \u00fcbersetzt. Die Suite gilt bis heute als Meilenstein der Jazzgeschichte und steht exemplarisch f\u00fcr die Entwicklung des Jazz vom Tanzsaal zur Konzertmusik.</p> <p>Gemeinsam mit der Musikvermittlerin Martha Benkendorf entwickelt die Spielvereinigung Sued daraus ein Konzertformat f\u00fcr Kinder ab Grundschulalter und ihre Familien. Spielerisch und interaktiv lernen die Besucher:innen die Welt der Big Band kennen: Woher kommen Big Bands? Wie funktioniert Improvisation und welche Instrumente pr\u00e4gen den Sound?</p> <p>Die Geschichte des Nussknackers f\u00fchrt dabei durch das Konzert und verbindet die musikalischen Stationen mit visuellen Projektionen des Leipziger Visual Artist Matthias Gruner. So entsteht ein Konzertnachmittag zwischen Musikvermittlung, Live-Jazz und weihnachtlicher Atmosph\u00e4re.<br />&nbsp;</p> <p><strong>Tickets:</strong></p> <p>Vorverkauf: 14\u20ac / 7\u20ac Erm. (zzgl. VVK-Geb\u00fchr bei City Ticket / Underworld Recordstore)</p> <p>\u2192 https://city-ticket.de/events/spielvereinigung-sued-chemnitz-stadtische-musikschule-2026-12-13/<br />&nbsp;</p>",
             "organizer": "",
