@@ -70,6 +70,29 @@
                        "ticket_phone":  ""
                    },
                    {
+                       "title":  "Kreative Auszeit – Keramik bemalen in den Ferien",
+                       "description":  "Wie wirken Farben miteinander und welche Kombinationen passen besonders gut? In diesem gemütlichen Ferienkurs lernen Sie die Grundlagen der Farbtheorie kennen und entdecken die vielfältigen Möglichkeiten der Farbgestaltung. Anschließend können Sie Ihrer Kreativität freien Lauf lassen und Keramik nach eigenen Vorstellungen bemalen. Ob allein, gemeinsam mit Freunden oder mit der Familie – genießen Sie eine entspannte kreative Auszeit und gestalten Sie Ihr persönliches Lieblingsstück. \r\nZwei Keramikrohlinge (Teller, Tassen, Müslischalen oder kleine Vasen) sind im Kurspreis enthalten.",
+                       "location":  "TIETZ",
+                       "room":  "",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-02-18",
+                                         "date_to":  "2027-02-18",
+                                         "time_to":  "19:00",
+                                         "time_from":  "16:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2720608",
+                       "ticket_phone":  ""
+                   },
+                   {
                        "title":  "Down Under: Von Tasmanien zum Great Barrier Reef",
                        "description":  "Der Ayers Rock und das Opernhaus in Sydney fehlen in kaum einem Australienvortrag. Der rote Sand im Outback, Kängurus und Koalas gehören zu den typischen Bildern, die viele Australienreisende begeistern. Doch nur wenige waren auf der Insel Tasmanien mit ihren besonderen Nationalparks und schneebedeckten Bergen. Bei klarer Nacht lässt sich dort sogar das Südpolarlicht beobachten.\r\n\r\nNatürlich führt die Reise auch durch das Outback und zum Ayers Rock. Mit einem Segelboot geht es durch das Great Barrier Reef, bevor Sydney den Abschluss bildet. Und was wäre eine Reise durch Australien ohne die passende Verpflegung? Testen sie passend zum Vortrag einige der besten australischen Weine. Ein kleiner Imbiss ist eingeschlossen.",
                        "location":  "TIETZ",
@@ -136,6 +159,98 @@
                                      }
                                  ],
                        "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2722170",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "KulturSpur – Rundgang über den vorderen Kaßberg",
+                       "description":  "Auf Spurensuche zwischen Hoher Straße und Kaßbergstraße: Entdecken Sie einzigartige Gründerzeithäuser, moderne Architektur wie die „Tanzende Siedlung“ und versteckte Kleinode. Ein Blick hinter die Kulissen erzählt von den besonderen Geschichten, die sich hinter den Gebäuden verbergen.",
+                       "location":  "Treffpunkt: Hohe Straße Ecke Weststraße",
+                       "room":  "",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-04-29",
+                                         "date_to":  "2027-04-29",
+                                         "time_to":  "18:00",
+                                         "time_from":  "16:30"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2722200",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Stadtspaziergang zu historischen Bauten der nördlichen Chemnitzer Innenstadt",
+                       "description":  "Beginnend am Theaterplatz führt der Weg über den Schillerplatz zur Aktienspinnerei, weiter zur TU Chemnitz und zum Hauptbahnhof. Es werden historische Daten und Fakten vermittelt und aktuelle Planungen aufgezeigt. ",
+                       "location":  "Treffpunkt: Theaterplatz vor dem Opernhaus",
+                       "room":  "",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-04-23",
+                                         "date_to":  "2027-04-23",
+                                         "time_to":  "16:45",
+                                         "time_from":  "15:15"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2722202",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Exkursion zu denkmalgeschützten Gebäuden im ehemaligen Schönherr Webstuhlbau",
+                       "description":  "Im Areal des Webstuhlbaus Louis Schönherr befinden sich neun denkmalgeschützte Fabrik- und Verwaltungsgebäude. Die Tradition reicht von der Spinnmühle „Wöhler \u0026 Lange“ über Haubold zu Schönherr. Diese wurden von 1999 bis 2019 denkmalgerecht saniert. Beim Rundgang durch das alte Fabrikareal und der Innenbesichtigung einiger Gebäude werden Details zur Industriegeschichte und Sanierung erläutert. Der Kursleiter hat in seiner Amtszeit die Sanierung aller Industriedenkmale selbst betreut.",
+                       "location":  "Treffpunkt: begrünter Fabrik-Innenhof",
+                       "room":  "vor der Villa (Verwaltung)",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-04-16",
+                                         "date_to":  "2027-04-16",
+                                         "time_to":  "15:00",
+                                         "time_from":  "13:30"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2722211",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Kunst, Landschaft und Industriekultur – PURPLE PATH -NEU-",
+                       "description":  "Als bleibendes Kunstprojekt der Europäischen Kulturhauptstadt Chemnitz 2025 verbindet der PURPLE PATH die Region mit zeitgenössischer Kunst an besonderen Orten.\r\n\r\nAuf dieser Bustour entdecken Sie ausgewählte Stationen des PURPLE PATH und erleben Kunst, Landschaft und Industriekultur der Region. Die Tour führt über Amtsberg und die Dittersdorfer Höhe zum Pferdegöpel in Marienberg mit Werkeinführung und Bergwerksführung. Nach dem gemeinsamen Mittagessen geht es weiter nach Olbernhau zum Werkbesuch „Plywood“ und anschließend nach Zschopau zum „Fließgleichgewicht“. Fachliche Einblicke, Kunstgeschichte und der Austausch über die Eindrücke des Tages runden die Tour ab. \r\nHinweis: Die Tour ist nicht barrierefrei und beinhaltet einen Hinmarsch, Anstiege sowie Wege mit unterschiedlichen Untergründen. Festes Schuhwerk wird empfohlen. Das Entgelt für die Besichtigung des Pferdegöpels in Marienberg in Höhe von 5 bis 7 Euro ist vor Ort zu zahlen.\r\n\r\nLetzter kostenfreier Stornotermin: 27.05.2027",
+                       "location":  "Treffpunkt: Hartmannfabrik",
+                       "room":  "",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-06-26",
+                                         "date_to":  "2027-06-26",
+                                         "time_to":  "15:00",
+                                         "time_from":  "09:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2722405",
                        "ticket_phone":  ""
                    },
                    {
@@ -251,6 +366,236 @@
                                      }
                                  ],
                        "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2725301",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Ikebana – Blumengestecke selbst anfertigen",
+                       "description":  "Ikebana bedeutet, Blumen und Pflanzenteile so zu arrangieren, dass ihr Wesen und ihre Lebendigkeit sichtbar werden. In Stille und Konzentration gestalten Sie moderne, klassische und freie Arrangements aus Blumen, Zweigen, Ästen oder Wurzeln und streben die feine Eleganz des Unvollkommenen an. Ikebana ist seit 1.400 Jahren eine Form der Meditation, begleitet von Haikus, meditativen Texten und Musik. \r\n\r\nMaterialkosten von circa 18 bis 20 Euro sind nicht im Kursentgelt enthalten. Diese sind in bar zu entrichten.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.11",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-04-03",
+                                         "date_to":  "2027-04-03",
+                                         "time_to":  "15:00",
+                                         "time_from":  "10:15"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2726100",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Sonnenfänger",
+                       "description":  "In diesem Workshop entwerfen Sie einen eigenen, individuellen Sonnenfänger aus farbenfrohen Glas. Gearbeitet wird in klassischer Tiffany-Technik: Glasstücke werden mit Kupferfolie umwickelt, mit bleifreiem Zinn verlötet und anschließend zu einem hängenden Objekt montiert.\r\n\r\nZur Verfügung stehen hochwertiges Tiffany-Glas, Antikglas, ehemaliger Fensterglas mit Mustern sowie grafisch bemaltes Klarglas. Ziel ist es, verschiedene Materialien zu mischen und sich die Technik spielerisch anzueignen.\r\n\r\nMaterialien sind im Kursentgelt erhalten. Der Kurs ist auch für Familien mit Kindern ab 12 Jahren geeignet.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.11",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-03-13",
+                                         "date_to":  "2027-03-13",
+                                         "time_to":  "17:30",
+                                         "time_from":  "13:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2726640",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Georgische Küche und georgischer Wein",
+                       "description":  "Georgien – ein Land im Südkaukasus mit der ältesten nachgewiesenen Weintradition der Welt, dessen Weine in hiesigen Breiten jedoch bisher kaum bekannt sind. Auch die georgische Küche bezaubert mit ihrer Bodenständigkeit, besonderen Geschmacksrichtungen und regionaler Vielfalt. Chinkali, Badrijani, Chatschapuri und Pkhali sind nur einige der vielen köstlichen Gerichte, die Georgien zu bieten hat und die an diesem Abend gemeinsam entdeckt, gekocht und verkostet werden.\r\nLetzter kostenfreier Stornotermin: 20. Mai 2027",
+                       "location":  "TIETZ",
+                       "room":  "Kochstudio 5.23.0",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-06-03",
+                                         "date_to":  "2027-06-03",
+                                         "time_to":  "21:00",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2727100",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Japanische Küche: Ramen, die Nudelsuppe aus Japan",
+                       "description":  "Ursprünglich in China beheimatet, wurde Ramen von der japanischen Küche übernommen und im Laufe der Zeit stark japanisiert. Heute ist Ramen ein fester Bestandteil der japanischen Küche und Alltagskultur. Dabei werden Brühe und Ramen-Nudeln mit verschiedenen Beilagen, wie Fleisch oder Ei und Gemüse regional in vielen Varianten zubereitet. Im Kurs erfahren Sie mehr über die Einflüsse und historischen Hintergründe. Gemeinsam zubereitet werden verschiedene Ramen, die sich durch die verwendeten Zutaten unterscheiden und das Wohlbefinden immer wieder neu anregen. \r\n\r\nLetzter kostenfreier Stornotermin: 5. März 2027",
+                       "location":  "TIETZ",
+                       "room":  "Kochstudio 5.23.0",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-03-19",
+                                         "date_to":  "2027-03-19",
+                                         "time_to":  "20:15",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2727202",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Japanische Küche: Sushi",
+                       "description":  "Der Kurs führt in die Geschichte der japanischen Küche ein: Essigreis war ursprünglich nur eine spezielle Konservierungsmethode für Fisch. Den Reis aß man damals noch nicht mit. Mit dem Bevölkerungswachstum begannen die Japanerinnen und Japaner, auch aus dem Konservierreis etwas zu kreieren. So entstand Sushi, das sich mit der Zeit zu immer raffinierteren Gerichten wandelte. Im Kurs lernen Sie, eine kleine Auswahl von Fischhappen auf geschmacklich abgestimmtem Reis so anzurichten, dass Sie zu Hause alle Arbeitsgänge leicht nachvollziehen können. \r\nSie erhalten nebenbei fundierte Informationen zum Warenbezug, zu den historischen Traditionen der japanischen Küche und zu den Besonderheiten der Esskultur.\r\n\r\nLetzter kostenfreier Stornotermin: 26. März 2027",
+                       "location":  "TIETZ",
+                       "room":  "Kochstudio 5.23.0",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-04-09",
+                                         "date_to":  "2027-04-09",
+                                         "time_to":  "20:15",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2727205",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Japanische Pizza: Okonomiyaki",
+                       "description":  "Okonomiyaki ist in ganz Japan äußerst beliebt. Mit Pizza hat das Ganze nur insoweit zu tun, als dass der Belag nach Belieben gewählt werden kann. Der Teig aus Mehl, Ei und Wasser erinnert zunächst an Pfannkuchen, kämen da nicht noch die speziellen Zutaten hinzu. Die Okonomiyaki werden nicht im Ofen gebacken, sondern traditionell auf einer heißen Platte durchgebraten. Im Kurs lernen Sie einige Varianten kennen und können sich zu Ihren ganz eigenen Kreationen inspirieren lassen.\r\n\r\nLetzter kostenfreier Stornotermin: 30. April 2027",
+                       "location":  "TIETZ",
+                       "room":  "Kochstudio 5.23.0",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-05-14",
+                                         "date_to":  "2027-05-14",
+                                         "time_to":  "20:15",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2727208",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Thailändische Küche: Vegetarische und vegane Spezialitäten",
+                       "description":  "Die thailändische Küche bietet weit mehr als Fisch- und Fleischgerichte. An diesem Abend entdecken Sie die Vielfalt vegetarischer und veganer Spezialitäten, die durch frisches Gemüse, aromatische Kräuter und raffinierte Gewürzkombinationen überzeugen. Gemeinsam bereiten Sie ausgewählte Gerichte zu, bei denen die typische Balance aus süß, sauer, salzig und scharf im Vordergrund steht. \r\nVon würzigen Wok-Gerichten über frische Salate bis hin zu kreativen Curry-Variationen erleben Sie die moderne und zugleich traditionsreiche Seite der thailändischen Küche. Lassen Sie sich inspirieren und entdecken Sie, wie abwechslungsreich und genussvoll pflanzenbasierte thailändische Gerichte sein können. \r\n\r\nLetzter kostenfreier Stornotermin: 13. August 2027",
+                       "location":  "TIETZ",
+                       "room":  "Kochstudio 5.23.0",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-08-28",
+                                         "date_to":  "2027-08-28",
+                                         "time_to":  "20:15",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2727701",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "La Cucina della Nonna",
+                       "description":  "So gut wie bei Mama schmeckt’s nur noch bei Oma! Aber was macht die einfache italienische Alltagsküche von Oma so besonders? In diesem Kochkurs wird Ihnen gezeigt, worauf es ankommt und wie Sie einen Hauch Italien nach Hause in die Küche holen können. Es werden italienische Gerichte gemeinsam zubereitet und mit einem passenden Glas Wein genossen. \r\nLetzter kostenfreier Stornotermin: 16. April 2027",
+                       "location":  "TIETZ",
+                       "room":  "Kochstudio 5.23.0",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-04-30",
+                                         "date_to":  "2027-04-30",
+                                         "time_to":  "21:00",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2727900",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Lasagne-Workshop",
+                       "description":  "Lasagne: Ein Klassiker mit unendlichen Möglichkeiten. Dabei dreht sich alles um Schicht für Schicht perfekten Genuss. Gemeinsam wird entdeckt, wie aus guten Zutaten, Zeit und Liebe ein echtes Wohlfühlgericht entsteht. Es wird mit verschiedenen Füllungen, Saucen und Texturen gearbeitet, von klassisch bis kreativ. Dabei wird gezeigt, worauf es bei einer wirklich guten Lasagne ankommt. Ob herzhaft oder vegetarisch, traditionell oder neu interpretiert: Lasagne ist vielseitig, verbindend und immer ein Highlight auf dem Tisch. Dieser genussvolle Workshop ist für alle, die italienische Küche lieben und ihren Lasagne-Klassiker auf ein neues Level bringen möchten.\r\nLetzter kostenfreier Stornotermin: 19. Mai 2027",
+                       "location":  "TIETZ",
+                       "room":  "Kochstudio 5.23.0",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-06-02",
+                                         "date_to":  "2027-06-02",
+                                         "time_to":  "20:15",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2727901",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Antipasti Workshop",
+                       "description":  "Wussten Sie, dass Italien über 9.221 km Küstenlinie, 109 Provinzen und noch viel mehr kulinarische Höhepunkte verfügt? Gemeinsam werden verschiedenste Antipasti für jeden Anlass vom Aostatal bis nach Sizilien zubereitet, ob Insalata russa, Vitello tonnato, Caponata die Melanzane oder Sarde alla Beccafico wird für jeden etwas dabei sein. Ihre Kreationen werden bei einem feinen Glas Wein gemeinsam genossen. \r\nLetzter kostenfreier Stornotermin: 21. Mai 2027",
+                       "location":  "TIETZ",
+                       "room":  "Kochstudio 5.23.0",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-06-04",
+                                         "date_to":  "2027-06-04",
+                                         "time_to":  "21:00",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2727902",
                        "ticket_phone":  ""
                    },
                    {
