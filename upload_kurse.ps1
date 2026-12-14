@@ -1,4 +1,7 @@
-$Token  = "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"
+$Token  = $env:MEINPLANER_GITHUB_TOKEN
+if (-not $Token) {
+    throw "Umgebungsvariable MEINPLANER_GITHUB_TOKEN muss gesetzt sein."
+}
 $Owner  = "rajcooool"
 $Repo   = "meinPlaner"
 $Branch = "main"

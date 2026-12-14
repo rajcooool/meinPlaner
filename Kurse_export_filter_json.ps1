@@ -13,7 +13,12 @@ Write-Host "===== Script gestartet: $(Get-Date) ====="
 # ==============================================
 # ODBC-Verbindung herstellen
 # ==============================================
-$connectionString = "DSN=basysword;UID=sa;PWD=U,jwg."
+$dbUser = $env:MEINPLANER_DB_USER
+$dbPwd  = $env:MEINPLANER_DB_PWD
+if (-not $dbUser -or -not $dbPwd) {
+    throw "Umgebungsvariablen MEINPLANER_DB_USER und MEINPLANER_DB_PWD muessen gesetzt sein."
+}
+$connectionString = "DSN=basysword;UID=$dbUser;PWD=$dbPwd"
 $conn = New-Object System.Data.Odbc.OdbcConnection($connectionString)
 $conn.Open()
 
