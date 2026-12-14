@@ -1,6 +1,13 @@
-$Token  = $env:MEINPLANER_GITHUB_TOKEN
+# Wert aus der Prozess-Umgebung, sonst aus der per setx gespeicherten Benutzer-Umgebung
+function Get-Setting($name) {
+    $v = [Environment]::GetEnvironmentVariable($name, "Process")
+    if (-not $v) { $v = [Environment]::GetEnvironmentVariable($name, "User") }
+    return $v
+}
+
+$Token  = Get-Setting "MEINPLANER_GITHUB_TOKEN"
 if (-not $Token) {
-    throw "Umgebungsvariable MEINPLANER_GITHUB_TOKEN muss gesetzt sein."
+    throw "Umgebungsvariable MEINPLANER_GITHUB_TOKEN muss gesetzt sein (setx MEINPLANER_GITHUB_TOKEN ""..."")."
 }
 $Owner  = "rajcooool"
 $Repo   = "meinPlaner"

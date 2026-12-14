@@ -13,10 +13,17 @@ Write-Host "===== Script gestartet: $(Get-Date) ====="
 # ==============================================
 # ODBC-Verbindung herstellen
 # ==============================================
-$dbUser = $env:MEINPLANER_DB_USER
-$dbPwd  = $env:MEINPLANER_DB_PWD
+# Wert aus der Prozess-Umgebung, sonst aus der per setx gespeicherten Benutzer-Umgebung
+function Get-Setting($name) {
+    $v = [Environment]::GetEnvironmentVariable($name, "Process")
+    if (-not $v) { $v = [Environment]::GetEnvironmentVariable($name, "User") }
+    return $v
+}
+
+$dbUser = Get-Setting "MEINPLANER_DB_USER"
+$dbPwd  = Get-Setting "MEINPLANER_DB_PWD"
 if (-not $dbUser -or -not $dbPwd) {
-    throw "Umgebungsvariablen MEINPLANER_DB_USER und MEINPLANER_DB_PWD muessen gesetzt sein."
+    throw "Umgebungsvariablen MEINPLANER_DB_USER und MEINPLANER_DB_PWD muessen gesetzt sein (setx ...)."
 }
 $connectionString = "DSN=basysword;UID=$dbUser;PWD=$dbPwd"
 $conn = New-Object System.Data.Odbc.OdbcConnection($connectionString)
