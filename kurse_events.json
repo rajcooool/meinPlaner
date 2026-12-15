@@ -1,23 +1,624 @@
 {
     "events":  [
                    {
-                       "title":  "Gefühle verstehen, gelassener leben",
-                       "description":  "Ob Stress, Konflikte oder innere Unruhe: Viele Menschen unterschätzen, welchen Einfluss ihre Gefühle auf körperliche Gesundheit, Beziehungen und Selbstwert haben. Emotionen gelten oft als störend und werden deshalb unterdrückt. Doch sie verschwinden nicht. Sie wirken weiter, als innerer Stress, der Nerven- und Immunsystem beeinflussen kann. \r\nIn diesem Kurs wird aufgezeigt, warum unser Umgang mit Gefühlen entscheidend für Gesundheit und Lebensqualität ist und wie emotionales Bewusstsein zu mehr innerer Balance und Stabilität führen kann.",
+                       "title":  "Zur Diskussion: Was bedeutet Freiheit?",
+                       "description":  "In vielen zeitgenössischen politischen Debatten spielt der Begriff der Freiheit eine große Rolle. Gerade bei der Frage, wo die Grenzen der Meinungsfreiheit liegen, wird die Freiheit von Individuen in Gesellschaft und Politik diskutiert. Erscheint Freiheit für die einen nur mehr als Floskel oder Schlachtruf, suchen andere nach der Substanz des Begriffs.\r\nDer Vortrag geht diesen Fragen nach und greift dabei auf philosophische Traditionen von Freiheit zurück. Wir laden Sie ein, dazu mit Dr. Philipp Schink ins Gespräch zu kommen. Er forscht seit vielen Jahren zu den Themen des Abends und hat 2017 u. a. die Textsammlung „Freiheit. Zeitgenössische Texte zu einer philosophischen Kontroverse“ veröffentlicht.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.07",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-01-21",
+                                         "date_to":  "2027-01-21",
+                                         "time_to":  "20:30",
+                                         "time_from":  "19:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2610020",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "„Freiheitsaufgaben“. Lesung und Gespräch mit Marko Martin",
+                       "description":  "Steht die deutsche Demokratie 35 Jahre nach der Einheit am Scheideweg? Stellen wir uns den Freiheitsaufgaben oder geben wir unsere Freiheit auf? Marko Martin blickt in seinem Buch „Freiheitsaufgaben“ über den Tellerrand der innerdeutschen Debatten zu den großen intellektuellen Stimmen wie Manès Sperber und André Glucksmann. Er formuliert einen Appell gegen die Lockrufe nach autokratischer Entmündigung und für eine kategorische Ablehnung der Mutlosigkeit. \r\nAls gebürtiger Sachse, als Kriegsdienstverweigerer noch vor dem Mauerfall ausgereist, ist Marko Martin in Ost und West sozialisiert. In seinem Buch ermutigt er dazu, das Verständnis von Freiheit zu überprüfen. Zu stark sei das Missverständnis vieler, diese bedeute automatisch Glück. Doch Freiheit heißt Verantwortung. Wir laden Sie ein, an diesem Abend mit ihm ins Gespräch zu kommen. \r\nDie Veranstaltung ist eine Kooperation des Lern- und Gedenkort Kaßberg-Gefängnis e. V. und der Volkshochschule Chemnitz.",
+                       "location":  "Lern- und Gedenkort Kaßberg-Gefängnis",
+                       "room":  "Kaßbergstraße 16c",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-01-28",
+                                         "date_to":  "2027-01-28",
+                                         "time_to":  "20:30",
+                                         "time_from":  "19:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2610050",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Einführung in die Familienforschung",
+                       "description":  "Wer die eigene Familiengeschichte erforschen möchte, steht vor folgenden Fragen: Wo sind Informationen über die Vorfahren erhältlich? Wie lassen sich die Forschungsergebnisse sinnvoll ordnen? Welche Hilfsmittel stehen bei Recherche und Auswertung von Informationen zur Verfügung? \r\nDieser Kurs macht Sie mit den Grundlagen der Genealogie vertraut und bietet Hilfestellung für das Lesen alter Urkunden.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.07",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-04-26",
+                                         "date_to":  "2027-04-26",
+                                         "time_to":  "20:15",
+                                         "time_from":  "17:45"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2712040",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Kreative Auszeit – Keramik bemalen in den Ferien",
+                       "description":  "Wie wirken Farben miteinander und welche Kombinationen passen besonders gut? In diesem gemütlichen Ferienkurs lernen Sie die Grundlagen der Farbtheorie kennen und entdecken die vielfältigen Möglichkeiten der Farbgestaltung. Anschließend können Sie Ihrer Kreativität freien Lauf lassen und Keramik nach eigenen Vorstellungen bemalen. Ob allein, gemeinsam mit Freunden oder mit der Familie – genießen Sie eine entspannte kreative Auszeit und gestalten Sie Ihr persönliches Lieblingsstück. \r\nZwei Keramikrohlinge (Teller, Tassen, Müslischalen oder kleine Vasen) sind im Kurspreis enthalten.",
+                       "location":  "TIETZ",
+                       "room":  "",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-02-18",
+                                         "date_to":  "2027-02-18",
+                                         "time_to":  "19:00",
+                                         "time_from":  "16:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2720608",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Down Under: Von Tasmanien zum Great Barrier Reef",
+                       "description":  "Der Ayers Rock und das Opernhaus in Sydney fehlen in kaum einem Australienvortrag. Der rote Sand im Outback, Kängurus und Koalas gehören zu den typischen Bildern, die viele Australienreisende begeistern. Doch nur wenige waren auf der Insel Tasmanien mit ihren besonderen Nationalparks und schneebedeckten Bergen. Bei klarer Nacht lässt sich dort sogar das Südpolarlicht beobachten.\r\n\r\nNatürlich führt die Reise auch durch das Outback und zum Ayers Rock. Mit einem Segelboot geht es durch das Great Barrier Reef, bevor Sydney den Abschluss bildet. Und was wäre eine Reise durch Australien ohne die passende Verpflegung? Testen sie passend zum Vortrag einige der besten australischen Weine. Ein kleiner Imbiss ist eingeschlossen.",
+                       "location":  "TIETZ",
+                       "room":  "Kochstudio 5.23.0",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-04-09",
+                                         "date_to":  "2027-04-09",
+                                         "time_to":  "20:15",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2722150",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Faszination Natur: Eine fotografische Reise durch faszinierende Landschaften und bedrohte Lebensräume",
+                       "description":  "Wie vielfältig, faszinierend und zugleich verletzlich ist die Natur? Mit eindrucksvollen Fotografien und persönlichen Geschichten nimmt der Referent das Publikum mit auf eine Reise durch einzigartige Landschaften und die Lebensräume heimischer Tiere und Pflanzen. Der Vortrag zeigt, was verloren gehen könnte, wenn natürliche Lebensräume verschwinden, aber auch, welche Möglichkeiten es gibt, die biologische Vielfalt zu bewahren.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 5.38",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-04-15",
+                                         "date_to":  "2027-04-15",
+                                         "time_to":  "19:30",
+                                         "time_from":  "18:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2722160",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Mit Hut um die Welt – Zu Fuß durch die Sahara -NEU-",
+                       "description":  "2.250 Kilometer in 60 Tagen – zu Fuß durch die Sahara. Sascha Stöckl, der „Mann mit Hut“, nimmt Sie mit auf diese außergewöhnliche Reise durch eine der faszinierendsten Landschaften der Welt. Mit eindrucksvollen Bildern und persönlichen Geschichten erzählt er von der Weite der Wüste, besonderen Begegnungen und den Herausforderungen des Unterwegsseins. Dabei stehen nicht nur die Landschaft, sondern vor allem die Menschen und Geschichten am Weg im Mittelpunkt. Ein authentischer Reisebericht über Abenteuer, Begegnungen und die Freiheit, seinen eigenen Weg zu gehen.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.07",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-05-27",
+                                         "date_to":  "2027-05-27",
+                                         "time_to":  "19:30",
+                                         "time_from":  "18:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2722170",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "KulturSpur – Rundgang über den vorderen Kaßberg",
+                       "description":  "Auf Spurensuche zwischen Hoher Straße und Kaßbergstraße: Entdecken Sie einzigartige Gründerzeithäuser, moderne Architektur wie die „Tanzende Siedlung“ und versteckte Kleinode. Ein Blick hinter die Kulissen erzählt von den besonderen Geschichten, die sich hinter den Gebäuden verbergen.",
+                       "location":  "Treffpunkt: Hohe Straße Ecke Weststraße",
+                       "room":  "",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-04-29",
+                                         "date_to":  "2027-04-29",
+                                         "time_to":  "18:00",
+                                         "time_from":  "16:30"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2722200",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Stadtspaziergang zu historischen Bauten der nördlichen Chemnitzer Innenstadt",
+                       "description":  "Beginnend am Theaterplatz führt der Weg über den Schillerplatz zur Aktienspinnerei, weiter zur TU Chemnitz und zum Hauptbahnhof. Es werden historische Daten und Fakten vermittelt und aktuelle Planungen aufgezeigt. ",
+                       "location":  "Treffpunkt: Theaterplatz vor dem Opernhaus",
+                       "room":  "",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-04-23",
+                                         "date_to":  "2027-04-23",
+                                         "time_to":  "16:45",
+                                         "time_from":  "15:15"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2722202",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Exkursion zu denkmalgeschützten Gebäuden im ehemaligen Schönherr Webstuhlbau",
+                       "description":  "Im Areal des Webstuhlbaus Louis Schönherr befinden sich neun denkmalgeschützte Fabrik- und Verwaltungsgebäude. Die Tradition reicht von der Spinnmühle „Wöhler \u0026 Lange“ über Haubold zu Schönherr. Diese wurden von 1999 bis 2019 denkmalgerecht saniert. Beim Rundgang durch das alte Fabrikareal und der Innenbesichtigung einiger Gebäude werden Details zur Industriegeschichte und Sanierung erläutert. Der Kursleiter hat in seiner Amtszeit die Sanierung aller Industriedenkmale selbst betreut.",
+                       "location":  "Treffpunkt: begrünter Fabrik-Innenhof",
+                       "room":  "vor der Villa (Verwaltung)",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-04-16",
+                                         "date_to":  "2027-04-16",
+                                         "time_to":  "15:00",
+                                         "time_from":  "13:30"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2722211",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Kunst, Landschaft und Industriekultur – PURPLE PATH -NEU-",
+                       "description":  "Als bleibendes Kunstprojekt der Europäischen Kulturhauptstadt Chemnitz 2025 verbindet der PURPLE PATH die Region mit zeitgenössischer Kunst an besonderen Orten.\r\n\r\nAuf dieser Bustour entdecken Sie ausgewählte Stationen des PURPLE PATH und erleben Kunst, Landschaft und Industriekultur der Region. Die Tour führt über Amtsberg und die Dittersdorfer Höhe zum Pferdegöpel in Marienberg mit Werkeinführung und Bergwerksführung. Nach dem gemeinsamen Mittagessen geht es weiter nach Olbernhau zum Werkbesuch „Plywood“ und anschließend nach Zschopau zum „Fließgleichgewicht“. Fachliche Einblicke, Kunstgeschichte und der Austausch über die Eindrücke des Tages runden die Tour ab. \r\nHinweis: Die Tour ist nicht barrierefrei und beinhaltet einen Hinmarsch, Anstiege sowie Wege mit unterschiedlichen Untergründen. Festes Schuhwerk wird empfohlen. Das Entgelt für die Besichtigung des Pferdegöpels in Marienberg in Höhe von 5 bis 7 Euro ist vor Ort zu zahlen.\r\n\r\nLetzter kostenfreier Stornotermin: 27.05.2027",
+                       "location":  "Treffpunkt: Hartmannfabrik",
+                       "room":  "",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-06-26",
+                                         "date_to":  "2027-06-26",
+                                         "time_to":  "15:00",
+                                         "time_from":  "09:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2722405",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Gianni Versace und die Kunst -NEU-",
+                       "description":  "Das Kunstmuseum Moritzburg widmet sich 2027, nach der vielbeachteten Ausstellung zu Karl Lagerfeld vor einigen Jahren, nun erneut einem Modeschöpfer.\r\nDer geschätzte Museumschef Thomas Bauer-Friedrich verspricht eine außergewöhnlich konzipierte Inszenierung.\r\n\r\nVersace war nicht nur ein begnadeter Modemacher, sondern ein Mensch, der Kunst liebte, sich mit ihr umgab und sich von ihr inspirieren ließ.\r\nErstmals werden Bilder seiner Sammlung sowie Skulpturen, Möbel und Objekte aus seinem Besitz, bisher in alle Welt verstreut, in einem Kunstmuseum gezeigt.\r\nIm Kursentgelt sind die Kosten für Eintritt und Führung bereits enthalten. Die Kosten für das Zugticket sind nicht inbegriffen.\r\n\r\nLetzter kostenfreier Stornotermin: 30.04.2027",
+                       "location":  "Treffpunkt: Hauptbahnhof Chemnitz",
+                       "room":  "Buchhandlung",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-05-31",
+                                         "date_to":  "2027-05-31",
+                                         "time_to":  "19:30",
+                                         "time_from":  "09:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2722500",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Rubens: Ein Weltstar in Dresden!",
+                       "description":  "Anlässlich des 450. Geburtstages von Peter Paul Rubens findet in der Gemäldegalerie „Alte Meister“ in Dresden eine große Sonderausstellung statt.\r\nHauptwerke des Meisters werden in neuem Glanz erstrahlen, denn seit Langem wird aufwendig restauriert.\r\n\r\nLernen Sie den Künstler, Diplomaten, Weltbürger und Verehrer der Frauen näher kennen und freuen Sie sich auf eine spannende Begegnung mit seinen Werken.\r\nIm Kursentgelt sind die Kosten für Eintritt und Führung bereits enthalten. Die Kosten für das Zugticket sind nicht inbegriffen.\r\n\r\nLetzter kostenfreier Stornotermin: 08.06.2027",
+                       "location":  "Treffpunkt: Hauptbahnhof Chemnitz Buchhandlung",
+                       "room":  "",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-07-07",
+                                         "date_to":  "2027-07-07",
+                                         "time_to":  "19:30",
+                                         "time_from":  "08:30"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2722501",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Syodou – japanische Kalligrafie",
+                       "description":  "Japanische Kalligrafie, „Syodou“, ist die Kunst des „Schönschreibens“ mit Schreibpinsel. „Syodou“ wurde etwa im sechsten und siebten Jahrhundert aus der chinesischen Kalligrafie übernommen. Die Schriftzeichen entstanden anfangs aus dem praktischen Gebrauch. Mit der Genese der Kultur entwickelte sich auch die Methode, Schriftzeichen ästhetisch auszudrücken. Darüber hinaus kann die japanische Kalligrafie das Leben praktisch verschönern, den Geist mit diesem Hobby bereichern und individuelle Schönheit ausdrücken. Im Lernprozess wird die Persönlichkeit trainiert und das Gefühl verfeinert. Die Materialkosten sind im Kursentgelt enthalten.",
+                       "location":  "TIETZ",
+                       "room":  "",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-04-15",
+                                         "date_to":  "2027-04-15",
+                                         "time_to":  "20:15",
+                                         "time_from":  "18:45"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2724200",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Syodou – japanische Kalligrafie",
+                       "description":  "Japanische Kalligrafie, „Syodou“, ist die Kunst des „Schönschreibens“ mit Schreibpinsel. „Syodou“ wurde etwa im sechsten und siebten Jahrhundert aus der chinesischen Kalligrafie übernommen. Die Schriftzeichen entstanden anfangs aus dem praktischen Gebrauch. Mit der Genese der Kultur entwickelte sich auch die Methode, Schriftzeichen ästhetisch auszudrücken. Darüber hinaus kann die japanische Kalligrafie das Leben praktisch verschönern, den Geist mit diesem Hobby bereichern und individuelle Schönheit ausdrücken. Im Lernprozess wird die Persönlichkeit trainiert und das Gefühl verfeinert. Die Materialkosten sind im Kursentgelt enthalten.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.11",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-06-03",
+                                         "date_to":  "2027-06-03",
+                                         "time_to":  "20:15",
+                                         "time_from":  "18:45"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2724201",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Stand-up-Comedy",
+                       "description":  "Sie wollten schon immer mal Stand-up ausprobieren? In diesem Ganztagsworkshop bekommen Sie das Handwerkszeug und finden heraus, was wirklich in Ihnen steckt. Sie lernen, wie Set-up und Punchline funktionieren, schreiben erste eigene Gags und merken schnell: Lustig sein ist kein Zufall. (Aber manchmal schon.)\r\nIn mehreren Schreibrunden entwickeln Sie Ihren eigenen Blick auf die Welt, und das Material, das wirklich zu Ihnen passt. Außerdem bekommen Sie ehrliche Einblicke in die Open-Mic-Szene: Wie man anfängt, wo man spielt und was Sie auf der Bühne erwartet.\r\nAm Ende bringen Sie Ihr Material in Form und präsentieren ein kurzes Bit – freiwillig, aber mit Applaus und konstruktivem Feedback.\r\nGeleitet wird der Kurs vom Stand-up-Comedian Tim Whelan aus Leipzig.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.07",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-06-19",
+                                         "date_to":  "2027-06-19",
+                                         "time_to":  "17:00",
+                                         "time_from":  "10:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2725301",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Ikebana – Blumengestecke selbst anfertigen",
+                       "description":  "Ikebana bedeutet, Blumen und Pflanzenteile so zu arrangieren, dass ihr Wesen und ihre Lebendigkeit sichtbar werden. In Stille und Konzentration gestalten Sie moderne, klassische und freie Arrangements aus Blumen, Zweigen, Ästen oder Wurzeln und streben die feine Eleganz des Unvollkommenen an. Ikebana ist seit 1.400 Jahren eine Form der Meditation, begleitet von Haikus, meditativen Texten und Musik. \r\n\r\nMaterialkosten von circa 18 bis 20 Euro sind nicht im Kursentgelt enthalten. Diese sind in bar zu entrichten.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.11",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-04-03",
+                                         "date_to":  "2027-04-03",
+                                         "time_to":  "15:00",
+                                         "time_from":  "10:15"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2726100",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Sonnenfänger",
+                       "description":  "In diesem Workshop entwerfen Sie einen eigenen, individuellen Sonnenfänger aus farbenfrohen Glas. Gearbeitet wird in klassischer Tiffany-Technik: Glasstücke werden mit Kupferfolie umwickelt, mit bleifreiem Zinn verlötet und anschließend zu einem hängenden Objekt montiert.\r\n\r\nZur Verfügung stehen hochwertiges Tiffany-Glas, Antikglas, ehemaliger Fensterglas mit Mustern sowie grafisch bemaltes Klarglas. Ziel ist es, verschiedene Materialien zu mischen und sich die Technik spielerisch anzueignen.\r\n\r\nMaterialien sind im Kursentgelt erhalten. Der Kurs ist auch für Familien mit Kindern ab 12 Jahren geeignet.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.11",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-03-13",
+                                         "date_to":  "2027-03-13",
+                                         "time_to":  "17:30",
+                                         "time_from":  "13:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2726640",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Georgische Küche und georgischer Wein",
+                       "description":  "Georgien – ein Land im Südkaukasus mit der ältesten nachgewiesenen Weintradition der Welt, dessen Weine in hiesigen Breiten jedoch bisher kaum bekannt sind. Auch die georgische Küche bezaubert mit ihrer Bodenständigkeit, besonderen Geschmacksrichtungen und regionaler Vielfalt. Chinkali, Badrijani, Chatschapuri und Pkhali sind nur einige der vielen köstlichen Gerichte, die Georgien zu bieten hat und die an diesem Abend gemeinsam entdeckt, gekocht und verkostet werden.\r\nLetzter kostenfreier Stornotermin: 20. Mai 2027",
+                       "location":  "TIETZ",
+                       "room":  "Kochstudio 5.23.0",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-06-03",
+                                         "date_to":  "2027-06-03",
+                                         "time_to":  "21:00",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2727100",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Japanische Küche: Ramen, die Nudelsuppe aus Japan",
+                       "description":  "Ursprünglich in China beheimatet, wurde Ramen von der japanischen Küche übernommen und im Laufe der Zeit stark japanisiert. Heute ist Ramen ein fester Bestandteil der japanischen Küche und Alltagskultur. Dabei werden Brühe und Ramen-Nudeln mit verschiedenen Beilagen, wie Fleisch oder Ei und Gemüse regional in vielen Varianten zubereitet. Im Kurs erfahren Sie mehr über die Einflüsse und historischen Hintergründe. Gemeinsam zubereitet werden verschiedene Ramen, die sich durch die verwendeten Zutaten unterscheiden und das Wohlbefinden immer wieder neu anregen. \r\n\r\nLetzter kostenfreier Stornotermin: 5. März 2027",
+                       "location":  "TIETZ",
+                       "room":  "Kochstudio 5.23.0",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-03-19",
+                                         "date_to":  "2027-03-19",
+                                         "time_to":  "20:15",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2727202",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Japanische Küche: Sushi",
+                       "description":  "Der Kurs führt in die Geschichte der japanischen Küche ein: Essigreis war ursprünglich nur eine spezielle Konservierungsmethode für Fisch. Den Reis aß man damals noch nicht mit. Mit dem Bevölkerungswachstum begannen die Japanerinnen und Japaner, auch aus dem Konservierreis etwas zu kreieren. So entstand Sushi, das sich mit der Zeit zu immer raffinierteren Gerichten wandelte. Im Kurs lernen Sie, eine kleine Auswahl von Fischhappen auf geschmacklich abgestimmtem Reis so anzurichten, dass Sie zu Hause alle Arbeitsgänge leicht nachvollziehen können. \r\nSie erhalten nebenbei fundierte Informationen zum Warenbezug, zu den historischen Traditionen der japanischen Küche und zu den Besonderheiten der Esskultur.\r\n\r\nLetzter kostenfreier Stornotermin: 26. März 2027",
+                       "location":  "TIETZ",
+                       "room":  "Kochstudio 5.23.0",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-04-09",
+                                         "date_to":  "2027-04-09",
+                                         "time_to":  "20:15",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2727205",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Japanische Pizza: Okonomiyaki",
+                       "description":  "Okonomiyaki ist in ganz Japan äußerst beliebt. Mit Pizza hat das Ganze nur insoweit zu tun, als dass der Belag nach Belieben gewählt werden kann. Der Teig aus Mehl, Ei und Wasser erinnert zunächst an Pfannkuchen, kämen da nicht noch die speziellen Zutaten hinzu. Die Okonomiyaki werden nicht im Ofen gebacken, sondern traditionell auf einer heißen Platte durchgebraten. Im Kurs lernen Sie einige Varianten kennen und können sich zu Ihren ganz eigenen Kreationen inspirieren lassen.\r\n\r\nLetzter kostenfreier Stornotermin: 30. April 2027",
+                       "location":  "TIETZ",
+                       "room":  "Kochstudio 5.23.0",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-05-14",
+                                         "date_to":  "2027-05-14",
+                                         "time_to":  "20:15",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2727208",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Thailändische Küche: Vegetarische und vegane Spezialitäten",
+                       "description":  "Die thailändische Küche bietet weit mehr als Fisch- und Fleischgerichte. An diesem Abend entdecken Sie die Vielfalt vegetarischer und veganer Spezialitäten, die durch frisches Gemüse, aromatische Kräuter und raffinierte Gewürzkombinationen überzeugen. Gemeinsam bereiten Sie ausgewählte Gerichte zu, bei denen die typische Balance aus süß, sauer, salzig und scharf im Vordergrund steht. \r\nVon würzigen Wok-Gerichten über frische Salate bis hin zu kreativen Curry-Variationen erleben Sie die moderne und zugleich traditionsreiche Seite der thailändischen Küche. Lassen Sie sich inspirieren und entdecken Sie, wie abwechslungsreich und genussvoll pflanzenbasierte thailändische Gerichte sein können. \r\n\r\nLetzter kostenfreier Stornotermin: 13. August 2027",
+                       "location":  "TIETZ",
+                       "room":  "Kochstudio 5.23.0",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-08-28",
+                                         "date_to":  "2027-08-28",
+                                         "time_to":  "20:15",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2727701",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "La Cucina della Nonna",
+                       "description":  "So gut wie bei Mama schmeckt’s nur noch bei Oma! Aber was macht die einfache italienische Alltagsküche von Oma so besonders? In diesem Kochkurs wird Ihnen gezeigt, worauf es ankommt und wie Sie einen Hauch Italien nach Hause in die Küche holen können. Es werden italienische Gerichte gemeinsam zubereitet und mit einem passenden Glas Wein genossen. \r\nLetzter kostenfreier Stornotermin: 16. April 2027",
+                       "location":  "TIETZ",
+                       "room":  "Kochstudio 5.23.0",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-04-30",
+                                         "date_to":  "2027-04-30",
+                                         "time_to":  "21:00",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2727900",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Lasagne-Workshop",
+                       "description":  "Lasagne: Ein Klassiker mit unendlichen Möglichkeiten. Dabei dreht sich alles um Schicht für Schicht perfekten Genuss. Gemeinsam wird entdeckt, wie aus guten Zutaten, Zeit und Liebe ein echtes Wohlfühlgericht entsteht. Es wird mit verschiedenen Füllungen, Saucen und Texturen gearbeitet, von klassisch bis kreativ. Dabei wird gezeigt, worauf es bei einer wirklich guten Lasagne ankommt. Ob herzhaft oder vegetarisch, traditionell oder neu interpretiert: Lasagne ist vielseitig, verbindend und immer ein Highlight auf dem Tisch. Dieser genussvolle Workshop ist für alle, die italienische Küche lieben und ihren Lasagne-Klassiker auf ein neues Level bringen möchten.\r\nLetzter kostenfreier Stornotermin: 19. Mai 2027",
+                       "location":  "TIETZ",
+                       "room":  "Kochstudio 5.23.0",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-06-02",
+                                         "date_to":  "2027-06-02",
+                                         "time_to":  "20:15",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2727901",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Antipasti Workshop",
+                       "description":  "Wussten Sie, dass Italien über 9.221 km Küstenlinie, 109 Provinzen und noch viel mehr kulinarische Höhepunkte verfügt? Gemeinsam werden verschiedenste Antipasti für jeden Anlass vom Aostatal bis nach Sizilien zubereitet, ob Insalata russa, Vitello tonnato, Caponata die Melanzane oder Sarde alla Beccafico wird für jeden etwas dabei sein. Ihre Kreationen werden bei einem feinen Glas Wein gemeinsam genossen. \r\nLetzter kostenfreier Stornotermin: 21. Mai 2027",
+                       "location":  "TIETZ",
+                       "room":  "Kochstudio 5.23.0",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-06-04",
+                                         "date_to":  "2027-06-04",
+                                         "time_to":  "21:00",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2727902",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Halbzeit: Die Bilanz der Lebensmitte miteinander teilen",
+                       "description":  "Die Lebensmitte bietet eine wunderbare Gelegenheit, innezuhalten und das eigene Leben bewusst zu betrachten: Wo komme ich her und was hat mich geprägt? Welche Erfahrungen tragen mich? Was möchte ich bewahren, verändern oder ganz neu entdecken? Es geht um eine persönliche Bilanz angesichts der schon gelebten und der noch vor Ihnen liegenden Lebenszeit.\r\n\r\nIn diesem Kurs kommen Sie miteinander ins Gespräch. Sie beschäftigen sich mit den Themen Zeit, Wissen, Werte, der inneren Haltung und mit persönlichen Zukunftsperspektiven im Spannungsfeld zwischen Planung und Zufall.\r\n\r\nDas Besondere: Die Schwerpunkte des Kurses entstehen vor allem aus Ihren eigenen Fragen. Sie gestalten den Kurs aktiv mit und gehen gemeinsam auch nach draußen, um in Stadt und Kultur nach Antworten zu suchen. Im Mittelpunkt steht das Teilen Ihrer Erfahrungen, um Gemeinsamkeiten zu entdecken und kreative Inspirationen für die zweite Lebenshälfte zu gewinnen.\r\n\r\nWenn Sie sich in der Lebensmitte fühlen – herzlich willkommen! Außer Interesse am Thema, Freude am tieferen Nachdenken und Offenheit für den Austausch gibt es keine Voraussetzungen. \r\n\r\nHinweis: Der Kurs dient der Selbsterfahrung und persönlichen Weiterentwicklung, er ist kein therapeutisches Angebot.\r\nDie Themenschwerpunkte:\r\n• Termin 1: Auftakt, Kennenlernen und Themen priorisieren\r\n• Termin 2: Zeit und Wissen – die Lebensphasen nach Erikson im Zentrum der Selbstreflexion\r\n• Termin 3: Werte – woanders entdecken, benennen und miteinander teilen\r\n• Termin 4: Zukunft – offen, entspannt, mutig und verantwortungsvoll",
                        "location":  "TIETZ",
                        "room":  "Kursraum 4.21",
                        "organizer":  "",
                        "images":  [
-
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
                                   ],
                        "dates":  [
                                      {
-                                         "date_from":  "2027-06-07",
-                                         "date_to":  "2027-06-07",
+                                         "date_from":  "2027-03-05",
+                                         "date_to":  "2027-04-30",
                                          "time_to":  "20:00",
-                                         "time_from":  "17:00"
+                                         "time_from":  "17:45"
                                      }
                                  ],
-                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2732203",
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2732202",
                        "ticket_phone":  ""
                    },
                    {
@@ -27,7 +628,10 @@
                        "room":  "Kursraum 4.21",
                        "organizer":  "",
                        "images":  [
-
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
                                   ],
                        "dates":  [
                                      {
@@ -37,17 +641,43 @@
                                          "time_from":  "17:00"
                                      }
                                  ],
-                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2732204",
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2732209",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Gefühle verstehen, gelassener leben",
+                       "description":  "Ob Stress, Konflikte oder innere Unruhe: Viele Menschen unterschätzen, welchen Einfluss ihre Gefühle auf körperliche Gesundheit, Beziehungen und Selbstwert haben. Emotionen gelten oft als störend und werden deshalb unterdrückt. Doch sie verschwinden nicht. Sie wirken weiter, als innerer Stress, der Nerven- und Immunsystem beeinflussen kann. \r\nIn diesem Kurs wird aufgezeigt, warum unser Umgang mit Gefühlen entscheidend für Gesundheit und Lebensqualität ist und wie emotionales Bewusstsein zu mehr innerer Balance und Stabilität führen kann.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.21",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-06-07",
+                                         "date_to":  "2027-06-07",
+                                         "time_to":  "20:00",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2732210",
                        "ticket_phone":  ""
                    },
                    {
                        "title":  "Die Kunst des Fermentierens - Grundlagen",
-                       "description":  "Rohes fermentiertes Gemüse ist lebendige Nahrung, die natürliche Enzyme und aktive Milchsäurebakterien enthält. Diese nützlichen Winzlinge schaffen ein gesundes und ausgewogenes Milieu in den Verdauungsorganen und können die Darmflora harmonisieren. \r\n\r\nIm Kurs entdecken Sie uralte und traditionsreiche Techniken des Fermentierens neu und versehen diese mit einer modernen Note. Sie können vielfältige Rezepte wie Kimchi oder veganen Käse kennenlernen. Der Kurs vermittelt zudem ausgewählte Techniken, um selbst in der Küche aktiv zu werden.",
+                       "description":  "Fermentierte Lebensmittel gehören zu den ältesten Methoden der Haltbarmachung. In diesem Kurs lernen Sie die Grundlagen der Milchsäuregärung kennen und erfahren, wie Gemüse ganz ohne Einkochen oder Zusatzstoffe haltbar gemacht werden kann. \r\nSie erhalten einen verständlichen Einblick in die wichtigsten Prinzipien der Fermentation: die Rolle von Salz, Hygiene, Temperatur und Reifezeit sowie Hinweise zur sicheren Herstellung und Lagerung. \r\nIm praktischen Teil bereiten Sie ein eigenes Glas mit Sauerkraut oder Rotkohl vor. Zusätzlich wird ein würziges Wurzelferment – etwa Karotte-Ingwer oder Rote Bete-Apfel – gemeinsam vorbereitet. \r\nEine kleine Verkostung verschiedener Reifegrade rundet den Kurs ab. \r\n\r\nEin Handout mit Basisrezepten und Fermentationsprotokoll unterstützt Sie bei der Umsetzung zuhause.",
                        "location":  "TIETZ",
                        "room":  "Kochstudio 5.23.0",
                        "organizer":  "",
                        "images":  [
-
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
                                   ],
                        "dates":  [
                                      {
@@ -67,7 +697,10 @@
                        "room":  "Kochstudio 5.23.0",
                        "organizer":  "",
                        "images":  [
-
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
                                   ],
                        "dates":  [
                                      {
@@ -81,33 +714,16 @@
                        "ticket_phone":  ""
                    },
                    {
-                       "title":  "Frühlingsküche – Sprossen, Kräuter \u0026 junges Grün",
-                       "description":  "Wenn im Frühling die ersten Kräuter sprießen und frisches Grün wieder auf den Teller kommt, darf auch unsere Küche leichter, bunter und lebendiger werden. \r\nIn diesem Kochkurs entdecken Sie, wie vielseitig sich Sprossen, frische Kräuter und saisonales Frühlingsgemüse in der pflanzlichen Küche verwenden lassen. Gemeinsam bereiten wir unter anderem würzige Kräuter-Fladen mit grüner Erbsencreme, einen lauwarmen Quinoa-Spargel-Salat, Frühlingsgemüse mit knuspriger Mandel-Kräuter-Kruste und einen frischen Sprossen-Salat zu. Eine feine Zitronen-Mohn-Creme mit Erdbeeren rundet unser Frühlingsmenü ab. Nebenbei erfahren Sie, wie sich frisches Grün, Sprossen und Kräuter unkompliziert in den Alltag integrieren lassen. Im Mittelpunkt stehen jedoch das gemeinsame Zubereiten, Entdecken und Genießen. \r\n\r\nAlle Gerichte sind vegan und alltagstauglich.",
+                       "title":  "Ostern natürlich süß – Pralinen, Küchlein und feine Naschereien",
+                       "description":  "Ostern darf nach Schokolade, feinen Nüssen, fruchtiger Süße und kleinen Köstlichkeiten schmecken. In diesem Kurs entdecken Sie, wie sich pflanzliche Naschereien und Gebäck ohne raffinierten Zucker genussvoll und kreativ zubereiten lassen. \r\nGemeinsam entstehen gefüllte Schoko-Ostereier mit Pistaziencreme, Möhren-Mandel-Küchlein mit Zitronencreme und eine Birnen-Mandel-Galette. Auch Pralinen und Konfekt dürfen auf dem österlichen Naschteller nicht fehlen. \r\n\r\nDabei lernen Sie die Möglichkeiten natürlicher Süße kennen und erfahren, wie sich Früchte, Nüsse, Kakao sowie Gewürze so kombinieren lassen, dass Genuss und bewusste Ernährung zusammenfinden. \r\n\r\nAm Ende genießen Sie die Osterköstlichkeiten gemeinsam. Alle Zubereitungen sind vegan.",
                        "location":  "TIETZ",
                        "room":  "Kochstudio 5.23.0",
                        "organizer":  "",
                        "images":  [
-
-                                  ],
-                       "dates":  [
-                                     {
-                                         "date_from":  "2027-05-03",
-                                         "date_to":  "2027-05-03",
-                                         "time_to":  "20:00",
-                                         "time_from":  "17:00"
-                                     }
-                                 ],
-                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2732602",
-                       "ticket_phone":  ""
-                   },
-                   {
-                       "title":  "Ostern natürlich süß – Pralinen, Küchlein \u0026 feine Naschereien",
-                       "description":  "Ostern darf nach Schokolade, feinen Nüssen, fruchtiger Süße und kleinen besonderen Köstlichkeiten schmecken. In diesem Kurs entdecken Sie, wie sich pflanzliche Naschereien und Gebäck ohne raffinierten Zucker genussvoll und kreativ zubereiten lassen. \r\nGemeinsam entstehen unter anderem gefüllte Schoko-Ostereier mit Pistaziencreme, kleine Möhren-Mandel-Küchlein mit Zitronencreme und eine knusprige Birnen-Mandel-Galette. Auch feine Pralinen und Konfekt dürfen auf unserem österlichen Naschteller nicht fehlen. \r\nDabei lernen Sie verschiedene Möglichkeiten natürlicher Süße kennen und erfahren, wie sich Früchte, Nüsse, Kakao, Gewürze und andere vollwertige Zutaten so kombinieren lassen, dass Genuss und bewusste Ernährung ganz selbstverständlich zusammenfinden. \r\nAm Ende genießen wir unsere kleinen Osterköstlichkeiten gemeinsam – und vielleicht wandert die eine oder andere Inspiration mit auf die eigene Ostertafel. \r\nAlle Zubereitungen sind vegan.",
-                       "location":  "TIETZ",
-                       "room":  "Kochstudio 5.23.0",
-                       "organizer":  "",
-                       "images":  [
-
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
                                   ],
                        "dates":  [
                                      {
@@ -117,17 +733,43 @@
                                          "time_from":  "17:00"
                                      }
                                  ],
-                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2732604",
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2732602",
                        "ticket_phone":  ""
                    },
                    {
-                       "title":  "Klarer Kopf – Ernährung für Konzentration und stabile Energie",
-                       "description":  "Was wir essen und trinken, kann mitentscheiden, wie wach, konzentriert und leistungsfähig wir uns im Alltag fühlen. Doch welche Rolle spielen dabei Blutzucker, Flüssigkeit, Ballaststoffe, Eiweiß und gute Fettquellen – und braucht es wirklich spezielle „Brainfoods“? \r\nIn diesem Kurs verbinden wir verständliches Ernährungswissen mit Selbstbeobachtung und praktischer Erfahrung. Sie erfahren, welche Faktoren Konzentration und eine stabile Energieversorgung unterstützen können, und schauen zugleich auf Ihren eigenen Alltag: Wann fühlen Sie sich geistig klar und wach? Wann kommt das typische Nachmittagstief? Und was hat die Ernährung möglicherweise damit zu tun? \r\nAnhand konkreter Alltagssituationen entdecken wir, wie sich Mahlzeiten so zusammensetzen lassen, dass sie gut nähren und länger tragen. Eine gemeinsam zubereitete Mahlzeitenkomponente macht die theoretischen Zusammenhänge anschließend praktisch erfahrbar. \r\nDabei geht es nicht um einzelne vermeintliche Wundermittel oder starre Ernährungsregeln, sondern darum, Zusammenhänge besser zu verstehen und herauszufinden, was im eigenen Alltag hilfreich sein kann. \r\nDer Kurs verbindet Wissen, Austausch, Selbstwahrnehmung und Genuss und gibt alltagstaugliche Impulse für eine bewusste, pflanzenbetonte Ernährung. \r\nDie praktische Zubereitung ist vegan.",
+                       "title":  "Frühlingsküche – Sprossen, Kräuter \u0026 junges Grün",
+                       "description":  "Wenn im Frühling die ersten Kräuter und frisches Grün auf den Teller kommen, wird auch die Küche leichter, bunter und lebendiger. \r\nIn diesem Kochkurs entdecken Sie, wie vielseitig sich Sprossen, frische Kräuter und saisonales Frühlingsgemüse verwenden lassen. Gemeinsam bereiten Sie würzige Kräuter-Fladen mit grüner Erbsencreme, einen lauwarmen Quinoa-Spargel-Salat, Frühlingsgemüse mit knuspriger Mandel-Kräuter-Kruste und einen frischen Sprossen-Salat zu. Eine feine Zitronen-Mohn-Creme mit Erdbeeren rundet das Frühlingsmenü ab. \r\n\r\nNebenbei erfahren Sie, wie sich frisches Grün, Sprossen und Kräuter unkompliziert in den Alltag integrieren lassen. Im Mittelpunkt stehen jedoch das gemeinsame Zubereiten, Entdecken und Genießen. Alle Gerichte sind vegan und alltagstauglich.",
                        "location":  "TIETZ",
                        "room":  "Kochstudio 5.23.0",
                        "organizer":  "",
                        "images":  [
-
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-05-03",
+                                         "date_to":  "2027-05-03",
+                                         "time_to":  "20:00",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2732607",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Klarer Kopf – Ernährung für Konzentration und stabile Energie",
+                       "description":  "Was wir essen und trinken, kann mitentscheiden, wie wach, konzentriert und leistungsfähig wir uns im Alltag fühlen. Welche Rolle spielen dabei Blutzucker, Flüssigkeit, Ballaststoffe, Eiweiß und gute Fettquellen? Und braucht es wirklich spezielle „Brainfoods“? \r\n\r\nIn diesem Kurs wird verständliches Ernährungswissen mit Selbstbeobachtung und praktischer Erfahrung verbunden. Sie lernen kennen, welche Faktoren Konzentration und eine stabile Energieversorgung unterstützen können. Zugleich schauen Sie auf Ihren Alltag: Wann fühlen Sie sich geistig klar und wach? Wann kommt das typische Nachmittagstief? Und was hat die Ernährung möglicherweise damit zu tun? \r\n\r\nAnhand konkreter Beispiele wird deutlich, wie sich Mahlzeiten so zusammensetzen lassen, dass sie gut nähren und länger tragen. Eine gemeinsam zubereitete Mahlzeitenkomponente (vegan) macht die theoretischen Zusammenhänge anschließend praktisch erfahrbar. \r\n\r\nDer Kurs verbindet Wissen, Austausch, Selbstwahrnehmung und Genuss und gibt alltagstaugliche Impulse für eine bewusste, pflanzenbetonte Ernährung.",
+                       "location":  "TIETZ",
+                       "room":  "Kochstudio 5.23.0",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
                                   ],
                        "dates":  [
                                      {
@@ -137,17 +779,20 @@
                                          "time_from":  "17:00"
                                      }
                                  ],
-                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2732605",
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2732608",
                        "ticket_phone":  ""
                    },
                    {
                        "title":  "Darmgesund genießen – Vielfalt auf dem Teller, Vielfalt im Bauch",
-                       "description":  "Was wir täglich essen, beeinflusst auch die Lebensbedingungen unserer Darmflora. Doch darmfreundliche Ernährung bedeutet weit mehr als einzelne „gesunde“ Lebensmittel oder den gelegentlichen Griff zu einem fermentierten Produkt. \r\nIn diesem Kurs entdecken Sie, welche Rolle pflanzliche Vielfalt, Ballaststoffe und fermentierte Lebensmittel für eine darmbewusste Ernährung spielen können. Verständliche Wissensimpulse wechseln sich mit kleinen Übungen zur Selbstbeobachtung und praktischer Küchenarbeit ab. Dabei schauen Sie auch auf Ihren eigenen Ernährungsalltag: Wie vielfältig esse ich eigentlich – und wo lassen sich ganz unkompliziert neue Lebensmittel integrieren? \r\nIm praktischen Teil bereiten wir gemeinsam eine bunte, pflanzenreiche Mahlzeit und kleine ergänzende Komponenten zu. Dabei wird unmittelbar erfahrbar, wie sich unterschiedliche Gemüse, Hülsenfrüchte, Vollkornprodukte, Kräuter, Saaten und Fermente genussvoll miteinander verbinden lassen. \r\nIm Mittelpunkt stehen nicht starre Ernährungsregeln, sondern Verstehen, Ausprobieren und Genießen. Sie nehmen alltagstaugliche Ideen und einen persönlichen Impuls mit, wie Sie Schritt für Schritt mehr Vielfalt auf Ihren Teller bringen können. \r\n\r\nAlle praktischen Zubereitungen sind vegan.",
+                       "description":  "Die Art der täglichen Ernährung beeinflusst die Lebensbedingungen unserer Darmflora. Doch darmfreundliche Ernährung bedeutet weit mehr als einzelne „gesunde“ Lebensmittel oder den gelegentlichen Griff zu einem fermentierten Produkt. \r\n\r\nIm Kurs entdecken Sie die Bedeutung von pflanzlicher Vielfalt, Ballaststoffen und fermentierten Lebensmitteln für eine darmbewusste Ernährung. Verständliche Wissensimpulse wechseln mit kleinen Übungen zur Selbstbeobachtung und praktischer Anwendung ab. Dabei geht es auch um Ihren eigenen Ernährungsalltag: Wie vielfältig esse ich eigentlich? Wo lassen sich unkompliziert neue Lebensmittel integrieren? \r\n\r\nIm praktischen Teil bereiten Sie gemeinsam eine pflanzenreiche Mahlzeit und ergänzende Komponenten zu. Dabei wird deutlich, wie sich Gemüse, Hülsenfrüchte, Vollkornprodukte, Kräuter, Saaten und Fermente genussvoll miteinander verbinden lassen. \r\n\r\nSie nehmen alltagstaugliche Ideen und Impulse für mehr Vielfalt auf Ihrem Teller mit nach Hause. \r\n\r\nAlle praktischen Zubereitungen sind vegan.",
                        "location":  "TIETZ",
                        "room":  "Kochstudio 5.23.0",
                        "organizer":  "",
                        "images":  [
-
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
                                   ],
                        "dates":  [
                                      {
@@ -157,47 +802,490 @@
                                          "time_from":  "17:00"
                                      }
                                  ],
-                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2732606",
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2732609",
                        "ticket_phone":  ""
                    },
                    {
-                       "title":  "Chemnitz und seine Vorgeschichte",
-                       "description":  "Was steckt hinter „Aus wilder Wurzel …“, dem „Wolfsjäger“ und der gefälschten Urkunde von 1143? \r\nIn diesem Vortrag erfahren Sie, wie spannend und überraschend die Chemnitzer Vorzeit wirklich ist. Der Referent nimmt Sie mit auf eine Zeitreise bis zu 291 Millionen Jahre zurück und zeigt, wie Chemnitz auf erdgeschichtlich fruchtbarem Boden entstand. Ein Kurs für alle, die ihre Stadt und ihre Geschichte neu entdecken möchten.",
+                       "title":  "Effiziente Meetings - klar, fokussiert, ergebnisorientiert -NEU-",
+                       "description":  "Meetings sollen Zusammenarbeit erleichtern, werden aber schnell zu Zeitfressern. In diesem praxisorientierten Kurs lernen Sie, Besprechungen klar zu strukturieren, zielgerichtet zu moderieren und zu verbindlichen Ergebnissen zu führen.\r\nSie erfahren, wie Sie Ziele und Agenda sinnvoll gestalten, Diskussionen auf Kurs halten, lange Redebeiträge und Abschweifungen geschickt beschränken sowie Entscheidungen und nächste Schritte sichern. Praktische Übungen und konkrete Methoden sorgen dafür, dass Sie das Gelernte direkt in Ihrem Arbeitsalltag einsetzen können.",
+                       "location":  "online",
+                       "room":  "",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-06-15",
+                                         "date_to":  "2027-06-15",
+                                         "time_to":  "19:45",
+                                         "time_from":  "16:30"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S275B204",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Kreativität im Job: Die Superkraft in der Krise -NEU-",
+                       "description":  "Kreativität ist eine Eigenschaft über die jeder Mensch verfügt. Bislang hat Kreativität im Berufsalltag für die meisten jedoch keine große Rolle gespielt. Aber angesichts großer wirtschaftlicher und gesellschaftlicher Umbrüche braucht es genau das: die Fähigkeit, neue Fragen zu stellen, Ideen zu entwickeln und umzusetzen. Im Workshop schauen wir uns an, was Kreativität ist, wo wir unserer Kreativität begegnen und wie wir sie fördern können. ",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.18",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-06-15",
+                                         "date_to":  "2027-06-15",
+                                         "time_to":  "19:15",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S275B205",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Selbstorganisation und Resilienz im Arbeitsalltag -NEU-",
+                       "description":  "Der berufliche Alltag wird immer komplexer: Neue Aufgaben, hohe Anforderungen und ständige Erreichbarkeit gehören für viele Menschen ganz selbstverständlich dazu. Umso wichtiger ist es, den eigenen Arbeitsalltag bewusst zu gestalten und dadurch in belastenden Situationen handlungsfähig zu bleiben.\r\nIn diesem praxisorientierten Kurs lernen Sie, wie Sie Ihre Zeit und Energie sinnvoll einsetzen, Prioritäten setzen und den Überblick behalten. Gleichzeitig erfahren Sie, wie Sie Ihre persönliche Resilienz stärken, mit Stress konstruktiv umgehen und auch in herausfordernden Situationen gelassen bleiben.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.21",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-04-21",
+                                         "date_to":  "2027-04-21",
+                                         "time_to":  "15:00",
+                                         "time_from":  "10:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S275B206",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Change Management: Veränderungen erfolgreich gestalten",
+                       "description":  "Veränderungen gehören zum Alltag von Organisationen, sei es durch neue Technologien, Marktbedingungen oder interne Umstrukturierungen. Damit Veränderungen gelingen, braucht es neben einer klaren Strategie vor allem ein bewusstes Change Management, das Menschen mitnimmt und Orientierung gibt. In diesem Kurs lernen Sie die zentralen Grundlagen und Erfolgsfaktoren des Change Managements kennen. Anhand von Praxisbeispielen und Übungen wird vermittelt, wie Veränderungsprozesse geplant, kommuniziert und umgesetzt werden können. ",
+                       "location":  "online",
+                       "room":  "",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-05-04",
+                                         "date_to":  "2027-05-04",
+                                         "time_to":  "12:45",
+                                         "time_from":  "09:30"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S275B300",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "KI-Kompetenzen für Führungskräfte -NEU-",
+                       "description":  "Führung verändert sich, insbesondere durch die Möglichkeiten von Künstlicher Intelligenz (KI). Dieser praxisnahe Kurs bereitet Sie als Führungskraft darauf vor, KI nicht nur zu verstehen, sondern gezielt und verantwortungsbewusst in Ihrem Führungsalltag einzusetzen. Sie erwerben die Kompetenzen, um KI-Tools strategisch zu nutzen. Sie erfahren, wie Sie Kommunikation, Entscheidungsfindung und Wissensmanagement mithilfe von KI nachhaltig verbessern. Gestalten Sie den digitalen Wandel aktiv mit und führen Sie Ihr Team erfolgreich in die Zukunft.",
+                       "location":  "online",
+                       "room":  "",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-06-17",
+                                         "date_to":  "2027-06-17",
+                                         "time_to":  "19:15",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S275B301",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Selbstführung und Zeitmanagement für Führungskräfte -NEU-",
+                       "description":  "Führung beginnt bei der eigenen Person: Wer andere sicher und souverän führen möchte, braucht Klarheit über die eigenen Werte und Handlungsmuster. Gerade in einem anspruchsvollen Arbeitsalltag mit hohem Tempo und wachsender Verantwortung wird Selbstführung zu einer zentralen Kompetenz für wirksame und gesunde Führung.\r\nIn diesem Kurs setzen Sie sich mit Ihrer persönlichen Haltung und Ihrem Umgang mit Belastungen auseinander. Anhand praxisnaher Impulse entwickeln Sie Strategien für einen souveränen Umgang mit Druck, Unsicherheit und komplexen Entscheidungen. Sie lernen, die eigenen Ressourcen gezielt einzusetzen, Grenzen wahrzunehmen sowie Prioritäten klar zu setzen.",
+                       "location":  "online",
+                       "room":  "",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-06-22",
+                                         "date_to":  "2027-06-22",
+                                         "time_to":  "12:45",
+                                         "time_from":  "09:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S275B302",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Wokeness bei Kindern und Jugendlichen verstehen",
+                       "description":  "Um die Erlebniswelt von Kindern und Jugendlichen besser zu verstehen, kann es hilfreich sein, ihre kulturellen Prägungen und aktuellen gesellschaftlichen Deutungsmuster zu kennen. Dazu gehört ein Verständnis von Identität, Sprache und Zugehörigkeit, das oft unter dem Begriff „Wokeness“ diskutiert wird. \r\nDieser Kurs soll pädagogischem Personal und Interessierten einen verständlichen Einblick in zentrale Begriffe, aktuelle Haltungen und Zusammenhänge geben. Authentische Fallbeispiele aus der Praxis runden den Kurs ab.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.62",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-06-19",
+                                         "date_to":  "2027-06-19",
+                                         "time_to":  "13:30",
+                                         "time_from":  "09:30"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S275B402",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Hochsensibilität bei Kindern und Jugendlichen erkennen und begleiten",
+                       "description":  "Hochsensible Kinder erleben die Welt intensiver. Sie reagieren feinsinniger auf Reize, Stimmungen und zwischenmenschliche Dynamiken. Gerade für Erzieherinnen und Erzieher ist es essentiell, diese Besonderheit zu erkennen, wertfrei einzuordnen und im pädagogischen Alltag kompetent darauf einzugehen.\r\nIn diesem praxisnahen Tagesseminar lernen Sie Merkmale von Hochsensibilität kennen, setzen sich mit wissenschaftlichen Hintergründen auseinander und reflektieren mögliche Potenziale hochsensibler Kinder.\r\nDer Fokus liegt dabei auf einem ressourcenorientierten Umgang sowie der Stärkung Ihrer Handlungssicherheit im Berufsalltag. Das Seminar bietet Platz für Austausch, Wissen und Impulse – für mehr Verständnis und Vielfalt in der zeitgemäßen pädagogischen Praxis.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.08",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-03-06",
+                                         "date_to":  "2027-03-06",
+                                         "time_to":  "14:30",
+                                         "time_from":  "09:30"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S275B405",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Richtig Feedback geben - klar und wertschätzend mit Eltern kommunizieren",
+                       "description":  "Gespräche mit Eltern gehören zum Alltag von pädagogischem Personal in Kitas und Horten. Sie sind entscheidend für eine vertrauensvolle Zusammenarbeit und können gleichzeitig herausfordernd sein, insbesondere wenn sensible Themen angesprochen werden. \r\nIn diesem Kurs lernen Sie, Feedback professionell, empathisch und zugleich klar zu formulieren. Sie setzen sich mit der Wirkung von Sprache auseinander und reflektieren, wie Gespräche konstruktiv gestaltet werden können. Mithilfe von typischen Beispielen aus dem Kita-Alltag entwickeln Sie konkrete Gesprächsstrategien für eine respektvolle und vertrauensvolle Kommunikation mit Eltern. Sie erlernen, wie Sie Beobachtungen verständlich ansprechen und Kritik sensibel formulieren. Der Kurs bietet Raum für Austausch, Reflexion und praktische Übungen, die direkt im pädagogischen Alltag angewendet werden können.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.21",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-06-08",
+                                         "date_to":  "2027-06-08",
+                                         "time_to":  "16:45",
+                                         "time_from":  "10:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S275B407",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "KI in der Praxis: So entlastet sie den Arbeitsalltag",
+                       "description":  "Wie kann Künstliche Intelligenz (KI) Ihren Arbeitsalltag vereinfachen, ganz ohne komplizierte Technik? Dieser praxisorientierte Kurs zeigt, wie Sie die Möglichkeiten von KI nutzen können, um Ihre täglichen Aufgaben effizienter zu gestalten. \r\nSie lernen, wie Sie mithilfe intuitiver KI-Tools Ihre Kommunikation optimieren, die Organisation von Aufgaben und Projekten verbessern und die Informationsverarbeitung beschleunigen können. Der Fokus liegt dabei auf leicht zugänglichen, direkt nutzbaren Anwendungen. Nutzen Sie die Hilfe von KI für Routineaufgaben im Arbeitsalltag.",
+                       "location":  "online",
+                       "room":  "",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-04-29",
+                                         "date_to":  "2027-04-29",
+                                         "time_to":  "19:15",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S275B408",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Führung durch die Medizinhistorische Sammlung des Klinikums Chemnitz",
+                       "description":  "Bei dieser Führung tauchen Sie ein in die faszinierende Geschichte der sächsischen Medizin. Über 40 Jahre lang wurden im Krankenhaus Küchwald Instrumente, Geräte und Apparate aus den verschiedensten medizinischen Fachbereichen gesammelt. Von der Äthermaske bis zum Narkosegerät, vom starren Bronchoskop bis zum flexiblen Gastroskop – eine beeindruckende Auswahl historischer Geräte kann hier aus nächster Nähe betrachtet werden. Die historischen Räume des alten Badehauses bieten dafür den idealen Rahmen. Der Fokus liegt besonders auf Geräten, die in Chemnitz und Umgebung entwickelt wurden. ",
+                       "location":  "Treffpunkt: Bürgerstraße 2/Ecke Beyerstraße (Apotheke)",
+                       "room":  "",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-02-03",
+                                         "date_to":  "2027-02-03",
+                                         "time_to":  "11:30",
+                                         "time_from":  "10:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2610204",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Einführung in die Schriftkunde",
+                       "description":  "Die deutsche Kurrentschrift war etwa seit Beginn der Neuzeit bis ins 20. Jahrhundert hinein die übliche Geschäftsschrift im deutschen Sprachraum. Wer mit handschriftlichen Quellen aus diesem Zeitraum arbeitet, muss diese Schrift daher sicher lesen können. Dieser Kurs informiert über das Schriftbild der deutschen Kurrent von den Anfängen bis zum Sütterlin und erläutert gängige Abkürzungen, die heute nicht mehr ohne Weiteres verstanden werden. Vor allem aber wird das Lesen der deutschen Kurrentschrift anhand von Beispielen aus dem 17. bis 20. Jahrhundert geübt. Einige Schreibübungen erleichtern den Einstieg. ",
                        "location":  "TIETZ",
                        "room":  "Kursraum 4.07",
                        "organizer":  "",
                        "images":  [
-
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
                                   ],
                        "dates":  [
                                      {
-                                         "date_from":  "2026-11-27",
-                                         "date_to":  "2026-11-27",
-                                         "time_to":  "18:30",
-                                         "time_from":  "17:00"
+                                         "date_from":  "2027-01-18",
+                                         "date_to":  "2027-02-01",
+                                         "time_to":  "20:15",
+                                         "time_from":  "18:45"
                                      }
                                  ],
-                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2622102",
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2612045",
                        "ticket_phone":  ""
                    },
                    {
-                       "title":  "Mit Angst umgehen und mehr Sicherheit gewinnen",
-                       "description":  "Angst kann Gedanken, Entscheidungen und Beziehungen bestimmen und den eigenen Lebensraum einengen. Je mehr wir Angst vermeiden oder verdrängen, desto größer wird ihr Einfluss. Sie zeigt sich in unterschiedlichen Formen und kann bedrohlich wirken. Ihre Funktion und Bedeutung werden jedoch missverstanden, und sie wird oft als Störung oder als Blockade erlebt. \r\nIn diesem Kurs erfahren Sie, wie ein neuer Blick auf Angst und ein bewusster Umgang helfen können, Schritt für Schritt mehr Sicherheit, Selbstvertrauen und innere Freiheit zu entwickeln.",
-                       "location":  "TIETZ",
-                       "room":  "Kursraum 4.20",
+                       "title":  "Café Philo: Zur Diskussion um Krieg und Frieden",
+                       "description":  "Deutschland soll wieder „kriegstüchtig“ werden, das US-Verteidigungsministerium wurde in „Kriegsministerium“ umbenannt und der Begriff des Krieges, der in den letzten Jahrzehnten aus dem gesellschaftlichen Bewusstsein verschwunden schien, wird wieder salonfähig. Krieg erscheint in den Debatten als Mittel zur Durchsetzung imperialer, aber auch vermeintlich moralischer Ziele. \r\nDas Café Philo nimmt dies zum Anlass, die klassischen Fragen nach einem gerechten Krieg, aber auch Fragen nach dem Stand des Pazifismus, nach der Legitimität humanitärer Intervention und nicht zuletzt nach der Veränderung des Krieges durch Drohnen und Cyberangriffe zu diskutieren. Wir laden Sie zum philosophischen Gespräch ein. \r\nDiese Veranstaltung ist eine Kooperation des Freien Instituts für Bildung e. V. und der Volkshochschule Chemnitz. \r\nTermine:\r\nW2613010 \t06.10.2026, 19:00 Uhr Weltecho, Annaberger Straße 24\r\nW2613011\t03.11.2026, 19:00 Uhr Kulturhaus Arthur, Hohe Straße 33\r\nW2613012\t12.01.2027, 19:00 Uhr Weltecho, Annaberger Straße 24\r\nW2613013\t02.02.2027, 19:00 Uhr Kulturhaus Arthur, Hohe Straße 33",
+                       "location":  "Weltecho",
+                       "room":  "Annaberger Straße 24",
                        "organizer":  "",
                        "images":  [
-
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
                                   ],
                        "dates":  [
                                      {
-                                         "date_from":  "2026-10-26",
-                                         "date_to":  "2026-10-26",
-                                         "time_to":  "20:00",
+                                         "date_from":  "2027-01-12",
+                                         "date_to":  "2027-01-12",
+                                         "time_to":  "21:15",
+                                         "time_from":  "19:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2613012",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Café Philo: Zur Diskussion um Krieg und Frieden",
+                       "description":  "Deutschland soll wieder „kriegstüchtig“ werden, das US-Verteidigungsministerium wurde in „Kriegsministerium“ umbenannt und der Begriff des Krieges, der in den letzten Jahrzehnten aus dem gesellschaftlichen Bewusstsein verschwunden schien, wird wieder salonfähig. Krieg erscheint in den Debatten als Mittel zur Durchsetzung imperialer, aber auch vermeintlich moralischer Ziele. \r\nDas Café Philo nimmt dies zum Anlass, die klassischen Fragen nach einem gerechten Krieg, aber auch Fragen nach dem Stand des Pazifismus, nach der Legitimität humanitärer Intervention und nicht zuletzt nach der Veränderung des Krieges durch Drohnen und Cyberangriffe zu diskutieren. Wir laden Sie zum philosophischen Gespräch ein. \r\nDiese Veranstaltung ist eine Kooperation des Freien Instituts für Bildung e. V. und der Volkshochschule Chemnitz. \r\nTermine:\r\nW2613010 \t06.10.2026, 19:00 Uhr Weltecho, Annaberger Straße 24\r\nW2613011\t03.11.2026, 19:00 Uhr Kulturhaus Arthur, Hohe Straße 33\r\nW2613012\t12.01.2027, 19:00 Uhr Weltecho, Annaberger Straße 24\r\nW2613013\t02.02.2027, 19:00 Uhr Kulturhaus Arthur, Hohe Straße 33",
+                       "location":  "Kulturhaus Arthur",
+                       "room":  "Hohe Straße 33",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-02-02",
+                                         "date_to":  "2027-02-02",
+                                         "time_to":  "21:15",
+                                         "time_from":  "19:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2613013",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Elsass entdecken – Ein Vortrag mit Weinverkostung -NEU-",
+                       "description":  "Entdecken Sie das Elsass mit seiner bewegten deutsch-französischen Geschichte, den malerischen Fachwerkstädten und seiner besonderen Kultur.  \r\nBei diesem Vortrag kommen Sie auch auf den Geschmack: Probieren Sie ausgewählte elsässische Weine und erfahren Sie mehr über den Weinbau und die kulinarischen Besonderheiten der Region. \r\nEine genussvolle Reise zwischen Geschichte, Kultur und Wein.\r\n\r\nDiese Veranstaltung ist Teil von Bonjour Chemnitz! Tage der deutsch-französischen Freundschaft.",
+                       "location":  "TIETZ",
+                       "room":  "Kochstudio 5.23.0",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-01-28",
+                                         "date_to":  "2027-01-28",
+                                         "time_to":  "20:15",
                                          "time_from":  "17:00"
                                      }
                                  ],
-                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2632202",
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2622122",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Bildungsexkursion Netzwerke des Impressionismus – Künstler, Händler, Sammler -NEU-",
+                       "description":  "Mit dieser glanzvollen Ausstellung begeht das Museum Barberini in Potsdam sein 10 jähriges Jubiläum. \r\nLeihgaben aus Chicago, London, Paris, New York und Tokio setzen das Beziehungsgeflecht des Impressionismus opulent in Szene. \r\nWie wurde aus einer kleinen Gruppe radikaler Maler die wohl beliebteste Kunstrichtung der Moderne?\r\nWährend des Bustransfers gibt es eine vorbereitende Einführung.\r\n\r\nLetzter kostenfreier Stornotermin: 10. Dezember 2026",
+                       "location":  "Treffpunkt: Bushaltestelle Georgstraße/Omnibusbahnhof",
+                       "room":  "",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-01-11",
+                                         "date_to":  "2027-01-11",
+                                         "time_to":  "20:00",
+                                         "time_from":  "08:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2622500",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Peruanische Küche",
+                       "description":  "Tauchen Sie in die faszinierende Welt der peruanischen Gastronomie mit dem Kursleiter Pedro Montero aus Lima, Peru ein. An diesem Kochabend lernen Sie authentische peruanische Gerichte zuzubereiten, die mit frischen Zutaten und einzigartigen Aromen begeistern. Lassen Sie sich von der Vielfalt der peruanischen Küche inspirieren und entdecken Sie neue Geschmackserlebnisse. Genießen Sie ein geselliges Miteinander und bringen Sie ein Stück Peru in Ihre Küche.\r\n\r\nLetzter kostenfreier Stornotermin: 03.12.2026",
+                       "location":  "TIETZ",
+                       "room":  "Kochstudio 5.23.0",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2026-12-17",
+                                         "date_to":  "2026-12-17",
+                                         "time_to":  "20:15",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2627600",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Zyklusyoga: Zyklus als Kraftquelle",
+                       "description":  "Was wäre, wenn Ihr Menstruationszyklus nicht Ihr Problem wäre, sondern die Quelle neuer Energie? \r\nIm Kurs lernen Sie Elemente des Zyklusyoga kennen, welches Sie durch alle vier Zyklusphasen begleiten kann. Zyklusyoga besteht aus gezielten Körperhaltungen und Atemübungen, die das Hormonsystem sanft unterstützen - bei Kinderwunsch, prämenstruellem Syndrom (PMS), Schmerzen, Polyzystischem Ovarsyndrom (PCOS), Endometriose oder unregelmäßigem Zyklus. Die Zyklusphasen werden durch Zyklusyoga zum Schlüssel für weniger Stress und mehr Vertrauen in den eigenen Körper. \r\nDieser Kurs richtet sich an alle Frauen, die ihren Zyklus ganzheitlich begleiten und sich etwas Gutes tun möchten.\r\nYogavorkenntnisse sind nicht erforderlich.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 5.33",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-01-23",
+                                         "date_to":  "2027-01-23",
+                                         "time_to":  "13:15",
+                                         "time_from":  "09:30"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2631124",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Bäume begleiten durch das Jahr – die Buche",
+                       "description":  "\"Bäume geben den Seelen der Menschen Frieden.\" Nora Waln \r\nDiese Kursreihe stellt bei jedem Termin eine Baumart in den Mittelpunkt. Dabei erfahren Sie etwas über mythologische Zugänge, lernen Märchen zum Baum kennen und nähern sich den Bäumen symbolisch durch Körperübungen und Bewegung. So können Sie sich ganzheitlich von der Weisheit und Kraft der Bäume inspirieren lassen und sie als uralte Lebensbegleiter der Menschen ganz konkret erfahren. Sie lernen den jeweiligen Baum außerdem in einem waldkundlichen Porträt kennen und erfahren etwas über seine Nutzung sowie über Volksweisheiten. \r\n\r\nDie fünf Abende gehören inhaltlich zusammen, sind aber auch einzeln buchbar.\r\n\r\nDer letzte Termin in der Reihe ist:\r\nDie Birke - 9.2.27",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 5.46",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-01-12",
+                                         "date_to":  "2027-01-12",
+                                         "time_to":  "19:30",
+                                         "time_from":  "17:15"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2632111",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Bäume begleiten durch das Jahr – die Birke",
+                       "description":  "\"Bäume geben den Seelen der Menschen Frieden.\" Nora Waln \r\nDiese Kursreihe stellt bei jedem Termin eine Baumart in den Mittelpunkt. Dabei erfahren Sie etwas über mythologische Zugänge, lernen Märchen zum Baum kennen und nähern sich den Bäumen symbolisch durch Körperübungen und Bewegung. So können Sie sich ganzheitlich von der Weisheit und Kraft der Bäume inspirieren lassen und sie als uralte Lebensbegleiter der Menschen ganz konkret erfahren. Sie lernen den jeweiligen Baum außerdem in einem waldkundlichen Porträt kennen und erfahren etwas über seine Nutzung sowie über Volksweisheiten. \r\n\r\nDie fünf Abende gehören inhaltlich zusammen, sind aber auch einzeln buchbar.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 5.46",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-02-09",
+                                         "date_to":  "2027-02-09",
+                                         "time_to":  "19:30",
+                                         "time_from":  "17:15"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2632112",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Meditatives Tanzen im Rhythmus der Jahreszeiten - Lichtmess-Zeit",
+                       "description":  "Dem jeweiligen Jahreszeitenthema entsprechend, laden vier einzelne Veranstaltungen dazu ein, mit ruhigen genauso wie mit beschwingten Kreistänzen, mit Körperübungen sowie mit kleinen freien Tanzsequenzen zur Ruhe zu kommen, zur inneren Mitte zu finden und eigene Kraftquellen zu aktivieren. Die wohltuende Wirkung von Symbolik, Gebärde, Rhythmus und Musik kann sich heilend und lebenskraftstärkend auf Körper und Seele auswirken. Mit Impulsen zum Jahreszeitenthema können die Energien der jeweiligen Zeit sowie der zyklische Kreis des Lebens erspürt und erfahren werden. Die großen Lebensthemen wie Neuwerden, Wachsen, Entfalten und Loslassen klingen in vielfältiger Weise immer wieder an.\r\n\r\nDie vier Abende gehören inhaltlich zusammen, sind aber auch einzeln buchbar. Für die Teilnahme ist keine Tanzerfahrung notwendig.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 5.31",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-01-28",
+                                         "date_to":  "2027-01-28",
+                                         "time_to":  "19:30",
+                                         "time_from":  "17:15"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2632116",
                        "ticket_phone":  ""
                    },
                    {
@@ -207,7 +1295,10 @@
                        "room":  "Kursraum 4.21",
                        "organizer":  "",
                        "images":  [
-
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
                                   ],
                        "dates":  [
                                      {
@@ -221,43 +1312,49 @@
                        "ticket_phone":  ""
                    },
                    {
-                       "title":  "Gewürze neu entdecken – was Zimt, Kardamom \u0026 Co. können",
-                       "description":  "Gewürze sind weit mehr als Aromageber. Sie unterstützen die Verdauung, wärmen von innen und können Süße vertiefen. In diesem Kurs entdecken Sie die Wirkung typischer Wintergewürze und lernen ihre sinnvolle Kombination kennen. \r\nWir stellen eigene Gewürzmischungen her und erleben, wie sie Speisen verwandeln. Gemeinsam bereiten wir z. B. ein aromatisches Linsen-Wurzel-Gemüse sowie ein fein abgestimmtes Birnen-Dessert mit Kardamom zu – würzig, duftend und überraschend ausgewogen. \r\nDer Kurs lädt ein zu entdecken, wie Gewürze Tiefe schenken, Süße verfeinern und Gerichte harmonisch abrunden können. Ihre individuell zusammengestellten Mischungen sowie inspirierende Ideen für eine geschmackvolle Alltagsküche nehmen Sie mit nach Hause – für ein neues Gewürzerlebnis mit mehr Aroma, Wärme und bewussten Genuss.",
+                       "title":  "Gestärkt durch den Alltag mit Resilienz",
+                       "description":  "Resilienz ist die Fähigkeit, sich bei Stress und in schwierigen Lebenslagen zu regulieren. Resilienz hilft, in die eigene Mitte zurückzufinden, den Kopf frei zu bekommen und handlungsfähig zu werden. Resilienz zeigt sich durch innere Klarheit und einen energievollen Körper. \r\n\r\nIn diesem Kurs lernen Sie die Grundlagen und wesentlichen Zusammenhänge kennen, die Resilienz fördern. Und Sie lernen positive Signale des Körpers sowie Anzeichen von Überforderung wahrzunehmen, um darauf eingehen zu können. Dabei liegen die Schwerpunkte auf Selbstregulation, Selbstwahrnehmung, den eigenen Ressourcen und dem Pendeln zwischen unterschiedlichen Modi, um wieder in Balance zu kommen.",
                        "location":  "TIETZ",
-                       "room":  "Kochstudio 5.23.0",
+                       "room":  "Kursraum 4.07",
                        "organizer":  "",
                        "images":  [
-
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
                                   ],
                        "dates":  [
                                      {
-                                         "date_from":  "2026-11-30",
-                                         "date_to":  "2026-11-30",
-                                         "time_to":  "20:00",
-                                         "time_from":  "17:00"
+                                         "date_from":  "2027-02-27",
+                                         "date_to":  "2027-02-27",
+                                         "time_to":  "16:00",
+                                         "time_from":  "11:00"
                                      }
                                  ],
-                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2632607",
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2632217",
                        "ticket_phone":  ""
                    },
                    {
-                       "title":  "Advent in Ruhe – ein Abend für Herz und Sinne",
-                       "description":  "Die Adventszeit ist eine besondere, zugleich oft hektische Zeit. Zwischen Verpflichtungen und Erwartungen bleibt wenig Raum für Stille. Dieser Workshop lädt Sie ein, bewusst innezuhalten und sich einen Abend der Ruhe und Selbstfürsorge zu schenken. \r\nIn achtsamer Atmosphäre nehmen Sie sich Zeit für eine kleine Jahresrückschau: Was hat Sie getragen? Was durfte wachsen? Behutsame Schreibimpulse helfen, Gedanken zu ordnen und dem Erlebten einen guten inneren Platz zu geben. Der Austausch in der Gruppe ist freiwillig und findet in einem geschützten Rahmen statt. \r\n\r\nBegleitend bereiten Sie gemeinsam eine wärmende, winterliche Speise mit ausgewählten Gewürzen zu. Das bewusste Zubereiten und Genießen wird als kleines Ritual erlebt – als Einladung, auch im Alltag Momente der Sammlung zu schaffen. \r\n\r\nDieser Abend ist ein Angebot, Herz und Sinnen inmitten der Adventszeit bewusst Raum zu schenken.",
+                       "title":  "Aufbaukurs Gewaltfreie und wertschätzende Kommunikation",
+                       "description":  "Wenn Sie die Vier-Schritte-Technik der Gewaltfreien Kommunikation kennengelernt haben, beginnt die Herausforderung in der Anwendung im Alltag. In diesem Kurs können Sie Ihre Fähigkeiten für die (oft konflikthaften) Bereiche des Lebens stärken und die gewaltfreie Haltung mehr zur Geltung bringen. So kommen Sie immer entspannter mit sich und den Menschen um Sie herum in Verbindung. Ob es Streit innerhalb des Arbeitsteams gibt oder Gespräche im Privatleben schmerzlich verlaufen, es gilt immer wieder: „Gewaltfreie Kommunikation ist einfach, aber nicht leicht!“ \r\nDie Vertiefungsthemen im Kurs werden anhand der Wünsche der Anwesenden ausgewählt. \r\n\r\nEs können diese sein: \r\n- Selbstkritik und Kritik von außen empathisch aufnehmen \r\n- einfühlsame und vollständige Bitten stellen \r\n- authentisch und einfühlsam ein „Ja“ oder „Nein“ ausdrücken, aber auch empfangen \r\n- Glaubenssätze identifizieren und verwandeln \r\n- Selbstempathie stärken und Werkzeuge erlernen, um mit sich selbst verbunden zu bleiben \r\n\r\nDieser Kurs eignet sich für alle, die bereits an einem ganztägigen GFK-Kurs (acht Stunden) teilgenommen haben.",
                        "location":  "TIETZ",
-                       "room":  "Kochstudio 5.23.0",
+                       "room":  "Kursraum 4.21",
                        "organizer":  "",
                        "images":  [
-
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
                                   ],
                        "dates":  [
                                      {
-                                         "date_from":  "2026-12-02",
-                                         "date_to":  "2026-12-02",
+                                         "date_from":  "2027-01-11",
+                                         "date_to":  "2027-01-13",
                                          "time_to":  "20:00",
                                          "time_from":  "17:00"
                                      }
                                  ],
-                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2632608",
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2632403",
                        "ticket_phone":  ""
                    },
                    {
@@ -267,7 +1364,10 @@
                        "room":  "Kochstudio 5.23.0",
                        "organizer":  "",
                        "images":  [
-
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
                                   ],
                        "dates":  [
                                      {
@@ -287,7 +1387,10 @@
                        "room":  "Kochstudio 5.23.0",
                        "organizer":  "",
                        "images":  [
-
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
                                   ],
                        "dates":  [
                                      {
@@ -301,43 +1404,371 @@
                        "ticket_phone":  ""
                    },
                    {
-                       "title":  "Afternoon Tea",
-                       "description":  "Die Voraussetzung für die Kursteilnahme sind Kenntnisse mindestens auf der Stufe A2.\r\n\r\nVery British, very tasty. Come for tea, snacks and fun!\r\nTauchen Sie ein in die charmante Welt britischer Teekultur! Kommen Sie bei einer Tasse feinen Tees und traditionellen Häppchen auf Englisch miteinander ins Gespräch. Hier stehen Begegnung und Freude an der englischen Sprache und Kultur im Mittelpunkt. Tee und Snacks sind inkludiert.",
+                       "title":  "Fastenkur im Alltag",
+                       "description":  "Dieser Kurs lädt dazu ein, eine Fastenkur in den Alltag zu integrieren. Zu seinen Grundlagen zählt das Fasten nach Dr. Otto Buchinger. Nach einer Einführung zur Einstimmung beginnt wenige Tage später das gemeinsame, begleitete Fasten im Alltag über fünf Tage. In dieser Zeit lernen Sie Ihren Körper auf ganz neue Art kennen. Sie erfahren mehr über die Wirkungsweisen des Fastens. Der Kurs beinhaltet neben Achtsamkeitsübungen auch Gymnastik und Faszientraining. Zudem werden Sie für die Themen Stress und Resilienz sensibilisiert. \r\nDer Kurs richtet sich an gesunde Menschen. Bei Vorerkrankungen konsultieren Sie bitte vorab Ihre Ärztin bzw. Ihren Arzt.",
                        "location":  "TIETZ",
-                       "room":  "Kursraum 5.22",
+                       "room":  "Kursraum 5.46",
                        "organizer":  "",
                        "images":  [
-
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
                                   ],
                        "dates":  [
                                      {
-                                         "date_from":  "2026-10-29",
-                                         "date_to":  "2026-10-29",
-                                         "time_to":  "18:00",
-                                         "time_from":  "16:30"
+                                         "date_from":  "2027-01-25",
+                                         "date_to":  "2027-02-05",
+                                         "time_to":  "19:15",
+                                         "time_from":  "17:00"
                                      }
                                  ],
-                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W264ES70",
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2632612",
                        "ticket_phone":  ""
                    },
                    {
-                       "title":  "Die Hacker kommen! Live-Hacking",
-                       "description":  "Betrug beim Onlineshopping, gehackte Accounts oder Schadsoftware – laut Bitkom-Studie 2025 war mehr als jede zweite Person in Deutschland in den letzten zwölf Monaten von Onlinebetrug betroffen. In diesem Kurs erhalten Sie spannende Einblicke in die Welt der Cyberkriminalität: Erfahrene IT-Expertinnen und -Experten demonstrieren live, wie Angriffe ablaufen und wo typische Sicherheitslücken beim täglichen Surfen im Internet entstehen. Gleichzeitig lernen Sie praxisnahe Strategien kennen, mit denen Sie Ihre eigenen Daten effektiv schützen können. \r\n\r\nDiese Veranstaltung findet im Rahmen der Reihe \"Digital? Aber sicher!\" in Zusammenarbeit mit der Sächsischen Staatskanzlei, der Verbraucherzentrale Sachsen, dem Bundesamt für Sicherheit in der Informationstechnik, der Digitalagentur Sachsen und der Sächsischen Datenschutz- und Transparenzbeauftragten statt.",
+                       "title":  "Ein Zuhause schenken - Pflegefamilie werden!",
+                       "description":  "Pflegeeltern geben Kindern, die vorübergehend oder dauerhaft nicht bei ihren leiblichen Eltern leben können, ein sicheres Zuhause. Sie schenken Geborgenheit, Struktur und neue Perspektiven. Dafür braucht es Zeit, Geduld und Offenheit. Bei dieser wertvollen Tätigkeit erhalten Sie auch Unterstützung - Pflegeeltern werden fachlich begleitet, beraten und finanziell abgesichert. Wir möchten Menschen ermutigen und unterstützen, ihr Herz und ihr Zuhause für ein Pflegekind zu öffnen.\r\nIn dieser Veranstaltung erfahren Sie alles über Voraussetzungen, Ablauf und den Alltag als Pflegefamilie. Wir freuen uns auf Sie!\r\n\r\nDie Veranstaltung ist eine Kooperation des Caritasverbandes für Chemnitz und Umgebung e. V., des Jugendamtes der Stadt Chemnitz und der Volkshochschule Chemnitz.\r\n\r\n",
                        "location":  "TIETZ",
-                       "room":  "Veranstaltungssaal",
+                       "room":  "Kursraum 4.21",
                        "organizer":  "",
                        "images":  [
-
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
                                   ],
                        "dates":  [
                                      {
-                                         "date_from":  "2026-10-28",
-                                         "date_to":  "2026-10-28",
-                                         "time_to":  "19:00",
-                                         "time_from":  "17:30"
+                                         "date_from":  "2027-01-28",
+                                         "date_to":  "2027-01-28",
+                                         "time_to":  "20:15",
+                                         "time_from":  "18:45"
                                      }
                                  ],
-                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W265M402",
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2634110",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Starker Rücken, bewegter Alltag",
+                       "description":  "Die Wirbelsäule ist weit mehr als nur ein Knochengerüst, sie ist das zentrale „Organ“ unseres Bewegungsapparates und der Schutzraum für unser Nervensystem. Doch was passiert, wenn dieses komplexe System aus dem Gleichgewicht gerät?\r\nIm Fachvortrag wird die Funktionsweise der Wirbelsäule beleuchtet und erklärt, welche Ursachen hinter hartnäckigen Beschwerden stecken können.\r\n\r\nDer Referent, Dr. med René Schubert, ist Chefarzt für Orthopädie und Unfallchirurgie im Diakoniekrankenhaus Chemnitzer Land.\r\n\r\nDiese Veranstaltungen ist eine Kooperation der Pro Seniore Residenz Chemnitz und der Volkshochschule Chemnitz.",
+                       "location":  "Speisesaal der Pro Seniore Residenz Chemnitz",
+                       "room":  "Salzstraße 40",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-01-13",
+                                         "date_to":  "2027-01-13",
+                                         "time_to":  "16:00",
+                                         "time_from":  "14:30"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2636104",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Im Alter sicher leben",
+                       "description":  "Ein kurzes Telefonat, eine dringende E-Mail oder ein vermeintlicher Mitarbeiter der Bank: Betrugsversuche im Alltag nehmen zu und werden immer raffinierter. Oft wird dabei gezielt Druck aufgebaut, um schnelle Entscheidungen zu erzwingen.\r\nIm Vortrag erfahren Sie, wie Sie diese Situationen gelassen meistern. Sie beleuchten die gängigen Tricks und bekommen einfache Strategien an die Hand, um sicher und unabhängig zu bleiben.\r\n\r\nDer Referent, Jens Wagner, ist Polizeihauptmeister der Direktion Chemnitz.\r\n\r\nDiese Veranstaltungen ist eine Kooperation der Pro Seniore Residenz Chemnitz und der Volkshochschule Chemnitz.",
+                       "location":  "Speisesaal der Pro Seniore Residenz Chemnitz",
+                       "room":  "Salzstraße 40",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-02-10",
+                                         "date_to":  "2027-02-10",
+                                         "time_to":  "16:00",
+                                         "time_from":  "14:30"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2636105",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Vorsorgevollmacht = selbstbestimmt vorsorgen",
+                       "description":  "Egal in welchem Alter, jeder und jedem kann es passieren, dass sie oder er aufgrund eines Unfalls oder einer Krankheit nicht mehr kommunizieren und wichtige Angelegenheiten selbstständig regeln kann. Welche Vorsorgemöglichkeiten und Verfahrensweisen für den Notfall gibt es? Wie finde ich mich zurecht? Welchen Unterschied gibt es bei der Vorsorgevollmacht, der Betreuungsverfügung oder der Patientenverfügung? Auf all diese Fragen erhalten Sie im Kurs fachkundige Antworten.\r\nAußerdem wird über das Ehegattenvertretungsrecht in Gesundheitsangelegenheiten informiert.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.07",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-02-03",
+                                         "date_to":  "2027-02-03",
+                                         "time_to":  "18:30",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2636114",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Rhetorik und Kommunikation - Crashkurs",
+                       "description":  "Gelungene Kommunikation findet immer dann statt, wenn eine gute Verbindung zur Gesprächspartnerin und zum Gesprächspartner aufgebaut werden kann. Hierfür gibt es verschiedene Techniken, die Sie erlernen können. Anwendungsgebiete sind Gespräche, Verhandlungen, Streitgespräche, Präsentationen und Vorträge. Bei allen Gesprächsformen gibt es wiederkehrende Abläufe, die Sie kennen sollten, damit Sie Ihr gewünschtes Ergebnis erreichen. Lernen Sie die Techniken der Profis kennen, z. B. verbale sowie nonverbale Kommunikation, Fragetechniken, Rhetorik für Kurzvorträge und den Umgang mit schwierigen Gesprächspartnerinnen und -partnern.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.62",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-01-15",
+                                         "date_to":  "2027-01-16",
+                                         "time_to":  "21:30",
+                                         "time_from":  "16:30"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W265B200",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Wertschätzend und auf Augenhöhe - Gewaltfreie Kommunikation für den Beruf",
+                       "description":  "Im beruflichen Kontakt mit Kolleginnen und Kollegen, Vorgesetzten oder Schutzbefohlenen ist das Gespräch ein wichtiges Element, um eigene Anliegen zu äußern und sich über Vorhaben der Anderen zu verständigen. Eine wertschätzende Kommunikation ist die sichere Grundlage, um gemeinsam etwas zu bewegen, Konflikte zu klären und Beziehungen zu stärken. Bei der Gewaltfreien Kommunikation nach Dr. Marshall B. Rosenberg ist weniger die Methode entscheidend, als vielmehr die Haltung, mit der Gespräche und Besprechungen geführt werden. \r\n\r\nDer Kurs gibt eine Einführung. Praktische Übungen unter Anleitung der erfahrenen Kursleitung ermöglichen Ihnen die Anwendung und den Transfer in Ihren beruflichen Alltag.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.07",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-01-16",
+                                         "date_to":  "2027-01-16",
+                                         "time_to":  "16:30",
+                                         "time_from":  "09:30"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W265B202",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Werteorientiert führen – Haltung zeigt Wirkung -NEU-",
+                       "description":  "Erfolgreiche Führung beginnt nicht bei Methoden oder Tools, sondern bei der eigenen Haltung. In einer dynamischen Arbeitswelt ist eine wertebasierte Führung der Schlüssel zu Orientierung, Vertrauen im Team und klaren Entscheidungen. \r\nIn diesem Kurs setzen Sie sich mit Ihren persönlichen Werten und deren Einfluss auf Ihr Führungsverhalten auseinander. Sie reflektieren, welche Haltung Ihr Handeln prägt und wie Sie authentisch führen können. Anhand konkreter Beispiele aus dem Arbeitsalltag entwickeln Sie Strategien, um Ihre Werte im Führungsalltag sichtbar und wirksam umzusetzen. Der Kurs bietet Raum für Selbstreflexion, Austausch sowie praktische Impulse, die Sie direkt in Ihren beruflichen Alltag übertragen können.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.62",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-02-01",
+                                         "date_to":  "2027-02-01",
+                                         "time_to":  "16:45",
+                                         "time_from":  "10:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W265B213",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Selbstführung für Führungskräfte -NEU-",
+                       "description":  "Führung beginnt bei der eigenen Person: Wer andere sicher und souverän führen möchte, braucht Klarheit über die eigenen Werte und Handlungsmuster. Gerade in einem anspruchsvollen Arbeitsalltag mit hohem Tempo und wachsender Verantwortung wird Selbstführung zu einer zentralen Kompetenz für wirksame und gesunde Führung.\r\nIn diesem Kurs setzen Sie sich mit Ihrer persönlichen Haltung und Ihrem Umgang mit Belastungen auseinander. Anhand praxisnaher Impulse entwickeln Sie Strategien für einen souveränen Umgang mit Druck, Unsicherheit und komplexen Entscheidungen. Sie lernen, die eigenen Ressourcen gezielt einzusetzen, Grenzen wahrzunehmen sowie Prioritäten klar zu setzen, ohne dabei die Balance zwischen Leistungsfähigkeit und persönlicher Stabilität aus dem Blick zu verlieren. Ziel ist es, die eigene Wirksamkeit zu stärken und bewusster mit den Anforderungen des Führungsalltags umzugehen.",
+                       "location":  "online",
+                       "room":  "",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-01-19",
+                                         "date_to":  "2027-01-19",
+                                         "time_to":  "15:00",
+                                         "time_from":  "10:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W265B214",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Kraftquellen der eigenen Biografie entdecken – Ressourcen erkennen und für den Kita-Alltag nutzen  -NEU-",
+                       "description":  "Nach einem langen Arbeitstag in der Kita nach Hause kommen und noch Energie haben, für sich selbst, für einen schönen Abend, für das, worauf man sich freut. Das klingt für viele pädagogische Fachkräfte weit entfernt. Dabei liegt die Antwort oft in der eigenen Geschichte.\r\nIn diesem Seminar ergründen Sie, was Ihnen im Leben immer wieder Freude und Kraft gegeben hat. Mit kreativen Methoden finden Sie heraus, wie Sie diese Momente bewusst wieder in Ihren Alltag holen können. Sie entdecken Ihre persönlichen Kraftquellen neu: Menschen, Orte, Rituale. Entwickeln Sie ein Gespür dafür, was Ihnen guttut und gehen Sie gelassener und freudiger in den Kita-Alltag.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.62",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-01-19",
+                                         "date_to":  "2027-01-19",
+                                         "time_to":  "15:30",
+                                         "time_from":  "09:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W265B401",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Hochsensibilität bei Kindern und Jugendlichen erkennen und begleiten",
+                       "description":  "Hochsensible Kinder erleben die Welt intensiver. Sie reagieren feinsinniger auf Reize, Stimmungen und zwischenmenschliche Dynamiken. Gerade für Erzieherinnen und Erzieher ist es essentiell, diese Besonderheit zu erkennen, wertfrei einzuordnen und im pädagogischen Alltag kompetent darauf einzugehen.\r\nIn diesem praxisnahen Tagesseminar lernen Sie Merkmale von Hochsensibilität kennen, setzen sich mit wissenschaftlichen Hintergründen auseinander und reflektieren mögliche Potenziale hochsensibler Kinder.\r\nDer Fokus liegt dabei auf einem ressourcenorientierten Umgang sowie der Stärkung Ihrer Handlungssicherheit im Berufsalltag. Das Seminar bietet Platz für Austausch, Wissen und Impulse – für mehr Verständnis und Vielfalt in der zeitgemäßen pädagogischen Praxis.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.08",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-01-16",
+                                         "date_to":  "2027-01-16",
+                                         "time_to":  "14:30",
+                                         "time_from":  "09:30"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W265B405",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Wokeness bei Kindern und Jugendlichen verstehen -NEU-",
+                       "description":  "Um die Erlebniswelt von Kindern und Jugendlichen besser zu verstehen, kann es hilfreich sein, ihre kulturellen Prägungen und aktuellen gesellschaftlichen Deutungsmuster zu kennen. Dazu gehört ein Verständnis von Identität, Sprache und Zugehörigkeit, das oft unter dem Begriff „Wokeness“ diskutiert wird. \r\nDieser Kurs soll pädagogischem Personal und Interessierten einen verständlichen Einblick in zentrale Begriffe, aktuelle Haltungen und Zusammenhänge geben. Authentische Fallbeispiele aus der Praxis runden den Kurs ab.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.62",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-01-30",
+                                         "date_to":  "2027-01-30",
+                                         "time_to":  "13:30",
+                                         "time_from":  "09:30"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W265B407",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Kollegiale Fallberatung in pädagogischen Teams -NEU-",
+                       "description":  "Kollegiale Fallberatung unterstützt pädagogische Teams dabei, Herausforderungen aus dem Berufsalltag strukturiert, lösungsorientiert und gemeinsam zu reflektieren. \r\n\r\nIn diesem Kurs lernen Sie das Prinzip der kollegialen Fallberatung kennen und erfahren, wie Sie Gespräche methodisch klar und praxisnah gestalten können. Im Mittelpunkt stehen Ablauf, Rollen, Gesprächsstruktur sowie hilfreiche Methoden. Beispiele aus der pädagogischen Arbeit und Übungen fördern die sichere Anwendung im eigenen Team und im Berufsalltag.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.08",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-01-09",
+                                         "date_to":  "2027-01-09",
+                                         "time_to":  "13:30",
+                                         "time_from":  "09:30"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W265B409",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "ELSTER - Steuererklärung online: Neues und Wissenswertes",
+                       "description":  "Voraussetzungen: Computergrundkenntnisse\r\n\r\nDas ELSTER-Verfahren bietet Ihnen die Möglichkeit, Ihre Steuererklärungen und Steuermeldungen elektronisch via Internet an das regional zuständige Finanzamt zu übermitteln. Im Rahmen dieses Kurses erfahren Sie Wissenswertes über den erforderlichen Registrierungsvorgang. Außerdem lernen Sie die Nutzung des ELSTER-Portals sowie dessen grundlegende Funktionen anhand von Beispielen kennen.",
+                       "location":  "online",
+                       "room":  "",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-01-11",
+                                         "date_to":  "2027-01-11",
+                                         "time_to":  "20:15",
+                                         "time_from":  "18:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W265G200",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Alltagshelfer Smartphone: Apps rund um die Gesundheit",
+                       "description":  "Voraussetzungen: Der Kurs spricht Personen an, die sich weiterführend mit ihrem Smartphone beschäftigen möchten.\r\n\r\nIn diesem Kurs lernen Sie Apps kennen, die speziell für Seniorinnen und Senioren hilfreich im Alltag sein können. Sie erfahren, welche Apps rund um Gesundheit, Bewegung und Wohlbefinden nützlich sind, von Schrittzählern und Sportprogrammen bis hin zu Notfallfunktionen.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.64",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-01-12",
+                                         "date_to":  "2027-01-12",
+                                         "time_to":  "19:15",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W265M108",
+                       "ticket_phone":  ""
+                   },
+                   {
+                       "title":  "Mobil mit dem Smartphone",
+                       "description":  "Voraussetzungen: Der Kurs spricht Personen an, die sich weiterführend mit ihrem Smartphone beschäftigen möchten.\r\n\r\nSie möchten Ihre nächsten Wandertouren planen? Sie bereiten gerade Ihren nächsten Urlaub vor? In diesem Kurs erfahren Sie viel Nützliches rund um Mobilität mit dem Smartphone. Sie lernen, Routen zum Fahrradfahren in praktischen Apps zu finden oder zu planen. Sie erlernen, mit dem Smartphone Unterkünfte für Ihren Urlaub zu suchen und digital einzuchecken. Sie üben, an Ihrem eigenen Telefon den Standort zu teilen und den schnellsten Fußweg zur nächsten Urlaubsattraktion zu finden. Diese und noch viele weitere Tipps rund um Ihre Reisen erhalten Sie in diesem Kurs.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.64",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-02-03",
+                                         "date_to":  "2027-02-03",
+                                         "time_to":  "19:15",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W265M109",
                        "ticket_phone":  ""
                    }
                ]
