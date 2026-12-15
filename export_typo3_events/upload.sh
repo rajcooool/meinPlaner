@@ -13,10 +13,10 @@ LOCAL_FILE="$DIR/typo3_events.json"
 
 # --- GITHUB KONFIGURATION ---
 
-ENV_FILE="/home/admin/export_typo3_events/github.env"
+ENV_FILE="${ENV_FILE:-$DIR/github.env}"
 
 if [[ ! -f "$ENV_FILE" ]]; then
-    echo "FEHLER: $ENV_FILE nicht gefunden."
+    echo "FEHLER: $ENV_FILE nicht gefunden (Vorlage: $DIR/github.env.example)."
     exit 1
 fi
 

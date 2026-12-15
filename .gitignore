@@ -1,2 +1,3 @@
 *.bak
 *_neu.json
+export_typo3_events/github.env
