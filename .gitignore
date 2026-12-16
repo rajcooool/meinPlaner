@@ -1,3 +1,7 @@
 *.bak
 *_neu.json
 export_typo3_events/github.env
+veranstaltungen/export-typo3/config.env
+veranstaltungen/export-typo3/typo3_events.json
+veranstaltungen/export-vhs/kurse_events.json
+veranstaltungen/**/*.log

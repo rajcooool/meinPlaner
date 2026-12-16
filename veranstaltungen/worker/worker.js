@@ -5,6 +5,7 @@
 //   EVENTS        KV-Namespace (Speicher fuer die Exporte)
 //   SECRET_TOKEN  Secret, Lese-Token(s), mehrere durch Komma getrennt
 //   UPLOAD_TOKEN  Secret, Token fuer die Exporte
+//   AI            Workers AI (Einordnung in Kategorien)
 //
 // Endpunkte:
 //   GET  /               Events (Lese-Token)
@@ -16,7 +17,33 @@
 // Reihenfolge = Reihenfolge der Events in der Ausgabe
 const SOURCES = ["kurse", "typo3"];
 
+const SOURCE_HINTS = {
+  kurse: "Kurs der Volkshochschule (VHS) Chemnitz",
+  typo3: "Veranstaltung der Stadtbibliothek oder Musikschule Chemnitz"
+};
+
 const JSON_HEADERS = { "Content-Type": "application/json; charset=utf-8" };
+
+// --------------------------------------------------
+// Kategorien
+// --------------------------------------------------
+const CATEGORIES = [
+  "Ausstellungen", "Bühne", "Feste", "Film", "Gespräch", "Humor",
+  "Kinder und Familie", "Konzerte", "Kulinarik", "Kultur", "Kulturhauptstadt",
+  "Literatur", "Messen/Märkte", "Museum", "Musical/Show", "Natur und Umwelt",
+  "Party", "Senioren", "Sport", "Stadtführungen", "Veranstaltung", "Vorträge",
+  "Weihnachten", "Wissenschaft", "Workshop"
+];
+// Wenn das Modell keine gueltige Kategorie liefert (wird nicht gemerkt)
+const FALLBACK_CATEGORY = "Veranstaltung";
+
+const AI_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
+const AI_BATCH_SIZE = 15;      // Events pro Modell-Aufruf
+const AI_CONCURRENCY = 3;      // gleichzeitige Modell-Aufrufe
+const DESCRIPTION_CHARS = 600; // Laenge der Beschreibung im Prompt
+
+// Erhoehen, wenn sich Kategorien oder Prompt aendern -> alles wird neu eingeordnet
+const CATEGORY_VERSION = 1;
 
 export default {
   async fetch(request, env) {
@@ -112,7 +139,11 @@ async function handleStatus(request, env) {
     const { value, metadata } = await env.EVENTS.getWithMetadata(name);
     status[name] = value === null
       ? null
-      : { uploaded_at: metadata?.uploaded_at ?? "", count: metadata?.count ?? null };
+      : {
+        uploaded_at: metadata?.uploaded_at ?? "",
+        count: metadata?.count ?? null,
+        uncategorized: metadata?.uncategorized ?? null
+      };
   }
   return jsonResponse(status, 200, { "Cache-Control": "no-store" });
 }
@@ -146,10 +177,169 @@ async function handleUpload(request, env, name) {
     return jsonResponse({ error: "'events' ist leer, Upload abgelehnt" }, 400);
   }
 
+  const { uncategorized } = await categorizeEvents(env, name, data.events);
+
   await env.EVENTS.put(name, JSON.stringify(data), {
-    metadata: { uploaded_at: new Date().toISOString(), count: data.events.length }
+    metadata: {
+      uploaded_at: new Date().toISOString(),
+      count: data.events.length,
+      uncategorized
+    }
   });
-  return jsonResponse({ ok: true, source: name, count: data.events.length });
+  return jsonResponse({ ok: true, source: name, count: data.events.length, uncategorized });
+}
+
+// --------------------------------------------------
+// Kategorien per Workers AI
+// --------------------------------------------------
+
+// Setzt ev.category fuer alle Events. Bereits eingeordnete, unveraenderte
+// Events kommen aus dem Speicher "categories:<quelle>", nur neue gehen ans Modell.
+async function categorizeEvents(env, source, events) {
+  const cacheKey = `categories:${source}`;
+  const cache = (await env.EVENTS.get(cacheKey, "json")) ?? {};
+  const prints = await Promise.all(events.map(fingerprint));
+
+  const todo = [];
+  events.forEach((ev, i) => {
+    const known = cache[prints[i]];
+    if (CATEGORIES.includes(known)) {
+      ev.category = known;
+    } else {
+      todo.push(i);
+    }
+  });
+
+  const batches = [];
+  for (let i = 0; i < todo.length; i += AI_BATCH_SIZE) {
+    batches.push(todo.slice(i, i + AI_BATCH_SIZE));
+  }
+  await runLimited(batches, AI_CONCURRENCY, async (batch) => {
+    let result = [];
+    try {
+      result = await classifyBatch(env, source, batch.map(i => events[i]));
+    } catch (err) {
+      console.error(`Kategorisierung fehlgeschlagen (${source}): ${err.message}`);
+    }
+    batch.forEach((eventIndex, j) => {
+      events[eventIndex].category = result[j] ?? null;
+    });
+  });
+
+  // Speicher auf aktuelle Events beschraenken, Notwerte nicht merken
+  const newCache = {};
+  let uncategorized = 0;
+  events.forEach((ev, i) => {
+    if (ev.category) {
+      newCache[prints[i]] = ev.category;
+    } else {
+      ev.category = FALLBACK_CATEGORY;
+      uncategorized++;
+    }
+  });
+  await env.EVENTS.put(cacheKey, JSON.stringify(newCache));
+
+  return { uncategorized };
+}
+
+// Liefert je Event eine gueltige Kategorie oder null
+async function classifyBatch(env, source, events) {
+  if (!env.AI) {
+    throw new Error("AI-Binding ist nicht konfiguriert");
+  }
+
+  const list = events.map((ev, i) => {
+    const parts = [`${i + 1}. Titel: ${cleanText(ev.title)}`];
+    const desc = cleanText(ev.description).slice(0, DESCRIPTION_CHARS);
+    if (desc) parts.push(`   Beschreibung: ${desc}`);
+    const where = [ev.location, ev.room].map(cleanText).filter(Boolean).join(", ");
+    if (where) parts.push(`   Ort: ${where}`);
+    if (cleanText(ev.organizer)) parts.push(`   Veranstalter: ${cleanText(ev.organizer)}`);
+    return parts.join("\n");
+  }).join("\n\n");
+
+  const system =
+    "Du ordnest Veranstaltungen in Chemnitz genau einer Kategorie zu.\n" +
+    `Erlaubte Kategorien (exakt so schreiben): ${CATEGORIES.join("; ")}.\n` +
+    `Nimm "${FALLBACK_CATEGORY}" nur, wenn keine andere Kategorie passt.\n` +
+    'Antworte ausschliesslich mit JSON in der Form {"kategorien": ["...", "..."]}, ' +
+    "eine Kategorie pro Veranstaltung, in derselben Reihenfolge und Anzahl.";
+  const user =
+    `Herkunft: ${SOURCE_HINTS[source] ?? source}\n` +
+    `Anzahl Veranstaltungen: ${events.length}\n\n${list}`;
+
+  const result = await env.AI.run(AI_MODEL, {
+    messages: [
+      { role: "system", content: system },
+      { role: "user", content: user }
+    ],
+    temperature: 0,
+    max_tokens: 40 * events.length + 100
+  });
+
+  const answer = parseAnswer(result?.response);
+  return events.map((_, i) => normalizeCategory(answer[i]));
+}
+
+// Antwort des Modells -> Array von Strings (robust gegen Text drumherum)
+function parseAnswer(response) {
+  let data = response;
+  if (typeof data === "string") {
+    const start = data.search(/[[{]/);
+    const end = Math.max(data.lastIndexOf("}"), data.lastIndexOf("]"));
+    if (start === -1 || end < start) return [];
+    try {
+      data = JSON.parse(data.slice(start, end + 1));
+    } catch {
+      return [];
+    }
+  }
+  if (Array.isArray(data)) return data;
+  if (data && Array.isArray(data.kategorien)) return data.kategorien;
+  return [];
+}
+
+const CATEGORY_LOOKUP = new Map(
+  CATEGORIES.map(c => [c.toLowerCase().replace(/\s+/g, ""), c])
+);
+
+function normalizeCategory(value) {
+  if (typeof value !== "string") return null;
+  return CATEGORY_LOOKUP.get(value.toLowerCase().replace(/\s+/g, "")) ?? null;
+}
+
+// HTML entfernen, Leerraum zusammenfassen
+function cleanText(value) {
+  return (value ?? "")
+    .toString()
+    .replace(/<[^>]*>/g, " ")
+    .replace(/&nbsp;/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/&quot;/g, '"')
+    .replace(/&#0?39;|&apos;/g, "'")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+async function fingerprint(ev) {
+  const text = [CATEGORY_VERSION, ev.title, ev.description, ev.location, ev.room, ev.organizer]
+    .map(v => (v ?? "").toString())
+    .join("\u0000");
+  const hash = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return [...new Uint8Array(hash)].slice(0, 16).map(b => b.toString(16).padStart(2, "0")).join("");
+}
+
+async function runLimited(items, limit, fn) {
+  let next = 0;
+  const workers = Array.from({ length: Math.min(limit, items.length) }, async () => {
+    while (next < items.length) {
+      const item = items[next++];
+      await fn(item);
+    }
+  });
+  await Promise.all(workers);
 }
 
 // --------------------------------------------------

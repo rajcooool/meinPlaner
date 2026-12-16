@@ -35,9 +35,30 @@ function createKv(initial = {}) {
 const READ = "lese-token";
 const UPLOAD = "upload-token";
 
-function env(kvData = {}, extra = {}) {
-  return { EVENTS: createKv(kvData), SECRET_TOKEN: READ, UPLOAD_TOKEN: UPLOAD, ...extra };
+// Ersatz fuer Workers AI: answer(anzahl, prompt) liefert die Antwort des "Modells"
+function createAi(answer = (n) => JSON.stringify({ kategorien: Array(n).fill("Workshop") })) {
+  const ai = {
+    calls: [],
+    async run(model, input) {
+      const user = input.messages.find(m => m.role === "user").content;
+      const n = Number(user.match(/Anzahl Veranstaltungen: (\d+)/)[1]);
+      ai.calls.push({ model, n, user });
+      return { response: answer(n, user) };
+    }
+  };
+  return ai;
 }
+
+function env(kvData = {}, extra = {}) {
+  return {
+    EVENTS: createKv(kvData), AI: createAi(), SECRET_TOKEN: READ, UPLOAD_TOKEN: UPLOAD, ...extra
+  };
+}
+
+const withoutCategory = (body) => ({
+  ...body,
+  events: body.events.map(({ category, ...rest }) => rest)
+});
 
 function req(method, path, { token, body } = {}) {
   const headers = token ? { Authorization: `Bearer ${token}` } : {};
@@ -55,7 +76,7 @@ const sample = (title) => JSON.stringify({
 // --------------------------------------------------
 // Gleichheit mit dem bisherigen Worker
 // --------------------------------------------------
-test("Ausgabe ist identisch mit meinPlaner/worker.js", async () => {
+test("Ausgabe ist identisch mit meinPlaner/worker.js (bis auf category)", async () => {
   const kurse = readFileSync(repoFile("kurse_events.json"), "utf8");
   const typo3 = readFileSync(repoFile("typo3_events.json"), "utf8");
 
@@ -85,7 +106,75 @@ test("Ausgabe ist identisch mit meinPlaner/worker.js", async () => {
   const newBody = await res.json();
 
   assert.ok(newBody.events.length > 0);
-  assert.deepEqual(newBody, oldBody);
+  assert.ok(newBody.events.every(ev => ev.category === "Workshop"));
+  assert.deepEqual(withoutCategory(newBody), oldBody);
+});
+
+// --------------------------------------------------
+// Kategorien
+// --------------------------------------------------
+const many = (n, prefix) => JSON.stringify({
+  events: Array.from({ length: n }, (_, i) => ({
+    title: `${prefix} ${i}`, description: "<p>Text &amp; mehr</p>", location: "TIETZ", room: "",
+    organizer: "", images: [], dates: [], ticket_url: "", ticket_phone: ""
+  }))
+});
+
+test("Kategorien: Batches, Modell, HTML entfernt", async () => {
+  const e = env();
+  const up = await worker.fetch(req("PUT", "/upload/typo3", { token: UPLOAD, body: many(32, "Event") }), e);
+  assert.equal(up.status, 200);
+  assert.equal((await up.json()).uncategorized, 0);
+  assert.deepEqual(e.AI.calls.map(c => c.n), [15, 15, 2]);
+  assert.ok(e.AI.calls.every(c => c.model === "@cf/meta/llama-3.3-70b-instruct-fp8-fast"));
+  assert.match(e.AI.calls[0].user, /Beschreibung: Text & mehr/);
+  assert.match(e.AI.calls[0].user, /Stadtbibliothek/);
+});
+
+test("Kategorien werden gemerkt, nur neue/geaenderte Events gehen ans Modell", async () => {
+  const e = env();
+  await worker.fetch(req("PUT", "/upload/kurse", { token: UPLOAD, body: many(5, "A") }), e);
+  assert.equal(e.AI.calls.length, 1);
+
+  // gleiche Events nochmal -> kein Modell-Aufruf
+  await worker.fetch(req("PUT", "/upload/kurse", { token: UPLOAD, body: many(5, "A") }), e);
+  assert.equal(e.AI.calls.length, 1);
+
+  // 5 alte + 2 neue -> nur 2 ans Modell, Speicher enthaelt nur aktuelle Events
+  const data = JSON.parse(many(5, "A"));
+  data.events.push(...JSON.parse(many(2, "B")).events);
+  await worker.fetch(req("PUT", "/upload/kurse", { token: UPLOAD, body: JSON.stringify(data) }), e);
+  assert.equal(e.AI.calls.length, 2);
+  assert.equal(e.AI.calls[1].n, 2);
+  assert.equal(Object.keys(await e.EVENTS.get("categories:kurse", "json")).length, 7);
+});
+
+test("Antworten werden normalisiert, ungueltige -> Veranstaltung und nicht gemerkt", async () => {
+  const e = env({}, {
+    AI: createAi(() => 'Hier: {"kategorien": ["konzerte", "Messen / Märkte", "Quatsch"]} ok?')
+  });
+  const up = await worker.fetch(req("PUT", "/upload/kurse", { token: UPLOAD, body: many(4, "X") }), e);
+  assert.equal((await up.json()).uncategorized, 2);
+
+  const stored = await e.EVENTS.get("kurse", "json");
+  assert.deepEqual(stored.events.map(ev => ev.category),
+    ["Konzerte", "Messen/Märkte", "Veranstaltung", "Veranstaltung"]);
+  assert.equal(Object.keys(await e.EVENTS.get("categories:kurse", "json")).length, 2);
+
+  const st = await (await worker.fetch(req("GET", "/status", { token: READ }), e)).json();
+  assert.equal(st.kurse.uncategorized, 2);
+});
+
+test("Modell-Fehler oder fehlendes AI-Binding: Upload klappt trotzdem", async () => {
+  const failing = env({}, { AI: { async run() { throw new Error("down"); } } });
+  const r1 = await worker.fetch(req("PUT", "/upload/kurse", { token: UPLOAD, body: many(3, "X") }), failing);
+  assert.equal(r1.status, 200);
+  assert.equal((await r1.json()).uncategorized, 3);
+
+  const noAi = env({}, { AI: undefined });
+  const r2 = await worker.fetch(req("PUT", "/upload/kurse", { token: UPLOAD, body: many(3, "X") }), noAi);
+  assert.equal(r2.status, 200);
+  assert.ok((await noAi.EVENTS.get("kurse", "json")).events.every(ev => ev.category === "Veranstaltung"));
 });
 
 // --------------------------------------------------
@@ -121,7 +210,7 @@ test("Upload speichert Daten mit Metadaten, /status zeigt sie", async () => {
   const e = env();
   const up = await worker.fetch(req("PUT", "/upload/kurse", { token: UPLOAD, body: "﻿" + sample("a") }), e);
   assert.equal(up.status, 200);
-  assert.deepEqual(await up.json(), { ok: true, source: "kurse", count: 1 });
+  assert.deepEqual(await up.json(), { ok: true, source: "kurse", count: 1, uncategorized: 0 });
 
   const st = await worker.fetch(req("GET", "/status", { token: READ }), e);
   assert.equal(st.status, 200);
