@@ -1128,6 +1128,29 @@
                        "ticket_phone":  ""
                    },
                    {
+                       "title":  "Telefonseelsorge - Ein besonderes Ehrenamt",
+                       "description":  "Die Veranstaltung gibt einen Einblick in die Arbeit der Telefonseelsorge in Chemnitz. Die Telefonseelsorge bietet Menschen in Krisen, bei Sorgen oder in belastenden Lebenssituationen die Möglichkeit, anonym und rund um die Uhr mit jemandem zu sprechen. Doch wie sieht diese Arbeit eigentlich aus? Wie werden die ehrenamtlichen Mitarbeiterinnen und Mitarbeiter auf diese Aufgabe vorbereitet und ausgebildet? ",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.07",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-01-20",
+                                         "date_to":  "2027-01-20",
+                                         "time_to":  "18:30",
+                                         "time_from":  "17:00"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2616020",
+                       "ticket_phone":  ""
+                   },
+                   {
                        "title":  "Das Elsass und seine Weinkultur – Eine genussvolle Entdeckungsreise -NEU-",
                        "description":  "Entdecken Sie das Elsass mit seiner bewegten deutsch-französischen Geschichte, den malerischen Fachwerkstädten und seiner besonderen Kultur.  \r\nBei diesem Vortrag kommen Sie auch auf den Geschmack: Probieren Sie ausgewählte elsässische Weine und erfahren Sie mehr über den Weinbau und die kulinarischen Besonderheiten der Region. \r\nEine genussvolle Reise zwischen Geschichte, Kultur und Wein.\r\n\r\nDiese Veranstaltung ist Teil von Bonjour Chemnitz! Tage der deutsch-französischen Freundschaft.",
                        "location":  "TIETZ",
@@ -1171,29 +1194,6 @@
                                      }
                                  ],
                        "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2622500",
-                       "ticket_phone":  ""
-                   },
-                   {
-                       "title":  "Peruanische Küche",
-                       "description":  "Tauchen Sie in die faszinierende Welt der peruanischen Gastronomie mit dem Kursleiter Pedro Montero aus Lima, Peru ein. An diesem Kochabend lernen Sie authentische peruanische Gerichte zuzubereiten, die mit frischen Zutaten und einzigartigen Aromen begeistern. Lassen Sie sich von der Vielfalt der peruanischen Küche inspirieren und entdecken Sie neue Geschmackserlebnisse. Genießen Sie ein geselliges Miteinander und bringen Sie ein Stück Peru in Ihre Küche.\r\n\r\nLetzter kostenfreier Stornotermin: 03.12.2026",
-                       "location":  "TIETZ",
-                       "room":  "Kochstudio 5.23.0",
-                       "organizer":  "",
-                       "images":  [
-                                      {
-                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
-                                          "copyright":  ""
-                                      }
-                                  ],
-                       "dates":  [
-                                     {
-                                         "date_from":  "2026-12-17",
-                                         "date_to":  "2026-12-17",
-                                         "time_to":  "20:15",
-                                         "time_from":  "17:00"
-                                     }
-                                 ],
-                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-W2627600",
                        "ticket_phone":  ""
                    },
                    {
