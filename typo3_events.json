@@ -1,106 +1,6 @@
 {
     "events": [
         {
-            "title": "19. Chemnitzer Leseadvent \u2013 Lesungen, Gespr\u00e4che und Musik",
-            "description": "<p>Die Reihe Leseadvent bietet in der oftmals hektischen Vorweihnachtszeit den Menschen einen Moment des Innehaltens und des Nachdenkens. Chemnitzer Pers\u00f6nlichkeiten lesen Texte zum Thema Ankunft bzw. Advent vor und werden zu ihrer Person und ihren aktuellen Projekten befragt. Sch\u00fclerinnen und Sch\u00fclern der St\u00e4dtischen Musikschule umrahmen die Veranstaltungen musikalisch.</p> <p>heute zu Gast: Massumeh Banbertina vom Iranian Home Chemnitz e. V.</p> <p>Moderation: Pfarrer Christoph Weber</p> <p>Eintritt frei</p>",
-            "organizer": "Stadtbibliothek Chemnitz",
-            "location": "TIETZ, Zentralbibliothek, Bereich Kultur & L\u00e4nder",
-            "room": "",
-            "images": [
-                {
-                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2026/Leseadvent_zum_Nachh\u00f6ren.png",
-                    "copyright": ""
-                }
-            ],
-            "dates": [
-                {
-                    "date_from": "2026-12-17",
-                    "date_to": "",
-                    "time_from": "17:00",
-                    "time_to": "18:00"
-                }
-            ],
-            "ticket_url": "",
-            "ticket_phone": "0371 488 4222",
-            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/19-chemnitzer-leseadvent-lesungen-gespraeche-und-musik-3"
-        },
-        {
-            "title": "Sprechstunde digitale Angebote und E-Books",
-            "description": "<p>Sie wissen nicht, warum Zeitungen bei <strong>PressReader</strong> nicht laden, wie Sie <strong>filmfriend</strong> auf dem Fernseher starten, wo Sie <strong>LinkedIn</strong>-Kurse absolvieren k\u00f6nnen oder wie Sie Ihr Onleihe-E-Book auf dem <strong>E-Book-Reader</strong> lesen k\u00f6nnen?</p> <p>In unserer individuellen Beratung kl\u00e4ren wir allgemeine Fragen, helfen bei der Bedienung und l\u00f6sen Hardware-Probleme rund um all unsere digitalen Angebote.</p> <p>Anmeldung erbeten unter <a class=\"cc_extern\" href=\"https://www.supersaas.de/schedule/Stadtbibliothek-Chemnitz/Sprechstunde_digitales_Angebot\" target=\"_blank\">https://www.supersaas.de/schedule/Stadtbibliothek-Chemnitz/Sprechstunde_digitales_Angebot</a></p> <p>oder melden Sie sich telefonisch unter 4884222 an.</p> <p><i>Eintritt: frei</i></p>",
-            "organizer": "Stadtbibliothek Chemnitz",
-            "location": "TIETZ, Zentralbibliothek, Beratungstheke Wissenschaft & Technik",
-            "room": "",
-            "images": [
-                {
-                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2026/Sprechstunde_gif.gif",
-                    "copyright": ""
-                }
-            ],
-            "dates": [
-                {
-                    "date_from": "2026-12-17",
-                    "date_to": "",
-                    "time_from": "16:00",
-                    "time_to": "17:00"
-                }
-            ],
-            "ticket_url": "",
-            "ticket_phone": "0371 488 4222",
-            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/e-book-sprechstunde-2-1-2-1"
-        },
-        {
-            "title": "Einf\u00fchrung/ F\u00fchrerschein 3D-Drucker",
-            "description": "<p>Wie funktioniert ein 3D-Drucker? Wo finde ich nutzbare Modelle? Was muss ich einstellen?<br />Wir zeigen Ihnen, wie sie den 3D-Drucker und die Software PursaSlicer bedienen. Die Einf\u00fchrung dauert circa 2 Stunden und ist kostenfrei.</p> <p>Danach erhalten Sie einen F\u00fchrerschein und k\u00f6nnen die Technik selbstst\u00e4ndig nutzen.</p> <p>M\u00f6chten Sie sich schon vorab mit 3D-Drucken besch\u00e4ftigen? Dann st\u00f6bern Sie doch mal in unseren Medien zu 3D-Druck oder besuchen Sie den Kurs \u201e3D-Druck \u2013Grundlagen\u201c auf unserem E-Learning-Portal.</p>  <p>Zielgruppe: <strong>Einf\u00fchrungsveranstaltung f\u00fcr Erwachsene und Kinder ab 12 Jahren in Begleitung eines Erwachsenen</strong></p> <p><i>kostenfrei, mit Anmeldung</i></p>  <p>Die Termine:<br />Do | 17.12. | 15 bis 17 Uhr<br /><br />Ort: TIETZ, Zentralbibliothek, BibLab-C, MakerBereich</p>",
-            "organizer": "Stadtbibliothek Chemnitz",
-            "location": "Tietz, Zentralbibliothek, BibLab-C",
-            "room": "",
-            "images": [
-                {
-                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/1695049139058.jpg",
-                    "copyright": ""
-                }
-            ],
-            "dates": [
-                {
-                    "date_from": "2026-12-17",
-                    "date_to": "",
-                    "time_from": "15:00",
-                    "time_to": "17:00"
-                }
-            ],
-            "ticket_url": "",
-            "ticket_phone": "0371 488 4222",
-            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/einfuehrung-fuehrerschein-3d-drucker-1-1-1"
-        },
-        {
-            "title": "Gaming Arena: Let's play \u2013 Zocken in der Bibo",
-            "description": "<p class=\"MsoNoSpacing\">Wir spielen gemeinsam neue Spiele an der PlayStation5, Nintendo Switch 1 und 2 und anderen Konsolen.</p> <p class=\"MsoNoSpacing\">Empfohlen ab 12 Jahren. Eine Anmeldung ist nicht erforderlich.</p> <p class=\"MsoNoSpacing\"><i>kostenfrei</i></p> <p class=\"MsoNoSpacing\">&nbsp;</p>",
-            "organizer": "Stadtbibliothek Chemnitz",
-            "location": "Tietz, Zentralbibliothek, BibLab-C",
-            "room": "",
-            "images": [
-                {
-                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2021/biblabgaming.jpg",
-                    "copyright": ""
-                },
-                {
-                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2023/Gaming_let_s_play.jpg",
-                    "copyright": ""
-                }
-            ],
-            "dates": [
-                {
-                    "date_from": "2026-12-17",
-                    "date_to": "",
-                    "time_from": "15:00",
-                    "time_to": "18:00"
-                }
-            ],
-            "ticket_url": "",
-            "ticket_phone": "0371 488 4222",
-            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/biblab-c-lets-play-zocken-in-der-bibo-2"
-        },
-        {
             "title": "Pen & Paper - Rollenspieletreff & Einf\u00fchrung (\"Winterzauber\")",
             "description": "<p>Wir spielen auf Deutsch und wahlweise auf Englisch einstiegsfreundliche Pen &amp; Paper Rollenspiele ohne dicke Regelwerke (One-Shots und kleinere Erz\u00e4hlspiele), aber daf\u00fcr mit ordentlich Spannung und kurz vor Weihnachten im winterlichen Setting.&nbsp;</p> <p>Triggerwarnung: In den jeweiligen Spielrunden kann es zu verbalen Beschreibungen von emotional sowie moralisch herausfordernden Themen kommen. Die Spielleitungen sind dazu angehalten, vorm Spiel auf diese Themen hinzuweisen und Sicherheitsmechaniken ins Spiel einzubauen. Um das gemeinsame Spielerlebnis nicht zu stark zu limitieren, empfehlen wir ein Mindestalter von 8 Jahren f\u00fcr die Spielenden (falls nicht anders angegeben).</p> <p>Aktuell bieten wir folgende Spielrunden an:&nbsp;<br /><br />* Elfendetektive (Deutsch, ab 8 Jahre), 4/5 Pl\u00e4tze belegt&nbsp;<br />* Honey Heist (ENGLISH, 12+ years), 4/6 spots taken, STARTS 15:45!&nbsp;<br />* Mausritter (Deutsch, ab 8 Jahre), 3/5 Pl\u00e4tze belegt&nbsp;<br />* Tunnel Goons (Deutsch, ab 10 Jahre) 5/5 Pl\u00e4tze belegt<br /><br />Mehr zu den Runden:&nbsp;<br />- Elfendetektive: In der Werkstatt des Weihnachtsmannes verschwinden Geschenke und ihr als flei\u00dfige Elfen wollt schauen, warum und wohin diese Geschenke eigentlich verschwinden...<br />- Mausritter: Beim \"Weihnachtschaos in Winzlingen\" besucht ihr als Gruppe von M\u00e4usen eine winzige Stadt im Weihnachtsfieber&nbsp;<br />- Honey Heist: \"A Very Honey Heist Christmas: Santa's missing. His only hope is a crew of washed-up semi-retired bears\"&nbsp;<br />- Tunnel Goons...&nbsp;</p> <p>Bitte gern bei Anmeldung schon Spielwunsch angeben (zum Beispiel ins Feld f\u00fcr \u201cAlter\u2026\u201d). Sollten die Runden voll sein, kann man einer Warteliste beitreten. Wir suchen auch immer nach engagierten Spielleitungen. Meldet euch gern vorab per Mail, wenn ihr eine Spielrunde leiten m\u00f6chtet: biblab-c@stadtbibliothek-chemnitz.de<br />&nbsp;</p> <p><strong>Bitte unbedingt anmelden</strong>, damit wir die Spielleitungen und Spielrunden vorab besser planen k\u00f6nnen: <a href=\"https://www.stadtbibliothek-chemnitz.de/buchen\">https://www.stadtbibliothek-chemnitz.de/buchen</a> (Falls die Veranstaltung dort nicht auftaucht, ist sie derzeit ausgebucht)<br />&nbsp;</p> <p>** EN **</p> <p><br />We offer beginner-friendly TTRPG (tabletop role-playing game) one-shot adventures in a pre-christmas winter setting.&nbsp;</p> <p>Trigger warning: The individual roleplaying groups may experience verbal descriptions of emotionally as well as morally challenging topics. Our game hosts are asked to mention such topics before the game and include ttrpg safety techniques into the game. In order to keep a nice game experience for all participants, we recommend a minimum age of 8 years for the players. &nbsp;</p> <p>Please specify which session you want to participate in.&nbsp;</p> <p>We are also looking for English speaking players and game hosts. In both cases please write us an e-mail beforehand: biblab-c@stadtbibliothek-chemnitz.de<br />&nbsp;</p> <p><strong>Please sign up. </strong>This helps us having enough game hosts available: <a href=\"https://www.stadtbibliothek-chemnitz.de/buchen\">https://www.stadtbibliothek-chemnitz.de/buchen</a>&nbsp;</p>",
             "organizer": "Stadtbibliothek Chemnitz",
@@ -171,30 +71,6 @@
             "ticket_url": "",
             "ticket_phone": "0371 488 4222",
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/weihnachtlicher-nachmittag"
-        },
-        {
-            "title": "Auf leisen Sohlen\u2026 im Vita",
-            "description": "<p><strong>Geschichten zum Zuh\u00f6ren vorgetragen f\u00fcr alle mit gespitzten Ohren</strong></p> <p>Unsere Vorlesepaten lesen neueste Kinderb\u00fccher, Klassiker, \u201eBestseller\u201c der eigenen Kinderzeit oder auch selbst geschriebene Texte.</p> <p>Der Eintritt ist frei.</p>",
-            "organizer": "F\u00f6rderer der Stadtbibliothek Chemnitz e. V.",
-            "location": "Stadtteilbibliothek Vita-Center",
-            "room": "",
-            "images": [
-                {
-                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2021/Vorlesen-Kinder.jpg",
-                    "copyright": ""
-                }
-            ],
-            "dates": [
-                {
-                    "date_from": "2026-12-19",
-                    "date_to": "",
-                    "time_from": "10:30",
-                    "time_to": "11:30"
-                }
-            ],
-            "ticket_url": "",
-            "ticket_phone": "",
-            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/auf-leisen-sohlen-2-4-1"
         },
         {
             "title": "Bl\u00e4serweihnacht",
@@ -293,30 +169,6 @@
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/auf-leisen-sohlen-2-8-3-3"
         },
         {
-            "title": "Auf leisen Sohlen... im Yorck",
-            "description": "<p><strong>Geschichten zum Zuh\u00f6ren vorgetragen f\u00fcr alle mit gespitzten Ohren</strong></p> <p>Unsere Vorlesepaten lesen neueste Kinderb\u00fccher, Klassiker, \u201eBestseller\u201c der eigenen Kinderzeit oder auch selbst geschriebene Texte.</p> <p>Der Eintritt ist frei.</p>",
-            "organizer": "F\u00f6rderer der Stadtbibliothek Chemnitz e. V.",
-            "location": "Stadtteilbibliothek im Yorckgebiet",
-            "room": "",
-            "images": [
-                {
-                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2021/Vorlesen-Yorck.jpg",
-                    "copyright": ""
-                }
-            ],
-            "dates": [
-                {
-                    "date_from": "2026-12-22",
-                    "date_to": "",
-                    "time_from": "16:30",
-                    "time_to": "17:30"
-                }
-            ],
-            "ticket_url": "",
-            "ticket_phone": "",
-            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/auf-leisen-sohlen-im-yorck-1"
-        },
-        {
             "title": "Facharbeits-Sprechstunde f\u00fcr Sch\u00fcler:innen",
             "description": "<p>Wir helfen beim Recherchieren in Bibliothekskatalogen sowie Online-Datenbanken und bieten kostenlos Hilfe zur Selbsthilfe f\u00fcr eine effektive Recherche.</p> <p>Die Anmeldung mit Angabe des Themas der Facharbeit ist erforderlich. Nutzen Sie unser <a class=\"cc_intern\" href=\"t3://page?uid=129\">Online-Buchungssystem</a> oder senden Sie eine <a class=\"cc_mail\" href=\"mailto:facharbeit@stadtbibliothek-chemnitz.de\">E-Mail</a>.</p> <p><i>kostenfrei (mit g\u00fcltigem Bibliotheksausweis)</i></p>",
             "organizer": "Stadtbibliothek Chemnitz",
@@ -341,7 +193,7 @@
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/facharbeits-sprechstunde-fuer-schuelerinnen-2-1"
         },
         {
-            "title": "Welcome to the library - Lerntisch f\u00fcr Deutschlernende",
+            "title": "Der Lerntisch f\u00fcr Deutschlernende f\u00e4llt heute aus",
             "description": "<p>Ehrenamtliche Lernpaten helfen Deutschlernenden bei Hausaufgaben aus den DaF-Kursen, helfen bei der Pr\u00fcfungsvorbereitung und \u00fcben die Kommunikation in deutscher Sprache.</p> <p><i>kostenfrei</i></p>",
             "organizer": "Stadtbibliothek Chemnitz",
             "location": "TIETZ, Zentralbibliothek, Bereich Kultur & L\u00e4nder",
@@ -461,6 +313,34 @@
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/auf-leisen-sohlen-im-tietz"
         },
         {
+            "title": "Zentralbibliothek: Sprachcaf\u00e9",
+            "description": "<p>Sprachcaf\u00e9 in der Stadtbibliothek \u2013 Sprachen lernen in entspannter Atmosph\u00e4re. Lockere Unterhaltung mit deutschen Muttersprachlern. Jede/r ist willkommen: Vorbeikommen, Kontakte kn\u00fcpfen, Erfahrungen austauschen, Sprechen \u00fcben oder einfach nur zuh\u00f6ren. Ohne Druck \u2013 daf\u00fcr Tee, Pl\u00e4tzchen und nette Leute. Egal welches Sprachniveau du hast, wir freuen uns, dich kennenzulernen.</p> <p><i>Eintritt: frei</i></p>",
+            "organizer": "F\u00f6rderer der Stadtbibliothek Chemnitz e. V.",
+            "location": "Tietz, Zentralbibliothek, BibLab-C",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2024/Sprachencafe-playmobil-pixabay.jpg",
+                    "copyright": ""
+                },
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2024/Sprachencafe_HP.jpg",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-01-04",
+                    "date_to": "",
+                    "time_from": "15:00",
+                    "time_to": "16:30"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/sprachencafe-1-1"
+        },
+        {
             "title": "Auf leisen Sohlen... im Yorck",
             "description": "<p><strong>Geschichten zum Zuh\u00f6ren vorgetragen f\u00fcr alle mit gespitzten Ohren</strong></p> <p>Unsere Vorlesepaten lesen neueste Kinderb\u00fccher, Klassiker, \u201eBestseller\u201c der eigenen Kinderzeit oder auch selbst geschriebene Texte.</p> <p>Der Eintritt ist frei.</p>",
             "organizer": "F\u00f6rderer der Stadtbibliothek Chemnitz e. V.",
@@ -509,8 +389,8 @@
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/auf-leisen-sohlen-1-8-7-5-1"
         },
         {
-            "title": "Welcome to the library - Lerntisch f\u00fcr Deutschlernende",
-            "description": "<p>Ehrenamtliche Lernpaten helfen Deutschlernenden bei Hausaufgaben aus den DaF-Kursen, helfen bei der Pr\u00fcfungsvorbereitung und \u00fcben die Kommunikation in deutscher Sprache.</p> <p><i>kostenfrei</i></p>",
+            "title": "Der Lerntisch f\u00fcr Deutschlernende f\u00e4llt heute aus.",
+            "description": "<p><strong>Am 5. Januar wird kein Hausaufgabentisch zum Deutschlernen stattfinden. &nbsp;Das erste Mal treffen wir uns wieder am 12. Januar 2027.</strong></p> <p>Ehrenamtliche Lernpaten helfen Deutschlernenden bei Hausaufgaben aus den DaF-Kursen, helfen bei der Pr\u00fcfungsvorbereitung und \u00fcben die Kommunikation in deutscher Sprache.</p> <p><i>kostenfrei</i></p>",
             "organizer": "Stadtbibliothek Chemnitz",
             "location": "TIETZ, Zentralbibliothek, Bereich Kultur & L\u00e4nder",
             "room": "",
@@ -579,6 +459,78 @@
             "ticket_url": "",
             "ticket_phone": "0371 488 4222",
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/facharbeits-sprechstunde-fuer-schuelerinnen-2"
+        },
+        {
+            "title": "TIETZ: Literarisch ins neue Jahr",
+            "description": "<p><strong>Neujahrsempfang der Internationalen Stefan-Heym-Gesellschaft</strong></p> <p><i>Eintritt: frei | Anmeldung: </i><a href=\"mailto:heym.gesellschaft@stadt-chemnitz.de\"><i>heym.gesellschaft@stadt-chemnitz.de</i></a></p> <p>Henry Kreul erinnert an die schlesische Autorin Ruth Hoffmann (1893 \u2013 1974). Ihre Erz\u00e4hlung \u201eDer dritte K\u00f6nig\u201c spielt an Hochneujahr unmittelbar nach dem Zweiten Weltkrieg. Wie viele Werke Hoffmanns behandelt sie im Kern das Ringen um Menschlichkeit auch unter schweren Bedingungen.</p> <p>Die Internationale Stefan-Heym-Gesellschaft wurde 2009 in Chemnitz gegr\u00fcndet. Ihr Anliegen ist es, das Andenken an den in Chemnitz geborenen Schriftsteller Stefan Heym (1913 - 2001) und sein literarisches Werk zu bewahren und zu pflegen.</p>",
+            "organizer": "Internationale Stefan-Heym-Gesellschaft e. V.",
+            "location": "Stefan-Heym-Forum",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2027/Logo-ISHG-300x119.gif",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-01-06",
+                    "date_to": "",
+                    "time_from": "19:00",
+                    "time_to": "21:00"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/tietz-literarisch-ins-neue-jahr"
+        },
+        {
+            "title": "Bibliothek im Vita-Center: Leseclub \u2013 zusammen liest man weniger allein",
+            "description": "<p>Wir sprechen gemeinsam \u00fcber B\u00fccher die uns aktuell beindruckt und inspiriert haben. Leserinnen und Leser, welche ihre Lekt\u00fcreerlebnisse gern mit anderen teilen und diskutieren m\u00f6chten, sind herzlich willkommen. Eintritt: frei</p>",
+            "organizer": "Stadtbibliothek Chemnitz",
+            "location": "Stadtteilbibliothek Vita-Center",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2024/Leseclub-Vita-_c_pixabay.jpg",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-01-06",
+                    "date_to": "",
+                    "time_from": "15:00",
+                    "time_to": "16:30"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "0371 488 4222",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/leseclub-zusammen-liest-man-weniger-allein-1-1"
+        },
+        {
+            "title": "Zentralbibliothek: Workshop BorrowBox - Unsere Onleihe hei\u00dft ab 1. Januar 2027 BorrowBox!",
+            "description": "<p>Ort: Zentralbibliothek, Lernraum&nbsp;</p> <p><i>Teilnahme kostenfrei</i></p> <p>Sie m\u00f6chten den Umgang mit unserer neuen Online- Bibliothek BorrowBox erlernen? Hier erfahren Sie, was die Plattform zu bieten hat und welche \u00c4nderungen es im Vergleich zur Onleihe gibt. Wir geben eine allgemeine Einf\u00fchrung und kl\u00e4ren individuelle Fragen.</p>  ",
+            "organizer": "Stadtbibliothek Chemnitz",
+            "location": "",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2027/Foto_17_Logo_Banner_BorrowBox_\u00dcbergang.png",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-01-07",
+                    "date_to": "",
+                    "time_from": "14:00",
+                    "time_to": "16:00"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "0371 488 4222",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/zentralbibliothek-workshop-borrowbox-unsere-onleihe-heisst-ab-1-januar-2027-borrowbox"
         },
         {
             "title": "Sprechstunde digitale Angebote und E-Books",
@@ -797,6 +749,30 @@
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/facharbeits-sprechstunde-fuer-schuelerinnen-3"
         },
         {
+            "title": "Zentralbibliothek: Workshop BorrowBox - Unsere Onleihe hei\u00dft ab 1. Januar 2027 BorrowBox!",
+            "description": "<p>Ort: Zentralbibliothek, Lernraum&nbsp;</p> <p><i>Teilnahme kostenfrei</i></p> <p>Sie m\u00f6chten den Umgang mit unserer neuen Online- Bibliothek BorrowBox erlernen? Hier erfahren Sie, was die Plattform zu bieten hat und welche \u00c4nderungen es im Vergleich zur Onleihe gibt. Wir geben eine allgemeine Einf\u00fchrung und kl\u00e4ren individuelle Fragen.</p>",
+            "organizer": "Stadtbibliothek Chemnitz",
+            "location": "",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2027/Foto_17_Logo_Banner_BorrowBox_\u00dcbergang.png",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-01-14",
+                    "date_to": "",
+                    "time_from": "14:00",
+                    "time_to": "16:00"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "0371 488 4222",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/zentralbibliothek-workshop-borrowbox-unsere-onleihe-heisst-ab-1-januar-2027-borrowbox-1"
+        },
+        {
             "title": "Sprechstunde digitale Angebote und E-Books",
             "description": "<p>Sie wissen nicht, warum Zeitungen bei <strong>PressReader</strong> nicht laden, wie Sie <strong>filmfriend</strong> auf dem Fernseher starten, wo Sie <strong>LinkedIn</strong>-Kurse absolvieren k\u00f6nnen oder wie Sie Ihr Onleihe-E-Book auf dem <strong>E-Book-Reader</strong> lesen k\u00f6nnen?</p> <p>In unserer individuellen Beratung kl\u00e4ren wir allgemeine Fragen, helfen bei der Bedienung und l\u00f6sen Hardware-Probleme rund um all unsere digitalen Angebote.</p> <p>Anmeldung erbeten unter <a class=\"cc_extern\" href=\"https://www.supersaas.de/schedule/Stadtbibliothek-Chemnitz/Sprechstunde_digitales_Angebot\" target=\"_blank\">https://www.supersaas.de/schedule/Stadtbibliothek-Chemnitz/Sprechstunde_digitales_Angebot</a></p> <p>oder melden Sie sich telefonisch unter 4884222 an.</p> <p><i>Eintritt: frei</i></p>",
             "organizer": "Stadtbibliothek Chemnitz",
@@ -965,6 +941,30 @@
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/facharbeits-sprechstunde-fuer-schuelerinnen-5-1"
         },
         {
+            "title": "Zentralbibliothek: Workshop BorrowBox - Unsere Onleihe hei\u00dft ab 1. Januar 2027 BorrowBox!",
+            "description": "<p>Ort: Zentralbibliothek, Lernraum&nbsp;</p> <p><i>Teilnahme kostenfrei</i></p> <p>Sie m\u00f6chten den Umgang mit unserer neuen Online- Bibliothek BorrowBox erlernen? Hier erfahren Sie, was die Plattform zu bieten hat und welche \u00c4nderungen es im Vergleich zur Onleihe gibt. Wir geben eine allgemeine Einf\u00fchrung und kl\u00e4ren individuelle Fragen.</p>",
+            "organizer": "Stadtbibliothek Chemnitz",
+            "location": "",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2027/Foto_17_Logo_Banner_BorrowBox_\u00dcbergang.png",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-01-21",
+                    "date_to": "",
+                    "time_from": "14:00",
+                    "time_to": "16:00"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "0371 488 4222",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/zentralbibliothek-workshop-borrowbox-unsere-onleihe-heisst-ab-1-januar-2027-borrowbox-2"
+        },
+        {
             "title": "Sprechstunde digitale Angebote und E-Books",
             "description": "<p>Sie wissen nicht, warum Zeitungen bei <strong>PressReader</strong> nicht laden, wie Sie <strong>filmfriend</strong> auf dem Fernseher starten, wo Sie <strong>LinkedIn</strong>-Kurse absolvieren k\u00f6nnen oder wie Sie Ihr Onleihe-E-Book auf dem <strong>E-Book-Reader</strong> lesen k\u00f6nnen?</p> <p>In unserer individuellen Beratung kl\u00e4ren wir allgemeine Fragen, helfen bei der Bedienung und l\u00f6sen Hardware-Probleme rund um all unsere digitalen Angebote.</p> <p>Anmeldung erbeten unter <a class=\"cc_extern\" href=\"https://www.supersaas.de/schedule/Stadtbibliothek-Chemnitz/Sprechstunde_digitales_Angebot\" target=\"_blank\">https://www.supersaas.de/schedule/Stadtbibliothek-Chemnitz/Sprechstunde_digitales_Angebot</a></p> <p>oder melden Sie sich telefonisch unter 4884222 an.</p> <p><i>Eintritt: frei</i></p>",
             "organizer": "Stadtbibliothek Chemnitz",
@@ -1037,6 +1037,30 @@
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/biblab-c-lets-play-zocken-in-der-bibo-1-3"
         },
         {
+            "title": "Zentralbibliothek: Offene Textwerkstatt des Freien Deutschen Autorenverbandes",
+            "description": "<p>Lektorieren der eigenen Texte. Wer das erste Mal kommt, kann auch einfach nur zuh\u00f6ren.</p> <p><i>Veranstaltung kostenfrei</i></p>",
+            "organizer": "Freier Deutscher Autorenverband, Landesverband Sachsen e. V.",
+            "location": "",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/Schreiben-pixabay-typewriter-801921_1280.jpg",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-01-23",
+                    "date_to": "",
+                    "time_from": "11:00",
+                    "time_to": "14:00"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/offene-textwerkstatt-des-freien-deutschen-autorenverbandes-1-1-1"
+        },
+        {
             "title": "Auf leisen Sohlen\u2026  im TIETZ",
             "description": "<p>Unsere Vorlesepaten lesen neueste Kinderb\u00fccher, Klassiker, \u201eBestseller\u201c der eigenen Kinderzeit oder auch selbst geschriebene Texte.</p> <p>Der Eintritt ist frei.</p>",
             "organizer": "Stadtbibliothek Chemnitz",
@@ -1083,6 +1107,30 @@
             "ticket_url": "",
             "ticket_phone": "",
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/auf-leisen-sohlen-2-4-4-2"
+        },
+        {
+            "title": "Zentralbibliothek: Lesezeit - Zusammen liest man weniger allein",
+            "description": "<p>Schluss mit einsamer Lekt\u00fcre in den eigenen vier W\u00e4nden! Unsere Vorlesepatin Heike Kozik hat interessante B\u00fccher ausgesucht und liest daraus vor.</p> <p>Es ist keine Anmeldung notwendig, kommen Sie einfach vorbei!</p> <p>Ort: TIETZ, Zentralbibliothek, Bibliothekslabor Open Space</p> <p><i>kostenfrei</i></p>",
+            "organizer": "Stadtbibliothek Chemnitz",
+            "location": "Tietz, Zentralbibliothek, GamingArena/OpenSpace, 3. Etage",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2027/Vorlesen_Kozik_neu.jpeg",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-01-25",
+                    "date_to": "",
+                    "time_from": "14:30",
+                    "time_to": "15:30"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "0371 488 4222",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/lesezeit-zusammen-liest-man-weniger-allein-1"
         },
         {
             "title": "Welcome to the library - Lerntisch f\u00fcr Deutschlernende",
@@ -1133,7 +1181,31 @@
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/facharbeits-sprechstunde-fuer-schuelerinnen-7"
         },
         {
-            "title": "Bonjour Chemnitz! Pascale Hugues liest aus \"So voller Leben\"",
+            "title": "Zentralbibliothek: Workshop BorrowBox - Unsere Onleihe hei\u00dft ab 1. Januar 2027 BorrowBox!",
+            "description": "<p>Ort: Zentralbibliothek, Lernraum&nbsp;</p> <p><i>Teilnahme kostenfrei</i></p> <p>Sie m\u00f6chten den Umgang mit unserer neuen Online- Bibliothek BorrowBox erlernen? Hier erfahren Sie, was die Plattform zu bieten hat und welche \u00c4nderungen es im Vergleich zur Onleihe gibt. Wir geben eine allgemeine Einf\u00fchrung und kl\u00e4ren individuelle Fragen.</p>",
+            "organizer": "Stadtbibliothek Chemnitz",
+            "location": "",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2027/Foto_17_Logo_Banner_BorrowBox_\u00dcbergang.png",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-01-28",
+                    "date_to": "",
+                    "time_from": "14:00",
+                    "time_to": "16:00"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "0371 488 4222",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/zentralbibliothek-workshop-borrowbox-unsere-onleihe-heisst-ab-1-januar-2027-borrowbox-3"
+        },
+        {
+            "title": "Zentralbibliothek: Bonjour Chemnitz! Pascale Hugues liest aus \"So voller Leben\"",
             "description": "<p><strong>Termin:</strong> Donnerstag, 28. Januar 2027</p> <p><strong>Beginn:</strong> 18 Uhr</p> <p><strong>Ort:</strong> Zentralbibliothek im TIETZ, Veranstaltungssaal</p> <p><strong>Eintritt:</strong> frei</p> <p><strong>Lesung und Gespr\u00e4ch in deutscher Sprache</strong></p> <p>Was pr\u00e4gt unsere Identit\u00e4t: Herkunft, Sprache oder pers\u00f6nliche Erinnerungen? In ihrem bewegenden Buch \u201eSo voller Leben\u201c begibt sich die franz\u00f6sische Journalistin und Autorin Pascale Hugues auf die Spuren ihrer Mutter und erz\u00e4hlt von einem Leben zwischen Deutschland und Frankreich, famili\u00e4ren Geheimnissen und psychischen Erkrankungen. Eine pers\u00f6nliche und zugleich zeitgeschichtliche Spurensuche \u00fcber Liebe, Erinnerung und die deutsch-franz\u00f6sische Geschichte. <a href=\"https://www.rowohlt.de/buch/pascale-hugues-so-voller-leben-9783498008451\">https://www.rowohlt.de/buch/pascale-hugues-so-voller-leben-9783498008451</a></p> <p>Moderation: Violaine Varin<br /><br /><i>In Kooperation mit der Stadt Chemnitz und dem Institut francais Sachsen anl\u00e4sslich der Tage der deutsch-franz\u00f6sischen Freundschaft \u201eBonjour Chemnitz!\"</i></p>",
             "organizer": "Stadtbibliothek Chemnitz",
             "location": "TIETZ, Zentralbibliothek",
@@ -1277,6 +1349,34 @@
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/auf-leisen-sohlen-1-8-7-3-1-1"
         },
         {
+            "title": "Zentralbibliothek: Sprachcaf\u00e9",
+            "description": "<p>Sprachcaf\u00e9 in der Stadtbibliothek \u2013 Sprachen lernen in entspannter Atmosph\u00e4re. Lockere Unterhaltung mit deutschen Muttersprachlern. Jede/r ist willkommen: Vorbeikommen, Kontakte kn\u00fcpfen, Erfahrungen austauschen, Sprechen \u00fcben oder einfach nur zuh\u00f6ren. Ohne Druck \u2013 daf\u00fcr Tee, Pl\u00e4tzchen und nette Leute. Egal welches Sprachniveau du hast, wir freuen uns, dich kennenzulernen.</p> <p><i>Eintritt: frei</i></p>",
+            "organizer": "F\u00f6rderer der Stadtbibliothek Chemnitz e. V.",
+            "location": "Tietz, Zentralbibliothek, BibLab-C",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2024/Sprachencafe-playmobil-pixabay.jpg",
+                    "copyright": ""
+                },
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2024/Sprachencafe_HP.jpg",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-02-01",
+                    "date_to": "",
+                    "time_from": "15:00",
+                    "time_to": "16:30"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/sprachencafe-1-2"
+        },
+        {
             "title": "Es gibt f\u00fcr alles eine App",
             "description": "<p>In diesem interaktiven Workshop lernen Teilnehmende verschiedene Apps kennen, ihre Funktionen verstehen und sie praktisch im Alltag einzusetzen. Sie haben die M\u00f6glichkeit, die<br />Anwendungen unter Hilfestellung selbst herunterzuladen, Einstellungen vorzunehmen und zu entdecken, wie digitale Helfer den Alltag unterst\u00fctzen k\u00f6nnen.<br />&nbsp;</p> <p><strong>Wann?</strong></p> <p>02.02.2027 (10-12 Uhr)</p> <p><strong>Wo?</strong></p> <p>Zentralbibliothek/ Lernraum</p> <p><strong>Wie?</strong></p> <p>kostenfrei, mit Anmeldung</p>",
             "organizer": "BibLab-C Projektnetzwerk",
@@ -1351,6 +1451,30 @@
             "ticket_url": "",
             "ticket_phone": "0371 488 4222",
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/biblab-c-einfuehrung-audiostudio-2-3-2"
+        },
+        {
+            "title": "Bibliothek im Vita-Center: Leseclub \u2013 zusammen liest man weniger allein",
+            "description": "<p>Wir sprechen gemeinsam \u00fcber B\u00fccher die uns aktuell beindruckt und inspiriert haben. Leserinnen und Leser, welche ihre Lekt\u00fcreerlebnisse gern mit anderen teilen und diskutieren m\u00f6chten, sind herzlich willkommen. Eintritt: frei</p>",
+            "organizer": "Stadtbibliothek Chemnitz",
+            "location": "Stadtteilbibliothek Vita-Center",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2024/Leseclub-Vita-_c_pixabay.jpg",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-02-03",
+                    "date_to": "",
+                    "time_from": "15:00",
+                    "time_to": "16:30"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "0371 488 4222",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/leseclub-zusammen-liest-man-weniger-allein-1-2"
         },
         {
             "title": "Gaming Arena: Let's play \u2013 Zocken in der Bibo",
@@ -1473,6 +1597,30 @@
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/auf-leisen-sohlen-2-4-4-2-2"
         },
         {
+            "title": "Zentralbibliothek: Hans Brinkmann zum 70.",
+            "description": "<p><strong>Buchpremiere des neuen Gedichtbandes \u201eEndger\u00e4te\u201c</strong></p> <p>Moderation: Lutz Graner | Musik: Mathis Stendike</p> <p>TIETZ, Stefan-Heym-Forum | Eintritt: frei</p> <p>Hans Brinkmann legt zu Jahresbeginn sein 14. Buch, sein zehntes im Eichenspinner Verlag, vor und ist trotzdem noch immer kaum mehr als ein Geheimtipp in der Lyrik-Bubble. Wie gewohnt geht es um Politik, Gesellschaft, Kunst und Natur. Die Gedichte voller Witz und Klugheit entstanden zwischen 2023 und 2026. Vom ersten bis zum aktuellen Gedichtband erstreckt sich eine erstaunliche, poetische Chronik. Und vom Autor selbst vorgelesen entfaltet sich der zynische Zauber der Texte noch immer am besten.</p>",
+            "organizer": "Stadtbibliothek Chemnitz",
+            "location": "Stefan-Heym-Forum",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2027/Hans-Brinkmann_Endgeraete.jpg",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-02-16",
+                    "date_to": "",
+                    "time_from": "19:00",
+                    "time_to": "20:30"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "0371 488 4222",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/zentralbibliothek-hans-brinkmann-zum-70"
+        },
+        {
             "title": "Ferienangebot: Let's Play - Kids' Edition: Retro-Spezial",
             "description": "<p><strong>Was?</strong></p> <p>Was haben eure Eltern gezockt, als sie so alt waren wie ihr?<br />Neben modernen Konsolen haben wir bei diesem Gaming auch Retro-Konsolen und Retro-Spiele dabei.<br />Geht gemeinsam auf Zeitreise!</p> <p><strong>Wo?</strong></p> <p>Zentralbibliothek im Tietz, Kinderbibliothek</p> <p><strong>Wer?</strong></p> <p>empfohlen ab 6 Jahren</p> <p><strong>Wann?</strong></p> <p>18.02.2027, 14 bis 17 Uhr</p> <p>kostenfrei, Anmeldung nicht erforderlich</p>",
             "organizer": "Stadtbibliothek Chemnitz",
@@ -1519,6 +1667,78 @@
             "ticket_url": "",
             "ticket_phone": "0371 488 4222",
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/pen-paper-rollenspieletreff-einfuehrung-1-2-2"
+        },
+        {
+            "title": "Zentralbibliothek: Offene Textwerkstatt des Freien Deutschen Autorenverbandes",
+            "description": "<p>Lektorieren der eigenen Texte. Wer das erste Mal kommt, kann auch einfach nur zuh\u00f6ren.</p> <p><i>Veranstaltung kostenfrei</i></p>",
+            "organizer": "Freier Deutscher Autorenverband, Landesverband Sachsen e. V.",
+            "location": "",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/Schreiben-pixabay-typewriter-801921_1280.jpg",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-02-20",
+                    "date_to": "",
+                    "time_from": "11:00",
+                    "time_to": "14:00"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/offene-textwerkstatt-des-freien-deutschen-autorenverbandes-1-1-2"
+        },
+        {
+            "title": "Zentralbibliothek: Lesezeit - Zusammen liest man weniger allein",
+            "description": "<p>Schluss mit einsamer Lekt\u00fcre in den eigenen vier W\u00e4nden! Unsere Vorlesepatin Heike Kozik hat interessante B\u00fccher ausgesucht und liest daraus vor.</p> <p>Es ist keine Anmeldung notwendig, kommen Sie einfach vorbei!</p> <p>Ort: TIETZ, Zentralbibliothek, Bibliothekslabor Open Space</p> <p><i>kostenfrei</i></p>",
+            "organizer": "Stadtbibliothek Chemnitz",
+            "location": "Tietz, Zentralbibliothek, GamingArena/OpenSpace, 3. Etage",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2027/Vorlesen_Kozik_neu.jpeg",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-02-22",
+                    "date_to": "",
+                    "time_from": "14:30",
+                    "time_to": "15:30"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "0371 488 4222",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/lesezeit-zusammen-liest-man-weniger-allein-1-1"
+        },
+        {
+            "title": "Zentralbibliothek: F\u00fchlen Sie sich wie zu Hause, aber vergessen Sie dabei nicht, dass Sie zu Gast sind",
+            "description": "<p>Anna Schapiro liest aus ihrem Deb\u00fctroman, ein eindrucksvolles Portr\u00e4t sowjetisch-j\u00fcdischen Lebens im 20. Jahrhundert</p> <p>Ort: TIETZ, Veranstaltungssaal | Eintritt: frei</p> <p>Auf der Beerdigung ihrer legend\u00e4ren Gro\u00dfmutter Sweety beschlie\u00dft Anna, sich auf die Suche nach den unerz\u00e4hlten Geschichten ihrer Familie zu machen. Mit einem Aufnahmeger\u00e4t im Gep\u00e4ck reist sie nach New York und Boston, nach Arad und Haifa und besucht entfernte Verwandte, Studienkollegen sowie Freundinnen der Gro\u00dfeltern. In fremden und doch vertrauten K\u00fcchen, in kleinen Wohnzimmern und gro\u00dfen Pflegeheimen ist sie ganz Ohr: Jede Geschichte, die ihr anvertraut wird, handelt von Abschied, Auswanderung und den vielen verschiedenen Arten des Ankommens. Und doch teilen sie alle Annas Geschichte \u2013 und bilden den Stoff eines ber\u00fchrenden Epochenromans sowjetisch-j\u00fcdischen Lebens im 20. Jahrhundert.</p> <p><strong>Anna Schapiro</strong>, 1988 in Moskau geboren, kam 1992 mit ihren Eltern nach Deutschland. Sie studierte Bildende Kunst in Dresden und Jewish Studies in Stockholm. Arbeits- und Stipendienaufenthalte brachten sie u.a. nach New York, Warschau, London, Mexiko. Sie stellt international aus und lehrt an verschiedenen Universit\u00e4ten und Hochschulen. Schapiro war Co-Kuratorin der Ausstellung <i>Klassenfragen \u2013 Kunst und ihre Produktionsbedingungen</i> (2022) in der Berlinischen Galerie sowie Gr\u00fcnderin und Mitherausgeberin des Magazins&nbsp;<i>Jalta \u2013 Positionen zur j\u00fcdischen Gegenwart.</i></p> <p><i>Eine Kooperation mit dem Tage der j\u00fcdischen Kultur e. V.</i></p>",
+            "organizer": "Tage der j\u00fcdischen Kultur in Chemnitz e. V.",
+            "location": "Tietz, Veranstaltungssaal",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2027/Foto_3_Anna-Schapiro-C-Matthes-und-Seitz-Berlin-Valeria-Mitelman-1440x810.jpg",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-02-24",
+                    "date_to": "",
+                    "time_from": "19:00",
+                    "time_to": "20:30"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/fuehlen-sie-sich-wie-zu-hause-aber-vergessen-sie-dabei-nicht-dass-sie-zu-gast-sind"
         },
         {
             "title": "Einf\u00fchrung/ F\u00fchrerschein 3D-Drucker",
@@ -1569,6 +1789,58 @@
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/techniktag-im-bibliothekslabor"
         },
         {
+            "title": "Zentralbibliothek: Sprachcaf\u00e9",
+            "description": "<p>Sprachcaf\u00e9 in der Stadtbibliothek \u2013 Sprachen lernen in entspannter Atmosph\u00e4re. Lockere Unterhaltung mit deutschen Muttersprachlern. Jede/r ist willkommen: Vorbeikommen, Kontakte kn\u00fcpfen, Erfahrungen austauschen, Sprechen \u00fcben oder einfach nur zuh\u00f6ren. Ohne Druck \u2013 daf\u00fcr Tee, Pl\u00e4tzchen und nette Leute. Egal welches Sprachniveau du hast, wir freuen uns, dich kennenzulernen.</p> <p><i>Eintritt: frei</i></p>",
+            "organizer": "F\u00f6rderer der Stadtbibliothek Chemnitz e. V.",
+            "location": "Tietz, Zentralbibliothek, BibLab-C",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2024/Sprachencafe-playmobil-pixabay.jpg",
+                    "copyright": ""
+                },
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2024/Sprachencafe_HP.jpg",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-03-01",
+                    "date_to": "",
+                    "time_from": "15:00",
+                    "time_to": "16:30"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/sprachencafe-1"
+        },
+        {
+            "title": "Zentralbibliothek: Johanniter in S\u00fcdwestsachsen \u2013 Selbstverst\u00e4ndnis und soziales Wirken",
+            "description": "<p>Ort: TIETZ, Stefan-Heym-Forum</p> <p>Eintritt: frei</p> <p>Vermeintlich bekommt jeder, der eine soziale Herausforderung zu bew\u00e4ltigen hat, ein staatliches Hilfsangebot. Doch was w\u00e4re die Region S\u00fcdwestsachsen ohne Kinderg\u00e4rten, Fahrdienste, Altenpflege, Rettungsdienste und Katastrophenschutz der Evangelischen Johanniterhilfe? Das besondere: Alle Dienste stehen in Tr\u00e4gerschaft des Johanniterordens mit dem Doppelauftrag der \"t\u00e4tigen Liebe und dem Zeugnis des Glaubens\" (lat. \"Tuitio fidei, obsequi pauperum\").&nbsp;</p> <p>Dr. Sebastian Liebold stellt die Johanniter und ihr Wirken in der Region um Chemnitz vor.</p> <p>Eine Veranstaltung des Evangelischen Forums Chemnitz</p>",
+            "organizer": "Evangelische Forum Chemnitz",
+            "location": "Tietz, Veranstaltungssaal",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2026/Screenshot_Johanniterorden.jpg",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-03-02",
+                    "date_to": "",
+                    "time_from": "18:00",
+                    "time_to": "19:30"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/johanniter-in-suedwestsachsen-selbstverstaendnis-und-soziales-wirken"
+        },
+        {
             "title": "BibLab: Einf\u00fchrung MedienLabor",
             "description": "<p>Sie haben Schallplatten, Dias und Audio/VHS-Kassetten daheim, die Sie endlich in Ihrer digitalen Playlist haben wollen? Dann nutzen Sie die Technik im BibLab!</p> <p>Heute zeigen wir Ihnen, wie es geht, morgen schon digitalisieren Sie eigenh\u00e4ndig Ihre Sammlungen.</p> <p>Zielgruppe: Einf\u00fchrungsveranstaltung f\u00fcr Interessierte</p> <p><i>kostenfrei</i></p>  <p>Die Termine:<br />Dienstag | 02.03.2027 | 10 bis 11 Uhr, 11.30 bis 12.30 Uhr, 14 bis 15 Uhr, 15.30 bis 16.30 Uhr |<br /><br />Ort: TIETZ, Zentralbibliothek, BibliotheksLabor, MakerBereich</p>",
             "organizer": "Stadtbibliothek Chemnitz",
@@ -1617,6 +1889,54 @@
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/biblab-c-einfuehrung-audiostudio-2-3-5"
         },
         {
+            "title": "Bibliothek im Vita-Center: Leseclub \u2013 zusammen liest man weniger allein",
+            "description": "<p>Wir sprechen gemeinsam \u00fcber B\u00fccher die uns aktuell beindruckt und inspiriert haben. Leserinnen und Leser, welche ihre Lekt\u00fcreerlebnisse gern mit anderen teilen und diskutieren m\u00f6chten, sind herzlich willkommen. Eintritt: frei</p>",
+            "organizer": "Stadtbibliothek Chemnitz",
+            "location": "Stadtteilbibliothek Vita-Center",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2024/Leseclub-Vita-_c_pixabay.jpg",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-03-03",
+                    "date_to": "",
+                    "time_from": "15:00",
+                    "time_to": "16:30"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "0371 488 4222",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/leseclub-zusammen-liest-man-weniger-allein-1"
+        },
+        {
+            "title": "Vortrag: Ein Chemnitzer in New York - Stefan Heym und das \u201eDeutsche Volksecho\u201c",
+            "description": "<p>Ort: TIETZ, Stefan-Heym-Forum&nbsp;</p> <p>Eintritt: 5 \u20ac, erm\u00e4\u00dfigt: 3 \u20ac</p> <p>Anmeldung: <a href=\"mailto:heym.gesellschaft@stadt-chemnitz.de\">heym.gesellschaft@stadt-chemnitz.de</a></p> <p>New York vor 90 Jahren: Eine neue Wochenzeitung versucht, deutsch-<br />st\u00e4mmige Amerikaner gegen den wachsenden Einfluss Nazideutschlands zu mobilisieren \u2013 das \u201eDeutsche Volksecho\u201c. Der Redakteur des Blattes ist gerade Mitte zwanzig und stammt aus Chemnitz. Sein Name ist damals noch wenigen ein Begriff: Stefan Heym. Doch der junge Mann sorgt f\u00fcr Furore und gewinnt schon bald namhafte Mitstreiter aus aller Welt, bis der Hitler-Stalin-Pakt dem Unternehmen ein Ende bereitet.</p> <p>Eine Spurensuche mit Kerstin Kreul, Henry Kreul und Michael M\u00fcller von der internationalen Stefan-Heym-Gesellschaft</p>",
+            "organizer": "Internationale Stefan-Heym-Gesellschaft e. V.",
+            "location": "Stefan-Heym-Forum",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2027/Faksimile_DVE-quer.gif",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-03-04",
+                    "date_to": "",
+                    "time_from": "19:00",
+                    "time_to": "20:30"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/vortrag-ein-chemnitzer-in-new-york-stefan-heym-und-das-deutsche-volksecho"
+        },
+        {
             "title": "Gaming Arena: Let's play \u2013 Zocken in der Bibo",
             "description": "<p class=\"MsoNoSpacing\">Wir spielen gemeinsam neue Spiele an der PlayStation5, Nintendo Switch 2 und anderen Konsolen.</p> <p class=\"MsoNoSpacing\">Empfohlen ab 12 Jahren. Eine Anmeldung ist nicht erforderlich.</p> <p class=\"MsoNoSpacing\"><i>kostenfrei</i></p> <p class=\"MsoNoSpacing\">&nbsp;</p> <p class=\"MsoNoSpacing\">&nbsp;</p>",
             "organizer": "Stadtbibliothek Chemnitz",
@@ -1643,6 +1963,54 @@
             "ticket_url": "",
             "ticket_phone": "0371 488 4222",
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/biblab-c-lets-play-zocken-in-der-bibo-1-1"
+        },
+        {
+            "title": "Literaturtage LESELUST - Er\u00f6ffnung",
+            "description": "<p>Moderation: Sarah Hofman</p> <p>TIETZ, Veranstaltungssaal | Eintritt: 10 \u20ac, erm\u00e4\u00dfigt: 8 \u20ac</p> <p>Paula Irmschler erz\u00e4hlt in \u201eHier leben Menschen\u201c von Wohnkrise, Entmietung und Existenzangst. K\u00e4mpferisch und warmherzig nimmt Sie sich den dringlichsten sozialen Themen unserer Zeit an. Und vielleicht beginnt die Revolution ja wirklich mit Gerda und Meli von nebenan?</p> <p>In Kirsten Fuchs \u201eSneaker\u201c, einem Coming-of-Age-Roman, gibt es keine Bienen, daf\u00fcr KI-Drohnen, die jeden Regelversto\u00df bestrafen und nur die Liebe zweier Teenager bringt das radikal sichere Zukunftssystem ins Wanken.</p> <p>Zwei aktuelle B\u00fccher, die herzerw\u00e4rmend gesellschaftliche Themen aufgreifen, die eigentlich zum Verzweifeln sind.&nbsp;</p>",
+            "organizer": "Stadtbibliothek Chemnitz",
+            "location": "Tietz, Veranstaltungssaal",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2027/Irmschler-Fuchs_neu.jpg",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-03-12",
+                    "date_to": "",
+                    "time_from": "19:00",
+                    "time_to": "21:00"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "0371 488 4222",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/literaturtage-leselust-eroeffnung"
+        },
+        {
+            "title": "Zentralbibliothek: Offene Textwerkstatt des Freien Deutschen Autorenverbandes",
+            "description": "<p>Lektorieren der eigenen Texte. Wer das erste Mal kommt, kann auch einfach nur zuh\u00f6ren.</p> <p><i>Veranstaltung kostenfrei</i></p>",
+            "organizer": "Freier Deutscher Autorenverband, Landesverband Sachsen e. V.",
+            "location": "",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/Schreiben-pixabay-typewriter-801921_1280.jpg",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-03-13",
+                    "date_to": "",
+                    "time_from": "11:00",
+                    "time_to": "14:00"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/offene-textwerkstatt-des-freien-deutschen-autorenverbandes-1-1"
         },
         {
             "title": "Smartphone Sprechstunde f\u00fcr Senioren",
@@ -1691,6 +2059,30 @@
             "ticket_url": "",
             "ticket_phone": "0371 488 4222",
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/lets-play-zocken-in-der-bibo"
+        },
+        {
+            "title": "Zentralbibliothek: Lesezeit - Zusammen liest man weniger allein",
+            "description": "<p>Schluss mit einsamer Lekt\u00fcre in den eigenen vier W\u00e4nden! Unsere Vorlesepatin Heike Kozik hat interessante B\u00fccher ausgesucht und liest daraus vor.</p> <p>Es ist keine Anmeldung notwendig, kommen Sie einfach vorbei!</p> <p>Ort: TIETZ, Zentralbibliothek, Bibliothekslabor Open Space</p> <p><i>kostenfrei</i></p>",
+            "organizer": "Stadtbibliothek Chemnitz",
+            "location": "Tietz, Zentralbibliothek, GamingArena/OpenSpace, 3. Etage",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2027/Vorlesen_Kozik_neu.jpeg",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-03-22",
+                    "date_to": "",
+                    "time_from": "14:30",
+                    "time_to": "15:30"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "0371 488 4222",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/lesezeit-zusammen-liest-man-weniger-allein-1-1-1"
         },
         {
             "title": "Einf\u00fchrung/ F\u00fchrerschein 3D-Drucker",
