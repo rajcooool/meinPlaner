@@ -1,54 +1,6 @@
 {
     "events": [
         {
-            "title": "Auf leisen Sohlen\u2026  im TIETZ",
-            "description": "<p>Unsere Vorlesepaten lesen neueste Kinderb\u00fccher, Klassiker, \u201eBestseller\u201c der eigenen Kinderzeit oder auch selbst geschriebene Texte.</p> <p>Der Eintritt ist frei.</p>",
-            "organizer": "Stadtbibliothek Chemnitz",
-            "location": "TIETZ, Zentralbibliothek, Kinderwelt",
-            "room": "",
-            "images": [
-                {
-                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2025/Vorlesen-Auf-leisen-Sohlen-Tietz-1.jpg",
-                    "copyright": ""
-                }
-            ],
-            "dates": [
-                {
-                    "date_from": "2026-12-19",
-                    "date_to": "",
-                    "time_from": "11:00",
-                    "time_to": "12:00"
-                }
-            ],
-            "ticket_url": "",
-            "ticket_phone": "0371 488 4222",
-            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/auf-leisen-sohlen-im-tietz-1-1"
-        },
-        {
-            "title": "Weihnachts-Spezial - Auf leisen Sohlen extra",
-            "description": "<p>Weihnachtsgeschichten am laufenden Band und Naschereien f\u00fcr alle Kinder mit gespitzten Ohren!</p> <p><i>Eintritt: frei, ohne Anmeldung</i></p> <p>Ort: Stadtteilbibliothek im Vita-Center</p>",
-            "organizer": "Stadtbibliothek Chemnitz",
-            "location": "Stadtteilbibliothek Vita-Center",
-            "room": "",
-            "images": [
-                {
-                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/003_events/2022/christmas-baubles-pixabay.jpg",
-                    "copyright": ""
-                }
-            ],
-            "dates": [
-                {
-                    "date_from": "2026-12-19",
-                    "date_to": "",
-                    "time_from": "10:00",
-                    "time_to": "12:00"
-                }
-            ],
-            "ticket_url": "",
-            "ticket_phone": "0371 488 4222",
-            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/weihnachtlicher-nachmittag"
-        },
-        {
             "title": "Bl\u00e4serweihnacht",
             "description": "<p>Freuen Sie sich auf weihnachtliche Kl\u00e4nge der Bl\u00e4ser!</p> <p>Der musikalische Nachwuchs der St\u00e4dtischen Musikschule aus dem Fachbereich Blasinstrumente pr\u00e4sentiert einen Querschnitt der Ausbildung. Zu h\u00f6ren sind sowohl Solo- als auch Ensemblebeitr\u00e4ge.</p>",
             "organizer": "",
