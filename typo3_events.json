@@ -1,54 +1,6 @@
 {
     "events": [
         {
-            "title": "Bl\u00e4serweihnacht",
-            "description": "<p>Freuen Sie sich auf weihnachtliche Kl\u00e4nge der Bl\u00e4ser!</p> <p>Der musikalische Nachwuchs der St\u00e4dtischen Musikschule aus dem Fachbereich Blasinstrumente pr\u00e4sentiert einen Querschnitt der Ausbildung. Zu h\u00f6ren sind sowohl Solo- als auch Ensemblebeitr\u00e4ge.</p>",
-            "organizer": "",
-            "location": "Konzertsaal / St\u00e4dtische Musikschule Chemnitz",
-            "room": "",
-            "images": [
-                {
-                    "url": "https://www.musikschule-chemnitz.de/fileadmin/mediamanager_musikschule/Homepage/Veranstaltungen/Unsplashed_Valentin_Karisch_Bl\u00e4ser-Weihnachten.jpg",
-                    "copyright": "Foto: Valentin Karisch (Unsplashed)"
-                }
-            ],
-            "dates": [
-                {
-                    "date_from": "2026-12-21",
-                    "date_to": "",
-                    "time_from": "18:00",
-                    "time_to": "19:30"
-                }
-            ],
-            "ticket_url": "",
-            "ticket_phone": "",
-            "event_url": "https://www.musikschule-chemnitz.de/veranstaltungen/event/blaeserweihnacht"
-        },
-        {
-            "title": "Weihnachten mit Gesang und Sprecherziehung",
-            "description": "<p>Bei diesem Konzert h\u00f6ren Sie weihnachtliche Kl\u00e4nge von S\u00e4ngerinnen und S\u00e4ngern der St\u00e4dtischen Musikschule Chemnitz.</p> <p>Die jungen Musikerinnen und Musiker der Musikschule pr\u00e4sentieren in festlicher Atmosph\u00e4re ein abwechslungsreiches Programm aus traditionellen und modernen Weihnachtsliedern.</p>",
-            "organizer": "",
-            "location": "Kammermusiksaal / St\u00e4dtische Musikschule Chemnitz",
-            "room": "",
-            "images": [
-                {
-                    "url": "https://www.musikschule-chemnitz.de/fileadmin/mediamanager_musikschule/Homepage/Veranstaltungen/David_Beale_Gesang-Weihnachten.jpg",
-                    "copyright": "Foto: David Beale (Unsplash)"
-                }
-            ],
-            "dates": [
-                {
-                    "date_from": "2026-12-21",
-                    "date_to": "",
-                    "time_from": "18:00",
-                    "time_to": "19:30"
-                }
-            ],
-            "ticket_url": "",
-            "ticket_phone": "",
-            "event_url": "https://www.musikschule-chemnitz.de/veranstaltungen/event/weihnachten-mit-gesang-und-sprecherziehung"
-        },
-        {
             "title": "Weihnachts-Spezial - Auf leisen Sohlen extra",
             "description": "<p>Weihnachtsgeschichten und Naschereien f\u00fcr alle Kinder mit gespitzten Ohren!</p> <p>Eintritt frei | ohne Anmeldung</p> <p>Ort: Stadtteilbibliothek im Yorck-Center<br />&nbsp;</p>",
             "organizer": "Stadtbibliothek Chemnitz",
@@ -1691,6 +1643,34 @@
             "ticket_url": "",
             "ticket_phone": "0371 488 4222",
             "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/einfuehrung-fuehrerschein-3d-drucker-1"
+        },
+        {
+            "title": "BAHNSINN! \u2013 St\u00f6rung im Betriebsablauf",
+            "description": "<p><strong>Was?</strong></p> <p>Ein taktisches Wettrennen auf Schienen! Als Lokf\u00fchrerin oder Lokf\u00fchrer<br />eines schwer beladenen G\u00fcterzugs k\u00e4mpft man sich durch Schneest\u00fcrme,<br />Signalst\u00f6rungen und echte Nervens\u00e4gen auf dem Gleis. Die Strecken durchs<br />Erzgebirge und Burgenland \u2013 vorbei an bekannten Orten wie Schloss<br />Schwarzenberg, dem P\u00f6hlberg oder Wolkenburg \u2013 sind voller<br />\u00dcberraschungen. Hier sind kluge Planung, schnelles Reagieren und echtes<br />Eisenbahn-Know-how gefragt, um die eigene Lok als Erste sicher zum<br />Rangierbahnhof zu bringen.</p> <p><strong>Wann?</strong></p> <p>Zum Techniktag am 27.2.2027 (14 bis 18 Uhr)</p> <p><strong>Wo?</strong></p> <p>Stadtbibliothek im TIETZ/ BibliotheksLabor</p>  ",
+            "organizer": "Stadtbibliothek Chemnitz",
+            "location": "Tietz, Zentralbibliothek, BibLab-C",
+            "room": "",
+            "images": [
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/Bahnsinn1.jpg",
+                    "copyright": ""
+                },
+                {
+                    "url": "https://www.stadtbibliothek-chemnitz.de/fileadmin/mediamanager/Bahnsinn3.jpg",
+                    "copyright": ""
+                }
+            ],
+            "dates": [
+                {
+                    "date_from": "2027-02-27",
+                    "date_to": "",
+                    "time_from": "14:00",
+                    "time_to": "18:00"
+                }
+            ],
+            "ticket_url": "",
+            "ticket_phone": "0371 488 4222",
+            "event_url": "https://www.stadtbibliothek-chemnitz.de/aktuelles/eventdetails/bahnsinn-stoerung-im-betriebsablauf"
         },
         {
             "title": "Techniktag im BibliotheksLabor",
