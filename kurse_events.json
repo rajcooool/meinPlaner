@@ -70,7 +70,7 @@
                        "ticket_phone":  ""
                    },
                    {
-                       "title":  "Kreative Auszeit – Keramik bemalen in den Ferien",
+                       "title":  "Keramik bemalen in den Ferien",
                        "description":  "Wie wirken Farben miteinander und welche Kombinationen passen besonders gut? In diesem gemütlichen Ferienkurs lernen Sie die Grundlagen der Farbtheorie kennen und entdecken die vielfältigen Möglichkeiten der Farbgestaltung. Anschließend können Sie Ihrer Kreativität freien Lauf lassen und Keramik nach eigenen Vorstellungen bemalen. Ob allein, gemeinsam mit Freunden oder mit der Familie – genießen Sie eine entspannte kreative Auszeit und gestalten Sie Ihr persönliches Lieblingsstück. \r\nZwei Keramikrohlinge (Teller, Tassen, Müslischalen oder kleine Vasen) sind im Kurspreis enthalten.",
                        "location":  "TIETZ",
                        "room":  "",
@@ -346,6 +346,29 @@
                        "ticket_phone":  ""
                    },
                    {
+                       "title":  "English Theatre -NEU-",
+                       "description":  "Englisch lernen, während man kreativ aktiv ist: In diesem Kurs steht das freie Sprechen im Vordergrund. Durch spielerische Methoden, einfache Improvisationen, Szenenentwicklung und Rollenwechsel bauen Sie Sprechbarrieren unkompliziert ab und kommen leicht in Kontakt. Ganz nebenbei entsteht so eine tolle Gemeinschaft. Der Kurs endet in der letzten Einheit mit einer kleinen, unpolierten Werkschau für Freunde und Familie im Kursraum.",
+                       "location":  "TIETZ",
+                       "room":  "Kursraum 4.11",
+                       "organizer":  "",
+                       "images":  [
+                                      {
+                                          "url":  "https://www.vhs-chemnitz.de/fileadmin/vhs-chemnitz/Logo/vhs_Chemnitz.png",
+                                          "copyright":  ""
+                                      }
+                                  ],
+                       "dates":  [
+                                     {
+                                         "date_from":  "2027-03-02",
+                                         "date_to":  "2027-05-18",
+                                         "time_to":  "16:45",
+                                         "time_from":  "15:15"
+                                     }
+                                 ],
+                       "ticket_url":  "https://www.vhs-chemnitz.de/p/557-C-S2725106",
+                       "ticket_phone":  ""
+                   },
+                   {
                        "title":  "Stand-up-Comedy",
                        "description":  "Sie wollten schon immer mal Stand-up ausprobieren? In diesem Ganztagsworkshop bekommen Sie das Handwerkszeug und finden heraus, was wirklich in Ihnen steckt. Sie lernen, wie Set-up und Punchline funktionieren, schreiben erste eigene Gags und merken schnell: Lustig sein ist kein Zufall. (Aber manchmal schon.)\r\nIn mehreren Schreibrunden entwickeln Sie Ihren eigenen Blick auf die Welt, und das Material, das wirklich zu Ihnen passt. Außerdem bekommen Sie ehrliche Einblicke in die Open-Mic-Szene: Wie man anfängt, wo man spielt und was Sie auf der Bühne erwartet.\r\nAm Ende bringen Sie Ihr Material in Form und präsentieren ein kurzes Bit – freiwillig, aber mit Applaus und konstruktivem Feedback.\r\nGeleitet wird der Kurs vom Stand-up-Comedian Tim Whelan aus Leipzig.",
                        "location":  "TIETZ",
@@ -553,7 +576,7 @@
                        "ticket_phone":  ""
                    },
                    {
-                       "title":  "Lasagne-Workshop",
+                       "title":  "Italienische Lasagne",
                        "description":  "Lasagne: Ein Klassiker mit unendlichen Möglichkeiten. Dabei dreht sich alles um Schicht für Schicht perfekten Genuss. Gemeinsam wird entdeckt, wie aus guten Zutaten, Zeit und Liebe ein echtes Wohlfühlgericht entsteht. Es wird mit verschiedenen Füllungen, Saucen und Texturen gearbeitet, von klassisch bis kreativ. Dabei wird gezeigt, worauf es bei einer wirklich guten Lasagne ankommt. Ob herzhaft oder vegetarisch, traditionell oder neu interpretiert: Lasagne ist vielseitig, verbindend und immer ein Highlight auf dem Tisch. Dieser genussvolle Workshop ist für alle, die italienische Küche lieben und ihren Lasagne-Klassiker auf ein neues Level bringen möchten.\r\nLetzter kostenfreier Stornotermin: 19. Mai 2027",
                        "location":  "TIETZ",
                        "room":  "Kochstudio 5.23.0",
@@ -576,7 +599,7 @@
                        "ticket_phone":  ""
                    },
                    {
-                       "title":  "Antipasti Workshop",
+                       "title":  "Italienische Antipasti Workshop",
                        "description":  "Wussten Sie, dass Italien über 9.221 km Küstenlinie, 109 Provinzen und noch viel mehr kulinarische Höhepunkte verfügt? Gemeinsam werden verschiedenste Antipasti für jeden Anlass vom Aostatal bis nach Sizilien zubereitet, ob Insalata russa, Vitello tonnato, Caponata die Melanzane oder Sarde alla Beccafico wird für jeden etwas dabei sein. Ihre Kreationen werden bei einem feinen Glas Wein gemeinsam genossen. \r\nLetzter kostenfreier Stornotermin: 21. Mai 2027",
                        "location":  "TIETZ",
                        "room":  "Kochstudio 5.23.0",
